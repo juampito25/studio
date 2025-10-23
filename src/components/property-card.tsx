@@ -46,7 +46,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
                         <span>{property.location}</span>
                     </div>
                 </CardContent>
-                <CardFooter className="p-4 bg-secondary flex justify-between items-center">
+                <CardFooter className="p-4 border-t flex justify-between items-center">
                     <div className="flex gap-4 text-sm font-semibold">
                         {property.bedrooms > 0 && (
                           <div className="flex items-center gap-1.5" title={`${property.bedrooms} dormitorios`}>
