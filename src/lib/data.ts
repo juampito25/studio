@@ -11,7 +11,7 @@ export const properties: Property[] = [
     type: 'Pueblo Mágico',
     longDescription: 'Cabo Polonio es un viaje en el tiempo. Un pueblo de pescadores sin electricidad, sin calles y rodeado de dunas gigantes, donde la vida transcurre a otro ritmo. Accesible solo en camiones 4x4, este rincón aislado de Uruguay te invita a desconectarte del mundo y conectarte con la naturaleza en su estado más puro. Sube a su icónico faro, camina por playas desiertas y sorpréndete con la colonia de lobos marinos más grande de la región. Por la noche, el cielo estrellado es un espectáculo inolvidable.',
     amenities: [],
-    images: ['prop1-1', 'prop1-2', 'prop1-3', 'prop1-4', 'prop1-5'],
+    images: ['prop1-1', 'prop1-2', 'prop1-4', 'prop1-5'],
     website: 'https://example.com',
     instagram: '@stay_in_uruguay',
     travelTips: 'El acceso es únicamente en camiones autorizados desde la terminal en la entrada del parque. No hay cajeros automáticos, así que lleva efectivo. Imprescindible una linterna para la noche y protector solar para el día. Prepárate para caminar sobre arena.',
