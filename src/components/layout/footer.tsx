@@ -1,13 +1,12 @@
 import Link from 'next/link';
-import { Building2 } from 'lucide-react';
+import { Logo } from '../logo';
 
 export function Footer() {
   return (
     <footer className="bg-secondary mt-auto py-8">
       <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="flex items-center gap-2">
-          <Building2 className="h-6 w-6 text-primary" />
-          <span className="font-headline text-xl font-bold text-foreground">Stay Uruguay</span>
+          <Logo className="h-12 w-auto" />
         </div>
         <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Stay Uruguay. Todos los derechos reservados.</p>
         <nav className="flex gap-4 text-sm">
