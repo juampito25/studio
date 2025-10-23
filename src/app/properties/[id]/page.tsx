@@ -1,3 +1,6 @@
+'use client';
+
+import { useState } from 'react';
 import { properties } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -8,6 +11,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
 import Link from 'next/link';
 import { UserGeneratedContent } from '@/components/user-generated-content';
+import { ImageLightbox } from '@/components/image-lightbox';
 
 type AmenityIconProps = {
   amenity: string;
@@ -32,7 +36,10 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-export default async function PropertyDetailsPage({ params }: { params: { id: string } }) {
+export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+  const [selectedImage, setSelectedImage] = useState('');
+
   const property = properties.find(p => p.id === params.id);
 
   if (!property) {
@@ -41,6 +48,11 @@ export default async function PropertyDetailsPage({ params }: { params: { id: st
 
   const propertyImages = property.images.map(id => PlaceHolderImages.find(img => img.id === id)).filter(Boolean);
 
+  const handleImageClick = (imageUrl: string) => {
+    setSelectedImage(imageUrl);
+    setLightboxOpen(true);
+  };
+
   return (
     <div className="container mx-auto px-4 md:px-6 py-12">
       <div className="grid md:grid-cols-5 gap-8">
@@ -48,7 +60,7 @@ export default async function PropertyDetailsPage({ params }: { params: { id: st
           <Carousel className="rounded-xl overflow-hidden shadow-lg">
             <CarouselContent>
               {propertyImages.map((image, index) => (
-                <CarouselItem key={index}>
+                <CarouselItem key={index} onClick={() => image && handleImageClick(image.imageUrl)} className="cursor-pointer">
                   <div className="aspect-video relative">
                     {image && (
                       <Image
@@ -82,18 +94,6 @@ export default async function PropertyDetailsPage({ params }: { params: { id: st
             <span>{property.location}</span>
           </div>
 
-          {property.bedrooms > 0 && property.bathrooms > 0 && (
-            <div className="flex gap-6 text-lg font-semibold mt-4">
-                <div className="flex items-center gap-2">
-                    <BedDouble className="w-5 h-5 text-primary" />
-                    <span>{property.bedrooms} Dormitorios</span>
-                </div>
-                <div className="flex items-center gap-2">
-                    <Bath className="w-5 h-5 text-primary" />
-                    <span>{property.bathrooms} Baños</span>
-                </div>
-            </div>
-          )}
           <Separator className="my-6"/>
            <div className="flex justify-between items-center">
             <div className="flex gap-4">
@@ -146,6 +146,12 @@ export default async function PropertyDetailsPage({ params }: { params: { id: st
       </div>
       <Separator className="my-12" />
       <UserGeneratedContent propertyId={property.id} />
+       <ImageLightbox
+        isOpen={lightboxOpen}
+        onClose={() => setLightboxOpen(false)}
+        imageUrl={selectedImage}
+        alt="Vista ampliada de la propiedad"
+      />
     </div>
   );
 }
