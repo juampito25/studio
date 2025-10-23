@@ -39,6 +39,12 @@ const nextConfig: NextConfig = {
         hostname: 'live.staticflickr.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 's3.amazonaws.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },

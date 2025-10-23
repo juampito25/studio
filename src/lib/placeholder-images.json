@@ -14,21 +14,33 @@
     },
     {
       "id": "prop1-1",
-      "description": "Geodesic glamping dome in Cabo Polonio.",
-      "imageUrl": "https://images.unsplash.com/photo-1518639504995-99a597bce652?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYWJvJTIwcG9sb25pb3xlbnwwfHx8fDE3NjEyNDg3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "Cabo Polonio glamping"
+      "description": "Trucks used to access Cabo Polonio.",
+      "imageUrl": "https://s3.amazonaws.com/turismorocha/destinos/5/med/cabo-polonio-021102000-1451876133.jpg",
+      "imageHint": "Cabo Polonio truck"
     },
     {
       "id": "prop1-2",
-      "description": "Starry night sky in Cabo Polonio.",
-      "imageUrl": "https://images.unsplash.com/photo-1621265147139-58a6237c515a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Cabo Polonio night"
+      "description": "Cabo Polonio beach and dunes.",
+      "imageUrl": "https://viajesoceanic.com/wp-content/uploads/2018/08/Cabo-Polonio-en-Uruguay6.jpg",
+      "imageHint": "Cabo Polonio beach"
     },
     {
       "id": "prop1-3",
-      "description": "Trucks used to access Cabo Polonio.",
-      "imageUrl": "https://live.staticflickr.com/65535/51849187425_8691c78496_b.jpg",
-      "imageHint": "Cabo Polonio truck"
+      "description": "Cabo Polonio lighthouse.",
+      "imageUrl": "https://laderasur.com/wp-content/uploads/2020/10/faro-polonio.gif",
+      "imageHint": "Cabo Polonio lighthouse"
+    },
+    {
+      "id": "prop1-4",
+      "description": "Starry night sky in Cabo Polonio.",
+      "imageUrl": "https://www.turismodeestrellas.com/media/files/2394_cabo-polonio-noche.jpg",
+      "imageHint": "Cabo Polonio night sky"
+    },
+    {
+      "id": "prop1-5",
+      "description": "Sea lions in Cabo Polonio.",
+      "imageUrl": "https://lens.usercontent.google.com/image?vsrid=CL2YvbKbr-vkIxACGAEiJDk5MTk3YjYwLTU5M2EtNGQ1Yi04MTQ5LTcyZmUyMWE1MjEwNTIGIgJjZygEOMzZvc6Ou5AD&gsessionid=ggw8gAkPPbuTiJmDzGugRYvan4SJq1dPZdLF6UCs5iM5OkGS-xxB3g",
+      "imageHint": "Cabo Polonio sea lions"
     },
     {
       "id": "prop2-1",
