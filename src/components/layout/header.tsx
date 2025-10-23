@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Building2 } from 'lucide-react';
+import { Building2, Send } from 'lucide-react';
 import { Button } from '../ui/button';
 
 export function Header() {
@@ -11,18 +11,21 @@ export function Header() {
           <span className="font-headline text-2xl font-bold text-foreground">Stay Uruguay</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
+          <Link href="/" className="text-foreground/80 hover:text-foreground transition-colors">
+            Inicio
+          </Link>
           <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
-            Todas las Propiedades
+            Lugares
           </Link>
           <Link href="/#featured" className="text-foreground/80 hover:text-foreground transition-colors">
-            Destacadas
-          </Link>
-          <Link href="/#about" className="text-foreground/80 hover:text-foreground transition-colors">
-            Nosotros
+            Destacados
           </Link>
         </nav>
-        <Button asChild className='hidden md:flex'>
-          <Link href="/properties">Reservar Ahora</Link>
+        <Button asChild>
+          <Link href="/submit-place">
+            <Send className="mr-2 h-4 w-4" />
+            Envía tu Lugar
+          </Link>
         </Button>
       </div>
     </header>
