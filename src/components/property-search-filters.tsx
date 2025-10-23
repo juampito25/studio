@@ -16,29 +16,34 @@ type PropertySearchFiltersProps = {
 export function PropertySearchFilters({ properties, onFilterChange }: PropertySearchFiltersProps) {
   const [searchTerm, setSearchTerm] = useState('');
   const [location, setLocation] = useState('all');
+  const [type, setType] = useState('all');
   
   const locations = useMemo(() => ['all', ...Array.from(new Set(properties.map(p => p.location)))], [properties]);
+  const types = useMemo(() => ['all', ...Array.from(new Set(properties.map(p => p.type)))], [properties]);
+  
   const locationsSpanish = useMemo(() => ({'all': 'Todas', ...Object.fromEntries(locations.slice(1).map(l => [l, l]))}), [locations]);
+  const typesSpanish = useMemo(() => ({'all': 'Todos', ...Object.fromEntries(types.slice(1).map(t => [t, t]))}), [types]);
 
 
   useEffect(() => {
     const filtered = properties.filter(property => {
       const searchTermMatch =
         searchTerm === '' ||
-        property.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        property.description.toLowerCase().includes(searchTerm.toLowerCase());
+        property.name.toLowerCase().includes(searchTerm.toLowerCase());
 
       const locationMatch = location === 'all' || property.location === location;
+      const typeMatch = type === 'all' || property.type === type;
 
-      return searchTermMatch && locationMatch;
+      return searchTermMatch && locationMatch && typeMatch;
     });
 
     onFilterChange(filtered);
-  }, [searchTerm, location, properties, onFilterChange]);
+  }, [searchTerm, location, type, properties, onFilterChange]);
 
   const handleReset = () => {
     setSearchTerm('');
     setLocation('all');
+    setType('all');
   };
 
   return (
@@ -46,12 +51,12 @@ export function PropertySearchFilters({ properties, onFilterChange }: PropertySe
       <CardContent className="p-0">
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 items-end">
           <div className="space-y-2 lg:col-span-2">
-            <label htmlFor="search" className="text-sm font-medium">Buscar por nombre</label>
+            <label htmlFor="search" className="text-sm font-medium text-secondary-foreground">Buscar por nombre</label>
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
               <Input
                 id="search"
-                placeholder="ej., Casa de playa..."
+                placeholder="ej., Casa de playa, Cabo Polonio..."
                 value={searchTerm}
                 onChange={e => setSearchTerm(e.target.value)}
                 className="pl-10"
@@ -60,7 +65,7 @@ export function PropertySearchFilters({ properties, onFilterChange }: PropertySe
           </div>
 
           <div className="space-y-2">
-            <label htmlFor="location" className="text-sm font-medium">Ubicación</label>
+            <label htmlFor="location" className="text-sm font-medium text-secondary-foreground">Ubicación</label>
             <Select value={location} onValueChange={setLocation}>
               <SelectTrigger id="location">
                 <SelectValue placeholder="Seleccionar ubicación" />
@@ -73,8 +78,22 @@ export function PropertySearchFilters({ properties, onFilterChange }: PropertySe
             </Select>
           </div>
           
-          <div className="flex justify-end">
-            <Button onClick={handleReset} variant="ghost">
+           <div className="space-y-2">
+            <label htmlFor="type" className="text-sm font-medium text-secondary-foreground">Tipo de lugar</label>
+            <Select value={type} onValueChange={setType}>
+              <SelectTrigger id="type">
+                <SelectValue placeholder="Seleccionar tipo" />
+              </SelectTrigger>
+              <SelectContent>
+                {Object.entries(typesSpanish).map(([value, label]) => (
+                  <SelectItem key={value} value={value} className="capitalize">{label}</SelectItem>
+                ))}
+              </SelectContent>
+            </Select>
+          </div>
+
+          <div className="flex justify-end md:col-start-4">
+            <Button onClick={handleReset} variant="ghost" className="text-secondary-foreground hover:bg-secondary/80 hover:text-secondary-foreground">
               <X className="mr-2 h-4 w-4" />
               Restablecer
             </Button>

@@ -14,7 +14,7 @@ export default function PropertiesPage() {
       <div className="text-center mb-8">
         <h1 className="font-headline text-3xl md:text-4xl font-bold">Explora los Rincones de Uruguay</h1>
         <p className="text-center text-muted-foreground mt-2 max-w-2xl mx-auto">
-          Usa nuestra búsqueda para encontrar ese lugar especial que se ajuste a tu espíritu aventurero, desde rincones frente al mar hasta tesoros en la ciudad.
+          Usa nuestra búsqueda inteligente para encontrar ese lugar especial que se ajuste a tu espíritu aventurero.
         </p>
       </div>
 
