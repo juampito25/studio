@@ -21,6 +21,9 @@ export function Header() {
           <Link href="/#featured" className="text-foreground/80 hover:text-foreground transition-colors">
             Destacados
           </Link>
+          <Link href="/contacto" className="text-foreground/80 hover:text-foreground transition-colors">
+            Contacto
+          </Link>
         </nav>
         <div className="flex items-center gap-4">
           <Button asChild>

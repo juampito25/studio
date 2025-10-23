@@ -10,6 +10,7 @@ export function Footer() {
         </div>
         <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Stay Uruguay. Todos los derechos reservados.</p>
         <nav className="flex gap-4 text-sm">
+          <Link href="/contacto" className="text-muted-foreground hover:text-foreground transition-colors">Contacto</Link>
           <Link href="/politica-de-privacidad" className="text-muted-foreground hover:text-foreground transition-colors">Política de Privacidad</Link>
           <Link href="/terminos-de-servicio" className="text-muted-foreground hover:text-foreground transition-colors">Términos de Servicio</Link>
           <Link href="https://www.instagram.com/stay_in_uruguay/" target='_blank' className="text-muted-foreground hover:text-foreground transition-colors">Instagram</Link>
