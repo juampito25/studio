@@ -12,8 +12,8 @@ export const properties: Property[] = [
     longDescription: 'Cabo Polonio es un viaje en el tiempo. Un pueblo de pescadores sin electricidad, sin calles y rodeado de dunas gigantes, donde la vida transcurre a otro ritmo. Accesible solo en camiones 4x4, este rincón aislado de Uruguay te invita a desconectarte del mundo y conectarte con la naturaleza en su estado más puro. Sube a su icónico faro, camina por playas desiertas y sorpréndete con la colonia de lobos marinos más grande de la región. Por la noche, el cielo estrellado es un espectáculo inolvidable.',
     amenities: [],
     images: ['prop1-1', 'prop1-2', 'prop1-4', 'prop1-5'],
-    website: 'https://example.com',
-    instagram: '@stay_in_uruguay',
+    website: 'https://turismorocha.gub.uy/horarios-cabo-polonio',
+    instagram: 'https://www.instagram.com/explore/locations/8381200/cabo-polonio/?hl=es',
     travelTips: 'El acceso es únicamente en camiones autorizados desde la terminal en la entrada del parque. No hay cajeros automáticos, así que lleva efectivo. Imprescindible una linterna para la noche y protector solar para el día. Prepárate para caminar sobre arena.',
   },
   {
@@ -28,7 +28,7 @@ export const properties: Property[] = [
     amenities: ['Wifi', 'Kitchen', 'AC', 'TV', 'Pool'],
     images: ['prop2-1', 'prop2-2', 'prop2-3'],
     website: 'https://example.com',
-    instagram: '@stay_in_uruguay',
+    instagram: 'https://www.instagram.com/stay_in_uruguay/',
     travelTips: 'Carmelo es ideal para recorrer en bicicleta. No dejes de visitar las otras bodegas de la zona y hacer un paseo en lancha por el delta del Río de la Plata.',
   },
   {
@@ -43,7 +43,7 @@ export const properties: Property[] = [
     amenities: ['Parking', 'Kitchen', 'Wifi'],
     images: ['prop3-1', 'prop3-2', 'prop3-3'],
     website: 'https://example.com',
-    instagram: '@stay_in_uruguay',
+    instagram: 'https://www.instagram.com/stay_in_uruguay/',
     travelTips: 'Lleva binoculares para observar la fauna. Es un lugar perfecto para la fotografía de naturaleza. La playa de La Paloma está a solo 15 minutos en auto.',
   },
   {
@@ -58,7 +58,7 @@ export const properties: Property[] = [
     amenities: [],
     images: ['prop4-1', 'prop4-2', 'prop4-3'],
     website: 'https://example.com',
-    instagram: '@stay_in_uruguay',
+    instagram: 'https://www.instagram.com/stay_in_uruguay/',
     travelTips: 'La mejor hora para visitar es al atardecer. En temporada alta, los restaurantes cercanos requieren reserva. Es un lugar perfecto para fotos espectaculares.',
   },
   {
@@ -73,7 +73,7 @@ export const properties: Property[] = [
     amenities: [],
     images: ['prop5-1', 'prop5-2'],
     website: 'https://example.com',
-    instagram: '@stay_in_uruguay',
+    instagram: 'https://www.instagram.com/stay_in_uruguay/',
     travelTips: 'Usa calzado cómodo, las calles son de adoquines irregulares. Alquila un carrito de golf para recorrer la ciudad de una forma divertida. No te vayas sin probar el chivito uruguayo.',
   },
   {
@@ -88,7 +88,7 @@ export const properties: Property[] = [
     amenities: [],
     images: ['prop6-1', 'prop6-2'],
     website: 'https://example.com',
-    instagram: '@stay_in_uruguay',
+    instagram: 'https://www.instagram.com/stay_in_uruguay/',
     travelTips: 'Es más animado al mediodía. Si bien la carne es la estrella, también hay opciones de mariscos. Los fines de semana suele haber artistas callejeros actuando en los alrededores.',
   },
 ];

@@ -6,7 +6,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
-import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin, Globe, Instagram, Lightbulb, Star } from 'lucide-react';
+import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin, Globe, Instagram, Lightbulb, Star, Map } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
 import Link from 'next/link';
@@ -36,7 +36,7 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+export default async function PropertyDetailsPage({ params }: { params: { id: string } }) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
 
@@ -52,6 +52,8 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
     setSelectedImage(imageUrl);
     setLightboxOpen(true);
   };
+  
+  const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(property.name + ', ' + property.location)}`;
 
   return (
     <div className="container mx-auto px-4 md:px-6 py-12">
@@ -95,7 +97,11 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
           </div>
 
           <Separator className="my-6"/>
-           <div className="flex justify-between items-center">
+           <div className="flex flex-col gap-4">
+              <Link href={googleMapsUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+                  <Map className="h-6 w-6" />
+                  <span>Cómo llegar</span>
+              </Link>
             <div className="flex gap-4">
               {property.website && (
                   <Link href={property.website} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
@@ -104,7 +110,7 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
                   </Link>
               )}
               {property.instagram && (
-                  <Link href={`https://instagram.com/${property.instagram.substring(1)}`} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                  <Link href={property.instagram} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                       <Instagram className="h-6 w-6" />
                       <span className="sr-only">Instagram</span>
                   </Link>
