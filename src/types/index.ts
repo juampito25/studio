@@ -5,7 +5,6 @@ export type Property = {
   rating: number;
   bedrooms: number;
   bathrooms: number;
-  description: string;
   longDescription: string;
   amenities: string[];
   images: string[];
