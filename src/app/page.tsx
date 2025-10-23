@@ -33,7 +33,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 transition-transform hover:scale-105">
-              <Link href="/properties">Explorar Propiedades</Link>
+              <Link href="/properties">Explorar Lugares</Link>
             </Button>
             <AiRecommendationTool />
           </div>
@@ -43,8 +43,8 @@ export default function Home() {
       <section id="featured" className="py-16 md:py-24 bg-background">
         <div className="container px-4 md:px-6">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Propiedades Destacadas</h2>
-            <p className="text-muted-foreground mt-2">Selección exclusiva de nuestros mejores alquileres.</p>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">Lugares Destacados</h2>
+            <p className="text-muted-foreground mt-2">Una selección de experiencias y lugares únicos.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {featuredProperties.map((property) => (

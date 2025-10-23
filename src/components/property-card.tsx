@@ -48,14 +48,18 @@ export function PropertyCard({ property }: PropertyCardProps) {
                 </CardContent>
                 <CardFooter className="p-4 bg-secondary flex justify-between items-center">
                     <div className="flex gap-4 text-sm font-semibold">
-                        <div className="flex items-center gap-1.5" title={`${property.bedrooms} dormitorios`}>
-                            <BedDouble className="w-4 h-4 text-primary" />
-                            <span>{property.bedrooms}</span>
-                        </div>
-                        <div className="flex items-center gap-1.5" title={`${property.bathrooms} baños`}>
-                            <Bath className="w-4 h-4 text-primary" />
-                            <span>{property.bathrooms}</span>
-                        </div>
+                        {property.bedrooms > 0 && (
+                          <div className="flex items-center gap-1.5" title={`${property.bedrooms} dormitorios`}>
+                              <BedDouble className="w-4 h-4 text-primary" />
+                              <span>{property.bedrooms}</span>
+                          </div>
+                        )}
+                        {property.bathrooms > 0 && (
+                          <div className="flex items-center gap-1.5" title={`${property.bathrooms} baños`}>
+                              <Bath className="w-4 h-4 text-primary" />
+                              <span>{property.bathrooms}</span>
+                          </div>
+                        )}
                     </div>
                 </CardFooter>
             </Card>

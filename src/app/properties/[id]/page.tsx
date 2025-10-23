@@ -82,16 +82,18 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
             <span>{property.location}</span>
           </div>
 
-          <div className="flex gap-6 text-lg font-semibold mt-4">
-              <div className="flex items-center gap-2">
-                  <BedDouble className="w-5 h-5 text-primary" />
-                  <span>{property.bedrooms} Dormitorios</span>
-              </div>
-              <div className="flex items-center gap-2">
-                  <Bath className="w-5 h-5 text-primary" />
-                  <span>{property.bathrooms} Baños</span>
-              </div>
-          </div>
+          {property.bedrooms > 0 && property.bathrooms > 0 && (
+            <div className="flex gap-6 text-lg font-semibold mt-4">
+                <div className="flex items-center gap-2">
+                    <BedDouble className="w-5 h-5 text-primary" />
+                    <span>{property.bedrooms} Dormitorios</span>
+                </div>
+                <div className="flex items-center gap-2">
+                    <Bath className="w-5 h-5 text-primary" />
+                    <span>{property.bathrooms} Baños</span>
+                </div>
+            </div>
+          )}
           <Separator className="my-6"/>
            <div className="flex justify-between items-center">
             <div className="flex gap-4">
@@ -113,7 +115,7 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
       </div>
       <div className="mt-12 grid md:grid-cols-5 gap-8">
         <div className="md:col-span-3">
-          <h2 className="font-headline text-2xl font-bold">Acerca de esta propiedad</h2>
+          <h2 className="font-headline text-2xl font-bold">Acerca de este lugar</h2>
           <p className="mt-4 text-foreground/80 whitespace-pre-line">{property.longDescription}</p>
           
           {property.travelTips && (
@@ -127,15 +129,19 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
           )}
         </div>
         <div className="md:col-span-2">
-          <h2 className="font-headline text-2xl font-bold">Comodidades</h2>
-          <div className="grid grid-cols-2 gap-4 mt-4">
-            {property.amenities.map(amenity => (
-              <div key={amenity} className="flex items-center gap-3">
-                <AmenityIcon amenity={amenity} />
-                <span className="font-medium">{amenity}</span>
+          { property.amenities.length > 0 &&
+            <>
+              <h2 className="font-headline text-2xl font-bold">Comodidades</h2>
+              <div className="grid grid-cols-2 gap-4 mt-4">
+                {property.amenities.map(amenity => (
+                  <div key={amenity} className="flex items-center gap-3">
+                    <AmenityIcon amenity={amenity} />
+                    <span className="font-medium">{amenity}</span>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
+            </>
+          }
         </div>
       </div>
       <Separator className="my-12" />

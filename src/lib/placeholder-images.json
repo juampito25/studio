@@ -14,57 +14,57 @@
     },
     {
       "id": "prop1-1",
-      "description": "The iconic 'La Mano' sculpture on the beach in Punta del Este.",
+      "description": "Geodesic glamping dome in Cabo Polonio.",
       "imageUrl": "https://images.unsplash.com/photo-1584823537873-a616788a4593?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Punta del Este"
+      "imageHint": "Cabo Polonio glamping"
     },
     {
       "id": "prop1-2",
-      "description": "Luxurious modern living room with a coastal view.",
-      "imageUrl": "https://images.unsplash.com/photo-1615529182904-a48062a24a62?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "luxury living room"
+      "description": "Starry night sky in Cabo Polonio.",
+      "imageUrl": "https://images.unsplash.com/photo-1621265147139-58a6237c515a?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Cabo Polonio night"
     },
     {
       "id": "prop1-3",
-      "description": "Infinity pool overlooking the ocean at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1543997630-d79a544673c6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "infinity pool sunset"
+      "description": "Trucks used to access Cabo Polonio.",
+      "imageUrl": "https://live.staticflickr.com/65535/51849187425_8691c78496_b.jpg",
+      "imageHint": "Cabo Polonio truck"
     },
     {
       "id": "prop2-1",
-      "description": "Salvo Palace (Palacio Salvo) in Montevideo's Plaza Independencia.",
-      "imageUrl": "https://images.unsplash.com/photo-1558202069-14a275a7b637?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Palacio Salvo Montevideo"
+      "description": "Vineyard in Carmelo, Uruguay.",
+      "imageUrl": "https://images.unsplash.com/photo-1563759579237-80f2819fe7a8?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Carmelo vineyard"
     },
     {
       "id": "prop2-2",
-      "description": "Interior of a stylish apartment in Montevideo.",
-      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Montevideo apartment"
+      "description": "Luxurious hotel room with a view of a vineyard.",
+      "imageUrl": "https://images.unsplash.com/photo-1594557991443-16347a54544b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "vineyard hotel room"
     },
     {
       "id": "prop2-3",
-      "description": "The Pocitos beach neighborhood in Montevideo.",
-      "imageUrl": "https://images.unsplash.com/photo-1629132649035-7a4907954131?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Pocitos Montevideo"
+      "description": "Wine tasting setup in a cellar.",
+      "imageUrl": "https://images.unsplash.com/photo-1529125475684-7a9a15a8645f?q=80&w=1939&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "wine tasting cellar"
     },
     {
       "id": "prop3-1",
-      "description": "Villa Serrana, a scenic mountain village in Lavalleja.",
-      "imageUrl": "https://images.unsplash.com/photo-1588766372544-d899e6833139?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Villa Serrana Lavalleja"
+      "description": "Laguna de Rocha, a coastal lagoon in Uruguay.",
+      "imageUrl": "https://live.staticflickr.com/7438/27339322301_f2f796231d_b.jpg",
+      "imageHint": "Laguna de Rocha"
     },
     {
       "id": "prop3-2",
-      "description": "Cozy living room with a fireplace in a cabin.",
+      "description": "Cozy cabin living room with rustic decor.",
       "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "cozy cabin"
     },
     {
       "id": "prop3-3",
-      "description": "Rolling hills of Lavalleja, Uruguay.",
-      "imageUrl": "https://live.staticflickr.com/5286/5323956973_633633b433_b.jpg",
-      "imageHint": "Lavalleja hills"
+      "description": "Kayaking on a calm lagoon at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1559190282-d464a4a58b59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "lagoon kayaking sunset"
     },
     {
       "id": "prop4-1",
@@ -80,9 +80,9 @@
     },
     {
       "id": "prop4-3",
-      "description": "Stylish bedroom in a luxury villa.",
-      "imageUrl": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "luxury bedroom"
+      "description": "Aerial view of Jose Ignacio beach.",
+      "imageUrl": "https://images.unsplash.com/photo-1587502591639-33318118f5ae?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Jose Ignacio aerial"
     },
     {
       "id": "prop5-1",
@@ -98,15 +98,15 @@
     },
     {
       "id": "prop6-1",
-      "description": "The World Trade Center complex in Montevideo.",
-      "imageUrl": "https://images.unsplash.com/photo-1627889679907-b7c05b9f1d56?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Montevideo WTC"
+      "description": "Inside Montevideo's Mercado del Puerto.",
+      "imageUrl": "https://live.staticflickr.com/5086/5349520934_03de3e35cf_b.jpg",
+      "imageHint": "Montevideo market"
     },
     {
       "id": "prop6-2",
-      "description": "Rooftop view over Montevideo at dusk.",
-      "imageUrl": "https://images.unsplash.com/photo-1618776899999-d8922899d9b1?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "Montevideo rooftop"
+      "description": "A classic Uruguayan 'parrilla' (grill).",
+      "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Uruguayan parrilla"
     }
   ]
 }
