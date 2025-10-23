@@ -157,6 +157,7 @@ export default function PropertyDetailsPage() {
         isOpen={lightboxOpen}
         onClose={() => setLightboxOpen(false)}
         imageUrl={selectedImage}
+        alt={`Imagen ampliada de ${property.name}`}
       />
     </div>
   );

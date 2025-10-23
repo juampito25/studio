@@ -5,12 +5,12 @@ import Image from 'next/image';
 
 interface ImageLightboxProps {
   imageUrl: string;
-  alt: string;
+  alt?: string;
   isOpen: boolean;
   onClose: () => void;
 }
 
-export function ImageLightbox({ imageUrl, alt, isOpen, onClose }: ImageLightboxProps) {
+export function ImageLightbox({ imageUrl, alt = 'Imagen ampliada', isOpen, onClose }: ImageLightboxProps) {
   if (!isOpen) return null;
 
   return (
