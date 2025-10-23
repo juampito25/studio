@@ -27,8 +27,8 @@ import { ScrollArea } from './ui/scroll-area';
 const amenities = ['Wifi', 'Parking', 'Kitchen', 'Pool', 'AC', 'TV'] as const;
 
 const FormSchema = z.object({
-  location: z.string().min(1, 'Location is required.'),
-  priceRange: z.string().min(1, 'Price range is required.'),
+  location: z.string().min(1, 'La ubicación es requerida.'),
+  priceRange: z.string().min(1, 'El rango de precios es requerido.'),
   amenities: z.array(z.string()).optional(),
   propertyType: z.string().optional(),
 });
@@ -80,23 +80,23 @@ export function AiRecommendationTool() {
       <DialogTrigger asChild>
         <Button variant="outline" size="lg" className="transition-transform hover:scale-105">
           <Sparkles className="mr-2 h-4 w-4" />
-          AI Recommendations
+          Recomendaciones con IA
         </Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-[425px] md:max-w-2xl">
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2 font-headline text-2xl">
             <Wand2 className="h-6 w-6 text-primary" />
-            AI Property Finder
+            Buscador de Propiedades con IA
           </DialogTitle>
           <DialogDescription>
-            Tell us what you're looking for, and our AI will find the perfect match.
+            Dinos qué estás buscando y nuestra IA encontrará la opción perfecta para ti.
           </DialogDescription>
         </DialogHeader>
         
         {recommendations ? (
           <div className="space-y-4">
-            <h3 className="font-semibold text-lg">Here are your personalized recommendations:</h3>
+            <h3 className="font-semibold text-lg">Aquí están tus recomendaciones personalizadas:</h3>
             <ScrollArea className="h-[50vh] pr-4">
               <div className="space-y-4">
                 {recommendations.recommendedProperties.map((prop) => (
@@ -106,7 +106,7 @@ export function AiRecommendationTool() {
                     </div>
                     <div className="flex-grow">
                       <h4 className="font-bold">{prop.name}</h4>
-                      <p className="text-sm text-muted-foreground">{prop.location} - ${prop.price}/night</p>
+                      <p className="text-sm text-muted-foreground">{prop.location} - ${prop.price}/noche</p>
                       <p className="text-sm mt-1 line-clamp-2">{prop.description}</p>
                     </div>
                   </div>
@@ -115,7 +115,7 @@ export function AiRecommendationTool() {
             </ScrollArea>
             <DialogFooter>
               <Button onClick={handleReset} variant="outline">
-                Start Over
+                Empezar de Nuevo
               </Button>
             </DialogFooter>
           </div>
@@ -128,9 +128,9 @@ export function AiRecommendationTool() {
                   name="location"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Preferred Location</FormLabel>
+                      <FormLabel>Ubicación Preferida</FormLabel>
                       <FormControl>
-                        <Input placeholder="e.g., Punta del Este" {...field} />
+                        <Input placeholder="ej., Punta del Este" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -141,9 +141,9 @@ export function AiRecommendationTool() {
                   name="priceRange"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Price Range ($/night)</FormLabel>
+                      <FormLabel>Rango de Precios ($/noche)</FormLabel>
                       <FormControl>
-                        <Input placeholder="e.g., 100-300" {...field} />
+                        <Input placeholder="ej., 100-300" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -156,7 +156,7 @@ export function AiRecommendationTool() {
                 name="amenities"
                 render={() => (
                   <FormItem>
-                    <FormLabel>Desired Amenities</FormLabel>
+                    <FormLabel>Comodidades Deseadas</FormLabel>
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                       {amenities.map((item) => (
                         <FormField
@@ -190,12 +190,12 @@ export function AiRecommendationTool() {
                   {isLoading ? (
                     <>
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                      Searching...
+                      Buscando...
                     </>
                   ) : (
                     <>
                       <Sparkles className="mr-2 h-4 w-4" />
-                      Get Recommendations
+                      Obtener Recomendaciones
                     </>
                   )}
                 </Button>

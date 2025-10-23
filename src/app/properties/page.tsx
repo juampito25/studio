@@ -12,9 +12,9 @@ export default function PropertiesPage() {
   return (
     <div className="container mx-auto px-4 md:px-6 py-8">
       <div className="text-center mb-8">
-        <h1 className="font-headline text-3xl md:text-4xl font-bold">Find Your Dream Rental</h1>
+        <h1 className="font-headline text-3xl md:text-4xl font-bold">Encuentra tu Alquiler Soñado</h1>
         <p className="text-center text-muted-foreground mt-2 max-w-2xl mx-auto">
-          Use our advanced search to find a property that matches your every need, from beachfront villas to city apartments.
+          Usa nuestra búsqueda avanzada para encontrar una propiedad que se ajuste a todas tus necesidades, desde villas frente al mar hasta apartamentos en la ciudad.
         </p>
       </div>
 
@@ -32,8 +32,8 @@ export default function PropertiesPage() {
           </div>
         ) : (
           <div className="text-center py-16 border-2 border-dashed rounded-lg">
-            <h3 className="text-xl font-semibold">No Properties Found</h3>
-            <p className="text-muted-foreground mt-2">Try adjusting your search filters or click 'Reset' to see all properties.</p>
+            <h3 className="text-xl font-semibold">No se Encontraron Propiedades</h3>
+            <p className="text-muted-foreground mt-2">Intenta ajustar tus filtros de búsqueda o haz clic en 'Restablecer' para ver todas las propiedades.</p>
           </div>
         )}
       </div>

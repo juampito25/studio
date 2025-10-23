@@ -9,10 +9,10 @@ export function Footer() {
           <Building2 className="h-6 w-6 text-primary" />
           <span className="font-headline text-xl font-bold text-foreground">Stay Uruguay</span>
         </div>
-        <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Stay Uruguay. All rights reserved.</p>
+        <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Stay Uruguay. Todos los derechos reservados.</p>
         <nav className="flex gap-4 text-sm">
-          <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</Link>
-          <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">Terms of Service</Link>
+          <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">Política de Privacidad</Link>
+          <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">Términos de Servicio</Link>
         </nav>
       </div>
     </footer>

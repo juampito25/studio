@@ -15,6 +15,6 @@ export async function runPersonalizedPropertyRecommendations(input: Personalized
     return { success: true, data: { recommendedProperties: recommendationsWithPhotos } };
   } catch (error) {
     console.error('Error getting personalized recommendations:', error);
-    return { success: false, error: 'Failed to get recommendations. Please try again later.' };
+    return { success: false, error: 'No se pudieron obtener recomendaciones. Por favor, inténtalo de nuevo más tarde.' };
   }
 }

@@ -51,7 +51,7 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
                     {image && (
                       <Image
                         src={image.imageUrl}
-                        alt={`${property.name} - image ${index + 1}`}
+                        alt={`${property.name} - imagen ${index + 1}`}
                         fill
                         className="object-cover"
                         data-ai-hint={image.imageHint}
@@ -77,26 +77,26 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
           <div className="flex gap-6 text-lg font-semibold mt-4">
               <div className="flex items-center gap-2">
                   <BedDouble className="w-5 h-5 text-primary" />
-                  <span>{property.bedrooms} Bedrooms</span>
+                  <span>{property.bedrooms} Dormitorios</span>
               </div>
               <div className="flex items-center gap-2">
                   <Bath className="w-5 h-5 text-primary" />
-                  <span>{property.bathrooms} Bathrooms</span>
+                  <span>{property.bathrooms} Baños</span>
               </div>
           </div>
           <Separator className="my-6"/>
           <div className="text-right">
-            <p className="text-3xl font-bold text-foreground">${property.price.toLocaleString()}<span className="text-base font-normal text-muted-foreground">/night</span></p>
+            <p className="text-3xl font-bold text-foreground">${property.price.toLocaleString()}<span className="text-base font-normal text-muted-foreground">/noche</span></p>
           </div>
         </div>
       </div>
       <div className="mt-12 grid md:grid-cols-5 gap-8">
         <div className="md:col-span-3">
-          <h2 className="font-headline text-2xl font-bold">About this property</h2>
+          <h2 className="font-headline text-2xl font-bold">Acerca de esta propiedad</h2>
           <p className="mt-4 text-foreground/80 whitespace-pre-line">{property.longDescription}</p>
         </div>
         <div className="md:col-span-2">
-          <h2 className="font-headline text-2xl font-bold">Amenities</h2>
+          <h2 className="font-headline text-2xl font-bold">Comodidades</h2>
           <div className="grid grid-cols-2 gap-4 mt-4">
             {property.amenities.map(amenity => (
               <div key={amenity} className="flex items-center gap-3">

@@ -12,11 +12,11 @@ import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const PersonalizedPropertyRecommendationsInputSchema = z.object({
-  location: z.string().describe('Preferred location for the property.'),
-  priceRange: z.string().describe('Desired price range for the property.'),
-  amenities: z.array(z.string()).describe('List of desired amenities.'),
-  propertyType: z.string().optional().describe('Optional: Type of property (e.g., apartment, house).'),
-  otherPreferences: z.string().optional().describe('Optional: Any other preferences the user might have.'),
+  location: z.string().describe('Ubicación preferida para la propiedad.'),
+  priceRange: z.string().describe('Rango de precios deseado para la propiedad.'),
+  amenities: z.array(z.string()).describe('Lista de comodidades deseadas.'),
+  propertyType: z.string().optional().describe('Opcional: Tipo de propiedad (e.g., apartamento, casa).'),
+  otherPreferences: z.string().optional().describe('Opcional: Cualquier otra preferencia que el usuario pueda tener.'),
 });
 
 export type PersonalizedPropertyRecommendationsInput = z.infer<typeof PersonalizedPropertyRecommendationsInputSchema>;
@@ -24,15 +24,15 @@ export type PersonalizedPropertyRecommendationsInput = z.infer<typeof Personaliz
 const PersonalizedPropertyRecommendationsOutputSchema = z.object({
   recommendedProperties: z.array(
     z.object({
-      id: z.string().describe('Unique identifier for the property.'),
-      name: z.string().describe('Name of the property.'),
-      description: z.string().describe('Brief description of the property.'),
-      location: z.string().describe('Location of the property.'),
-      price: z.number().describe('Price of the property.'),
-      amenities: z.array(z.string()).describe('List of amenities offered by the property.'),
-      photo: z.string().describe('URL of the property photo.'),
+      id: z.string().describe('Identificador único de la propiedad.'),
+      name: z.string().describe('Nombre de la propiedad.'),
+      description: z.string().describe('Breve descripción de la propiedad.'),
+      location: z.string().describe('Ubicación de la propiedad.'),
+      price: z.number().describe('Precio de la propiedad.'),
+      amenities: z.array(z.string()).describe('Lista de comodidades que ofrece la propiedad.'),
+      photo: z.string().describe('URL de la foto de la propiedad.'),
     })
-  ).describe('List of properties recommended based on user preferences.'),
+  ).describe('Lista de propiedades recomendadas según las preferencias del usuario.'),
 });
 
 export type PersonalizedPropertyRecommendationsOutput = z.infer<typeof PersonalizedPropertyRecommendationsOutputSchema>;
@@ -47,21 +47,21 @@ const prompt = ai.definePrompt({
   name: 'personalizedPropertyRecommendationsPrompt',
   input: {schema: PersonalizedPropertyRecommendationsInputSchema},
   output: {schema: PersonalizedPropertyRecommendationsOutputSchema},
-  prompt: `You are an AI assistant that recommends properties based on user preferences.
+  prompt: `Eres un asistente de IA que recomienda propiedades según las preferencias del usuario.
 
-  Based on the following preferences, recommend properties that match the user's needs. Provide the response in JSON format.
+  Basándote en las siguientes preferencias, recomienda propiedades que coincidan con las necesidades del usuario. Proporciona la respuesta en formato JSON.
 
-  Location: {{{location}}}
-  Price Range: {{{priceRange}}}
-  Amenities: {{#each amenities}}{{{this}}}, {{/each}}
+  Ubicación: {{{location}}}
+  Rango de Precios: {{{priceRange}}}
+  Comodidades: {{#each amenities}}{{{this}}}, {{/each}}
   {{#if propertyType}}
-  Property Type: {{{propertyType}}}
+  Tipo de Propiedad: {{{propertyType}}}
   {{/if}}
   {{#if otherPreferences}}
-  Other Preferences: {{{otherPreferences}}}
+  Otras Preferencias: {{{otherPreferences}}}
   {{/if}}
 
-  Make sure to include property id, name, description, location, price, amenities and photo URL in the response.
+  Asegúrate de incluir el id, nombre, descripción, ubicación, precio, comodidades y URL de la foto de la propiedad en la respuesta.
   `,
 });
 

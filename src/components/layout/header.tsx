@@ -12,17 +12,17 @@ export function Header() {
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
-            All Properties
+            Todas las Propiedades
           </Link>
           <Link href="/#featured" className="text-foreground/80 hover:text-foreground transition-colors">
-            Featured
+            Destacadas
           </Link>
           <Link href="/#about" className="text-foreground/80 hover:text-foreground transition-colors">
-            About
+            Nosotros
           </Link>
         </nav>
         <Button asChild className='hidden md:flex'>
-          <Link href="/properties">Book Now</Link>
+          <Link href="/properties">Reservar Ahora</Link>
         </Button>
       </div>
     </header>

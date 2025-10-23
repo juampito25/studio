@@ -17,7 +17,7 @@ export default function Home() {
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
-            alt="Beautiful coastal view in Uruguay"
+            alt="Hermosa vista de la costa en Uruguay"
             fill
             className="object-cover -z-10 brightness-50"
             priority
@@ -26,14 +26,14 @@ export default function Home() {
         )}
         <div className="container px-4 md:px-6 animate-fade-in-up">
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter">
-            Your Perfect Stay in Uruguay
+            Tu Estancia Perfecta en Uruguay
           </h1>
           <p className="max-w-[700px] mx-auto mt-4 md:text-xl">
-            Discover unique homes and experiences. Unforgettable trips start with us.
+            Descubre casas y experiencias únicas. Viajes inolvidables comienzan con nosotros.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 transition-transform hover:scale-105">
-              <Link href="/properties">Explore Properties</Link>
+              <Link href="/properties">Explorar Propiedades</Link>
             </Button>
             <AiRecommendationTool />
           </div>
@@ -43,8 +43,8 @@ export default function Home() {
       <section id="featured" className="py-16 md:py-24 bg-background">
         <div className="container px-4 md:px-6">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Featured Properties</h2>
-            <p className="text-muted-foreground mt-2">Handpicked selection of our finest rentals.</p>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">Propiedades Destacadas</h2>
+            <p className="text-muted-foreground mt-2">Selección exclusiva de nuestros mejores alquileres.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {featuredProperties.map((property) => (
@@ -58,19 +58,19 @@ export default function Home() {
         <div className="container px-4 md:px-6">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="font-headline text-3xl md:text-4xl font-bold">Experience Uruguay Like a Local</h2>
+              <h2 className="font-headline text-3xl md:text-4xl font-bold">Vive Uruguay Como un Local</h2>
               <p className="mt-4 text-lg text-foreground/80">
-                At Stay Uruguay, we believe in authentic travel. Our properties are more than just a place to sleep; they are a gateway to the vibrant culture, stunning landscapes, and warm hospitality of Uruguay.
+                En Stay Uruguay, creemos en los viajes auténticos. Nuestras propiedades son más que un lugar para dormir; son una puerta de entrada a la vibrante cultura, los impresionantes paisajes y la cálida hospitalidad de Uruguay.
               </p>
               <p className="mt-4 text-foreground/80">
-                From the chic beaches of Punta del Este to the historic streets of Colonia del Sacramento, we have a place for every traveler. Founded by travel enthusiasts, our mission is to provide a seamless and memorable rental experience.
+                Desde las elegantes playas de Punta del Este hasta las históricas calles de Colonia del Sacramento, tenemos un lugar para cada viajero. Fundada por entusiastas de los viajes, nuestra misión es proporcionar una experiencia de alquiler memorable y sin complicaciones.
               </p>
             </div>
             <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
                 {aboutImage &&
                   <Image
                       src={aboutImage.imageUrl}
-                      alt="A charming street in Uruguay"
+                      alt="Una encantadora calle en Uruguay"
                       fill
                       className="object-cover transition-transform duration-500 hover:scale-105"
                       data-ai-hint={aboutImage.imageHint}
