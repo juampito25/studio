@@ -7,9 +7,9 @@ export type Property = {
   bathrooms: number;
   description: string;
   longDescription: string;
-  amenities: ('Wifi' | 'Parking' | 'Kitchen' | 'Pool' | 'AC' | 'TV')[];
+  amenities: string[];
   images: string[];
-  type: 'Apartment' | 'House' | 'Chalet' | 'Villa' | 'Glamping' | 'Hotel Boutique' | 'Lugar de Interés' | 'Gastronomía';
+  type: string;
   website?: string;
   instagram?: string;
   travelTips?: string;
