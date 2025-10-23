@@ -13,6 +13,9 @@ export const properties: Property[] = [
     longDescription: 'Escápese a esta impresionante casa moderna en el corazón de Punta del Este. Con impresionantes vistas al mar y acceso directo a una playa privada, esta propiedad es la escapada de lujo perfecta. La espaciosa sala de estar de planta abierta, la cocina gourmet totalmente equipada y la amplia terraza con una piscina infinita brindan el mejor entorno para la relajación y el entretenimiento.',
     amenities: ['Wifi', 'Parking', 'Kitchen', 'Pool', 'AC'],
     images: ['prop1-1', 'prop1-2', 'prop1-3'],
+    website: 'https://example.com',
+    instagram: '@stayuruguay',
+    travelTips: 'La mejor época para visitar es durante el verano (diciembre-febrero). No te pierdas la puesta de sol en Casapueblo. Asegúrate de probar el marisco fresco en el puerto.',
   },
   {
     id: '2',
@@ -26,6 +29,9 @@ export const properties: Property[] = [
     longDescription: 'Experimente la vibrante cultura de Montevideo desde este elegante y céntrico apartamento. Ubicado en la histórica Ciudad Vieja, estará a pasos de encantadores cafés, galerías de arte y el famoso Mercado del Puerto. El apartamento cuenta con un diseño elegante y moderno, cómodos espacios de vida y todas las comodidades necesarias para una escapada urbana memorable.',
     amenities: ['Wifi', 'Kitchen', 'AC', 'TV'],
     images: ['prop2-1', 'prop2-2', 'prop2-3'],
+    website: 'https://example.com',
+    instagram: '@stayuruguay',
+    travelTips: 'Explora la Ciudad Vieja a pie para descubrir joyas ocultas. Los domingos, visita la feria callejera de Tristán Narvaja. Disfruta de un espectáculo de tango por la noche.',
   },
   {
     id: '3',
@@ -39,6 +45,9 @@ export const properties: Property[] = [
     longDescription: 'Desconéctese y relájese en este acogedor chalet rústico enclavado en las serenas Sierras de Lavalleja. Rodeado de naturaleza, este es el refugio perfecto para practicar senderismo, observar aves o simplemente relajarse junto a la chimenea. El chalet combina el encanto rústico con las comodidades modernas, ofreciendo una experiencia única y tranquila.',
     amenities: ['Parking', 'Kitchen', 'Wifi'],
     images: ['prop3-1', 'prop3-2', 'prop3-3'],
+    website: 'https://example.com',
+    instagram: '@stayuruguay',
+    travelTips: 'Se recomienda un vehículo 4x4 para acceder a la propiedad. Empaca botas de montaña resistentes. El pueblo más cercano está a 20 minutos en coche, así que abastecete de víveres.',
   },
   {
     id: '4',
@@ -52,6 +61,9 @@ export const properties: Property[] = [
     longDescription: 'Disfrute de un lujo sin igual en esta villa exclusiva en el elegante pueblo costero de José Ignacio. Con una impresionante piscina infinita que se funde con el horizonte, amplias áreas de estar y cinco suites bellamente decoradas, esta propiedad ofrece una experiencia de clase mundial. Disfrute de servicios de chef privado, limpieza diaria y asistencia de conserjería para que su estancia sea inolvidable.',
     amenities: ['Wifi', 'Parking', 'Kitchen', 'Pool', 'AC', 'TV'],
     images: ['prop4-1', 'prop4-2', 'prop4-3'],
+    website: 'https://example.com',
+    instagram: '@stayuruguay',
+    travelTips: 'Haz reservaciones para cenar con anticipación, especialmente durante la temporada alta. Visita el icónico faro para disfrutar de vistas panorámicas. José Ignacio es conocido por su ambiente bohemio y chic.',
   },
   {
     id: '5',
@@ -65,6 +77,9 @@ export const properties: Property[] = [
     longDescription: 'Retroceda en el tiempo en esta encantadora casa histórica ubicada en una pintoresca calle empedrada en Colonia del Sacramento, declarada Patrimonio de la Humanidad por la UNESCO. La propiedad ha sido restaurada con mucho cariño para preservar su carácter colonial al tiempo que ofrece comodidades modernas para una estancia confortable. Explore el casco histórico, disfrute de las bodegas locales y relájese en su patio jardín privado.',
     amenities: ['Wifi', 'Kitchen', 'AC'],
     images: ['prop5-1', 'prop5-2'],
+    website: 'https://example.com',
+    instagram: '@stayuruguay',
+    travelTips: 'Usa zapatos cómodos para caminar por las calles empedradas. No te pierdas la Calle de los Suspiros. Alquila un carrito de golf para explorar la ciudad.',
   },
   {
     id: '6',
@@ -78,5 +93,8 @@ export const properties: Property[] = [
     longDescription: 'Disfrute de vistas panorámicas de la ciudad y el río desde este espacioso ático en el barrio de Pocitos de Montevideo. Lo más destacado de esta propiedad es la terraza privada en la azotea, completa con un área de barbacoa y cómodos asientos, perfecta para ver la puesta de sol. Con tres amplios dormitorios y un moderno espacio de vida de concepto abierto, este apartamento es ideal para familias o grupos.',
     amenities: ['Wifi', 'Parking', 'Kitchen', 'AC', 'TV'],
     images: ['prop6-1', 'prop6-2'],
+    website: 'https://example.com',
+    instagram: '@stayuruguay',
+    travelTips: 'Pasea por La Rambla, el paseo marítimo de Montevideo. Visita el Estadio Centenario si eres un aficionado al fútbol. Prueba el "chivito", el sándwich nacional de Uruguay.',
   },
 ];

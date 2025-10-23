@@ -3,9 +3,10 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
-import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin } from 'lucide-react';
+import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin, Globe, Instagram, Lightbulb } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
+import Link from 'next/link';
 
 type AmenityIconProps = {
   amenity: string;
@@ -85,8 +86,24 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
               </div>
           </div>
           <Separator className="my-6"/>
-          <div className="text-right">
-            <p className="text-3xl font-bold text-foreground">${property.price.toLocaleString()}<span className="text-base font-normal text-muted-foreground">/noche</span></p>
+           <div className="flex justify-between items-center">
+            <div className="flex gap-4">
+              {property.website && (
+                  <Link href={property.website} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                      <Globe className="h-6 w-6" />
+                      <span className="sr-only">Sitio Web</span>
+                  </Link>
+              )}
+              {property.instagram && (
+                  <Link href={`https://instagram.com/${property.instagram.substring(1)}`} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                      <Instagram className="h-6 w-6" />
+                      <span className="sr-only">Instagram</span>
+                  </Link>
+              )}
+            </div>
+            <div className="text-right">
+              <p className="text-3xl font-bold text-foreground">${property.price.toLocaleString()}<span className="text-base font-normal text-muted-foreground">/noche</span></p>
+            </div>
           </div>
         </div>
       </div>
@@ -94,6 +111,16 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
         <div className="md:col-span-3">
           <h2 className="font-headline text-2xl font-bold">Acerca de esta propiedad</h2>
           <p className="mt-4 text-foreground/80 whitespace-pre-line">{property.longDescription}</p>
+          
+          {property.travelTips && (
+            <div className="mt-8">
+              <h3 className="font-headline text-xl font-bold flex items-center gap-2">
+                <Lightbulb className="w-5 h-5 text-accent"/>
+                Consejos de Viaje
+              </h3>
+              <p className="mt-2 text-foreground/80">{property.travelTips}</p>
+            </div>
+          )}
         </div>
         <div className="md:col-span-2">
           <h2 className="font-headline text-2xl font-bold">Comodidades</h2>

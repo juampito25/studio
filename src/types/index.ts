@@ -10,4 +10,7 @@ export type Property = {
   amenities: ('Wifi' | 'Parking' | 'Kitchen' | 'Pool' | 'AC' | 'TV')[];
   images: string[];
   type: 'Apartment' | 'House' | 'Chalet' | 'Villa';
+  website?: string;
+  instagram?: string;
+  travelTips?: string;
 };
