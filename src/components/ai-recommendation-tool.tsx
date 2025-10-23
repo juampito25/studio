@@ -91,7 +91,7 @@ export function AiRecommendationTool() {
             Buscador de Lugares con IA
           </DialogTitle>
           <DialogDescription>
-            Dinos qué estás buscando y nuestra IA encontrará la opción perfecta para ti.
+            Describe tu aventura ideal y nuestra IA encontrará el rincón perfecto para ti.
           </DialogDescription>
         </DialogHeader>
         

@@ -29,7 +29,7 @@ export default function Home() {
             STAY in URUGUAY
           </h1>
           <p className="max-w-[700px] mx-auto mt-4 md:text-xl">
-            Descubre Uruguay de una manera diferente. Explora lugares únicos, tesoros ocultos y vive experiencias inolvidables.
+            Para el explorador moderno. Descubre tesoros ocultos y vive experiencias auténticas más allá de lo convencional.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 transition-transform hover:scale-105">
@@ -43,8 +43,8 @@ export default function Home() {
       <section id="featured" className="py-16 md:py-24 bg-background">
         <div className="container px-4 md:px-6">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Lugares Destacados</h2>
-            <p className="text-muted-foreground mt-2">Una selección de experiencias y lugares únicos.</p>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">Lugares Únicos</h2>
+            <p className="text-muted-foreground mt-2">Una selección de experiencias y rincones que no encontrarás en las guías tradicionales.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {featuredProperties.map((property) => (
@@ -60,10 +60,10 @@ export default function Home() {
             <div>
               <h2 className="font-headline text-3xl md:text-4xl font-bold">Vive Uruguay Como un Local</h2>
               <p className="mt-4 text-lg text-foreground/80">
-                En Stay Uruguay, creemos en los viajes auténticos. Nuestras propiedades son más que un lugar para dormir; son una puerta de entrada a la vibrante cultura, los impresionantes paisajes y la cálida hospitalidad de Uruguay.
+                En Stay Uruguay, creemos en los viajes auténticos. Te mostramos lugares que son más que un simple destino; son una puerta de entrada a la cultura vibrante, los paisajes impresionantes y la cálida hospitalidad de Uruguay.
               </p>
               <p className="mt-4 text-foreground/80">
-                Desde las elegantes playas de Punta del Este hasta las históricas calles de Colonia del Sacramento, tenemos un lugar para cada viajero. Fundada por entusiastas de los viajes, nuestra misión es proporcionar una experiencia de alquiler memorable y sin complicaciones.
+                 Nuestra misión es guiarte hacia una experiencia memorable, conectándote con la verdadera esencia del país, lejos de las multitudes.
               </p>
             </div>
             <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
