@@ -7,6 +7,7 @@ import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, M
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
 import Link from 'next/link';
+import { UserGeneratedContent } from '@/components/user-generated-content';
 
 type AmenityIconProps = {
   amenity: string;
@@ -137,6 +138,8 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
           </div>
         </div>
       </div>
+      <Separator className="my-12" />
+      <UserGeneratedContent propertyId={property.id} />
     </div>
   );
 }

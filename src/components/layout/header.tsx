@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Building2, Send } from 'lucide-react';
 import { Button } from '../ui/button';
+import { AuthButton } from '../auth-button';
 
 export function Header() {
   return (
@@ -21,12 +22,15 @@ export function Header() {
             Destacados
           </Link>
         </nav>
-        <Button asChild>
-          <Link href="/submit-place">
-            <Send className="mr-2 h-4 w-4" />
-            Envía tu Lugar
-          </Link>
-        </Button>
+        <div className="flex items-center gap-4">
+          <Button asChild>
+            <Link href="/submit-place">
+              <Send className="mr-2 h-4 w-4" />
+              Envía tu Lugar
+            </Link>
+          </Button>
+          <AuthButton />
+        </div>
       </div>
     </header>
   );
