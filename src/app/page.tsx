@@ -43,8 +43,8 @@ export default function Home() {
       <section id="featured" className="py-16 md:py-24 bg-background">
         <div className="container px-4 md:px-6">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Lugares Únicos</h2>
-            <p className="text-muted-foreground mt-2">Una selección de experiencias y rincones que no encontrarás en las guías tradicionales.</p>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold animate-fade-in-up [animation-delay:200ms]">Lugares Únicos</h2>
+            <p className="text-muted-foreground mt-2 animate-fade-in-up [animation-delay:400ms]">Una selección de experiencias y rincones que no encontrarás en las guías tradicionales.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {featuredProperties.map((property) => (
@@ -56,8 +56,8 @@ export default function Home() {
       
       <section id="about" className="py-16 md:py-24 bg-secondary text-secondary-foreground">
         <div className="container px-4 md:px-6 text-center">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold">Vive Uruguay Como un Local</h2>
-            <p className="mt-4 text-lg max-w-3xl mx-auto">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold animate-fade-in-up [animation-delay:200ms]">Vive Uruguay Como un Local</h2>
+            <p className="mt-4 text-lg max-w-3xl mx-auto animate-fade-in-up [animation-delay:400ms]">
               En Stay Uruguay, creemos en los viajes auténticos. Te mostramos lugares que son más que un simple destino; son una puerta de entrada a la cultura vibrante, los paisajes impresionantes y la cálida hospitalidad de Uruguay. Nuestra misión es guiarte hacia una experiencia memorable, conectándote con la verdadera esencia del país, lejos de las multitudes.
             </p>
         </div>
