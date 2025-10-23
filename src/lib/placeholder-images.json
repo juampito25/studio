@@ -1,3 +1,112 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Hero image of a beautiful sunset over the coast in Uruguay.",
+      "imageUrl": "https://images.unsplash.com/photo-1676164539863-612beb931dfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx1cnVndWF5JTIwc3Vuc2V0fGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "uruguay sunset"
+    },
+    {
+      "id": "about",
+      "description": "A charming cobblestone street in Colonia del Sacramento.",
+      "imageUrl": "https://images.unsplash.com/photo-1673009276557-da5200a3d387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1cnVndWF5JTIwc3RyZWV0fGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "uruguay street"
+    },
+    {
+      "id": "prop1-1",
+      "description": "Exterior of a modern beach house.",
+      "imageUrl": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMGhvdXNlfGVufDB8fHx8MTc2MTIxMjE1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach house"
+    },
+    {
+      "id": "prop1-2",
+      "description": "Living room of a modern beach house.",
+      "imageUrl": "https://images.unsplash.com/photo-1672860044506-e3ec09653e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc2MTE5ODQzOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern living room"
+    },
+    {
+      "id": "prop1-3",
+      "description": "Swimming pool of a modern beach house.",
+      "imageUrl": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG91c2UlMjBwb29sfGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house pool"
+    },
+    {
+      "id": "prop2-1",
+      "description": "Exterior of a city apartment.",
+      "imageUrl": "https://images.unsplash.com/photo-1594484208280-efa00f96fc21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcGFydG1lbnQlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjEyMDUyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment building"
+    },
+    {
+      "id": "prop2-2",
+      "description": "Interior of a city apartment with a view.",
+      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcGFydG1lbnQlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjExMzQxODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "apartment interior"
+    },
+    {
+      "id": "prop2-3",
+      "description": "Kitchen of a city apartment.",
+      "imageUrl": "https://images.unsplash.com/photo-1560185127-1902ccdc5094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2MTIyMDIzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "prop3-1",
+      "description": "Exterior of a rustic chalet in the countryside.",
+      "imageUrl": "https://images.unsplash.com/photo-1698611229428-4f69fe4e82ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxydXN0aWMlMjBjaGFsZXR8ZW58MHx8fHwxNzYxMjQyMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic chalet"
+    },
+    {
+      "id": "prop3-2",
+      "description": "Cozy living room with fireplace in a chalet.",
+      "imageUrl": "https://images.unsplash.com/photo-1610123172763-1f587473048f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3p5JTIwbGl2aW5nJTIwcm9vbXxlbnwwfHx8fDE3NjEyMzM0Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy living room"
+    },
+    {
+      "id": "prop3-3",
+      "description": "Bedroom in a rustic chalet.",
+      "imageUrl": "https://images.unsplash.com/photo-1617527042202-e588d3decc60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxydXN0aWMlMjBiZWRyb29tfGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic bedroom"
+    },
+    {
+      "id": "prop4-1",
+      "description": "Luxury villa with ocean view.",
+      "imageUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3NjExNzg4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury villa"
+    },
+    {
+      "id": "prop4-2",
+      "description": "Infinity pool of a luxury villa.",
+      "imageUrl": "https://images.unsplash.com/photo-1603085429201-64dadaec4061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbmZpbml0eSUyMHBvb2x8ZW58MHx8fHwxNzYxMTM3OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "infinity pool"
+    },
+    {
+      "id": "prop4-3",
+      "description": "Master bedroom with ocean view.",
+      "imageUrl": "https://images.unsplash.com/photo-1666433638132-16f0185d2fdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiZWRyb29tJTIwb2NlYW4lMjB2aWV3fGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bedroom ocean view"
+    },
+    {
+      "id": "prop5-1",
+      "description": "Charming house with a garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1586175554766-77513ac248d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3VzZSUyMGdhcmRlbnxlbnwwfHx8fDE3NjEyMDQwMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house garden"
+    },
+    {
+      "id": "prop5-2",
+      "description": "Patio of a charming house.",
+      "imageUrl": "https://images.unsplash.com/photo-1661351224676-f1b437f6a9c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3VzZSUyMHBhdGlvfGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house patio"
+    },
+    {
+      "id": "prop6-1",
+      "description": "Penthouse apartment with city views.",
+      "imageUrl": "https://images.unsplash.com/photo-1671712040394-c963de1f6de1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZW50aG91c2UlMjBhcGFydG1lbnR8ZW58MHx8fHwxNzYxMTg1NjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "penthouse apartment"
+    },
+    {
+      "id": "prop6-2",
+      "description": "Rooftop terrace of a penthouse.",
+      "imageUrl": "https://images.unsplash.com/photo-1493246318656-5bfd4cfb29b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb29mdG9wJTIwdGVycmFjZXxlbnwwfHx8fDE3NjEyMDQxNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rooftop terrace"
+    }
+  ]
 }

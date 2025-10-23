@@ -1,0 +1,112 @@
+import { properties } from '@/lib/data';
+import { notFound } from 'next/navigation';
+import Image from 'next/image';
+import { Badge } from '@/components/ui/badge';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
+import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin } from 'lucide-react';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Separator } from '@/components/ui/separator';
+
+type AmenityIconProps = {
+  amenity: string;
+};
+
+function AmenityIcon({ amenity }: AmenityIconProps) {
+  switch (amenity) {
+    case 'Wifi':
+      return <Wifi className="h-5 w-5 text-primary" />;
+    case 'Parking':
+      return <ParkingSquare className="h-5 w-5 text-primary" />;
+    case 'Kitchen':
+      return <Utensils className="h-5 w-5 text-primary" />;
+    case 'Pool':
+      return <Waves className="h-5 w-5 text-primary" />;
+    case 'AC':
+      return <Snowflake className="h-5 w-5 text-primary" />;
+    case 'TV':
+      return <Tv className="h-5 w-5 text-primary" />;
+    default:
+      return null;
+  }
+}
+
+export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+  const property = properties.find(p => p.id === params.id);
+
+  if (!property) {
+    notFound();
+  }
+
+  const propertyImages = property.images.map(id => PlaceHolderImages.find(img => img.id === id)).filter(Boolean);
+
+  return (
+    <div className="container mx-auto px-4 md:px-6 py-12">
+      <div className="grid md:grid-cols-5 gap-8">
+        <div className="md:col-span-3">
+          <Carousel className="rounded-xl overflow-hidden shadow-lg">
+            <CarouselContent>
+              {propertyImages.map((image, index) => (
+                <CarouselItem key={index}>
+                  <div className="aspect-video relative">
+                    {image && (
+                      <Image
+                        src={image.imageUrl}
+                        alt={`${property.name} - image ${index + 1}`}
+                        fill
+                        className="object-cover"
+                        data-ai-hint={image.imageHint}
+                        sizes="(max-width: 768px) 100vw, 60vw"
+                      />
+                    )}
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious className="left-4" />
+            <CarouselNext className="right-4" />
+          </Carousel>
+        </div>
+        <div className="md:col-span-2">
+          <Badge variant="secondary">{property.type}</Badge>
+          <h1 className="font-headline text-3xl md:text-4xl font-bold mt-2">{property.name}</h1>
+          <div className="flex items-center gap-2 text-muted-foreground text-lg mt-2">
+            <MapPin className="w-5 h-5"/>
+            <span>{property.location}</span>
+          </div>
+
+          <div className="flex gap-6 text-lg font-semibold mt-4">
+              <div className="flex items-center gap-2">
+                  <BedDouble className="w-5 h-5 text-primary" />
+                  <span>{property.bedrooms} Bedrooms</span>
+              </div>
+              <div className="flex items-center gap-2">
+                  <Bath className="w-5 h-5 text-primary" />
+                  <span>{property.bathrooms} Bathrooms</span>
+              </div>
+          </div>
+          <Separator className="my-6"/>
+          <div className="text-right">
+            <p className="text-3xl font-bold text-foreground">${property.price.toLocaleString()}<span className="text-base font-normal text-muted-foreground">/night</span></p>
+          </div>
+        </div>
+      </div>
+      <div className="mt-12 grid md:grid-cols-5 gap-8">
+        <div className="md:col-span-3">
+          <h2 className="font-headline text-2xl font-bold">About this property</h2>
+          <p className="mt-4 text-foreground/80 whitespace-pre-line">{property.longDescription}</p>
+        </div>
+        <div className="md:col-span-2">
+          <h2 className="font-headline text-2xl font-bold">Amenities</h2>
+          <div className="grid grid-cols-2 gap-4 mt-4">
+            {property.amenities.map(amenity => (
+              <div key={amenity} className="flex items-center gap-3">
+                <AmenityIcon amenity={amenity} />
+                <span className="font-medium">{amenity}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

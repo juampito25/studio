@@ -1,0 +1,20 @@
+import Link from 'next/link';
+import { Building2 } from 'lucide-react';
+
+export function Footer() {
+  return (
+    <footer className="bg-secondary mt-auto py-8">
+      <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="flex items-center gap-2">
+          <Building2 className="h-6 w-6 text-primary" />
+          <span className="font-headline text-xl font-bold text-foreground">Stay Uruguay</span>
+        </div>
+        <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Stay Uruguay. All rights reserved.</p>
+        <nav className="flex gap-4 text-sm">
+          <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</Link>
+          <Link href="#" className="text-muted-foreground hover:text-foreground transition-colors">Terms of Service</Link>
+        </nav>
+      </div>
+    </footer>
+  );
+}
