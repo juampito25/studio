@@ -1,6 +1,6 @@
 'use client';
 
-import { Dialog, DialogContent } from '@/components/ui/dialog';
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import Image from 'next/image';
 
 interface ImageLightboxProps {
@@ -16,6 +16,8 @@ export function ImageLightbox({ imageUrl, alt, isOpen, onClose }: ImageLightboxP
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="p-0 border-0 max-w-4xl bg-transparent">
+        <DialogTitle className="sr-only">Imagen Ampliada</DialogTitle>
+        <DialogDescription className="sr-only">{alt}</DialogDescription>
         <div className="relative aspect-video">
           <Image
             src={imageUrl}
