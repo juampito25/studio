@@ -17,6 +17,9 @@ export function Header() {
           <Logo className="h-16 w-auto" />
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
+          <Link href="/" className="text-foreground/80 hover:text-foreground transition-colors">
+            Inicio
+          </Link>
           <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
             Spots Ocultos
           </Link>
@@ -50,6 +53,9 @@ export function Header() {
               </SheetTrigger>
               <SheetContent side="right">
                 <nav className="grid gap-6 text-lg font-medium mt-12">
+                   <Link href="/" className="text-foreground/80 hover:text-foreground transition-colors">
+                    Inicio
+                  </Link>
                    <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
                     Spots Ocultos
                   </Link>
