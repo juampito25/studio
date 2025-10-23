@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { BedDouble, Bath, MapPin } from 'lucide-react';
+import { BedDouble, Bath, MapPin, Star } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 type PropertyCardProps = {
@@ -32,6 +32,10 @@ export function PropertyCard({ property }: PropertyCardProps) {
                                 <span className="text-muted-foreground">No image</span>
                             </div>
                         )}
+                         <div className="absolute top-3 right-3 bg-background/80 backdrop-blur-sm rounded-full px-3 py-1 flex items-center gap-1 text-sm font-semibold">
+                            <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" />
+                            <span>{property.rating.toFixed(1)}</span>
+                        </div>
                     </div>
                 </CardHeader>
                 <CardContent className="p-4 flex-grow">
@@ -52,10 +56,6 @@ export function PropertyCard({ property }: PropertyCardProps) {
                             <Bath className="w-4 h-4 text-primary" />
                             <span>{property.bathrooms}</span>
                         </div>
-                    </div>
-                    <div>
-                        <span className="text-xl font-bold text-foreground">${property.price.toLocaleString()}</span>
-                        <span className="text-sm text-muted-foreground">/noche</span>
                     </div>
                 </CardFooter>
             </Card>

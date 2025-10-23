@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
-import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin, Globe, Instagram, Lightbulb } from 'lucide-react';
+import { BedDouble, Bath, Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin, Globe, Instagram, Lightbulb, Star } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
 import Link from 'next/link';
@@ -68,7 +68,13 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
           </Carousel>
         </div>
         <div className="md:col-span-2">
-          <Badge variant="secondary">{property.type}</Badge>
+          <div className="flex justify-between items-start">
+            <Badge variant="secondary">{property.type}</Badge>
+            <div className="flex items-center gap-2 text-lg font-bold">
+              <Star className="w-5 h-5 text-yellow-400 fill-yellow-400" />
+              <span>{property.rating.toFixed(1)}</span>
+            </div>
+          </div>
           <h1 className="font-headline text-3xl md:text-4xl font-bold mt-2">{property.name}</h1>
           <div className="flex items-center gap-2 text-muted-foreground text-lg mt-2">
             <MapPin className="w-5 h-5"/>
@@ -100,9 +106,6 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
                       <span className="sr-only">Instagram</span>
                   </Link>
               )}
-            </div>
-            <div className="text-right">
-              <p className="text-3xl font-bold text-foreground">${property.price.toLocaleString()}<span className="text-base font-normal text-muted-foreground">/noche</span></p>
             </div>
           </div>
         </div>

@@ -13,7 +13,6 @@ import {z} from 'genkit';
 
 const PersonalizedPropertyRecommendationsInputSchema = z.object({
   location: z.string().describe('Ubicación preferida para la propiedad.'),
-  priceRange: z.string().describe('Rango de precios deseado para la propiedad.'),
   amenities: z.array(z.string()).describe('Lista de comodidades deseadas.'),
   propertyType: z.string().optional().describe('Opcional: Tipo de propiedad (e.g., apartamento, casa).'),
   otherPreferences: z.string().optional().describe('Opcional: Cualquier otra preferencia que el usuario pueda tener.'),
@@ -28,7 +27,7 @@ const PersonalizedPropertyRecommendationsOutputSchema = z.object({
       name: z.string().describe('Nombre de la propiedad.'),
       description: z.string().describe('Breve descripción de la propiedad.'),
       location: z.string().describe('Ubicación de la propiedad.'),
-      price: z.number().describe('Precio de la propiedad.'),
+      rating: z.number().describe('Calificación de la propiedad.'),
       amenities: z.array(z.string()).describe('Lista de comodidades que ofrece la propiedad.'),
       photo: z.string().describe('URL de la foto de la propiedad.'),
     })
@@ -52,7 +51,6 @@ const prompt = ai.definePrompt({
   Basándote en las siguientes preferencias, recomienda propiedades que coincidan con las necesidades del usuario. Proporciona la respuesta en formato JSON.
 
   Ubicación: {{{location}}}
-  Rango de Precios: {{{priceRange}}}
   Comodidades: {{#each amenities}}{{{this}}}, {{/each}}
   {{#if propertyType}}
   Tipo de Propiedad: {{{propertyType}}}
@@ -61,7 +59,7 @@ const prompt = ai.definePrompt({
   Otras Preferencias: {{{otherPreferences}}}
   {{/if}}
 
-  Asegúrate de incluir el id, nombre, descripción, ubicación, precio, comodidades y URL de la foto de la propiedad en la respuesta.
+  Asegúrate de incluir el id, nombre, descripción, ubicación, calificación, comodidades y URL de la foto de la propiedad en la respuesta.
   `,
 });
 

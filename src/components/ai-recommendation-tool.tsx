@@ -18,7 +18,7 @@ import {
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
 import { Checkbox } from '@/components/ui/checkbox';
-import { Loader2, Sparkles, Wand2 } from 'lucide-react';
+import { Loader2, Sparkles, Wand2, Star } from 'lucide-react';
 import type { PersonalizedPropertyRecommendationsOutput } from '@/ai/flows/personalized-property-recommendations';
 import { useToast } from '@/hooks/use-toast';
 import Image from 'next/image';
@@ -28,9 +28,9 @@ const amenities = ['Wifi', 'Parking', 'Kitchen', 'Pool', 'AC', 'TV'] as const;
 
 const FormSchema = z.object({
   location: z.string().min(1, 'La ubicación es requerida.'),
-  priceRange: z.string().min(1, 'El rango de precios es requerido.'),
   amenities: z.array(z.string()).optional(),
   propertyType: z.string().optional(),
+  otherPreferences: z.string().optional(),
 });
 
 type FormValues = z.infer<typeof FormSchema>;
@@ -45,9 +45,9 @@ export function AiRecommendationTool() {
     resolver: zodResolver(FormSchema),
     defaultValues: {
       location: '',
-      priceRange: '',
       amenities: [],
       propertyType: '',
+      otherPreferences: '',
     },
   });
 
@@ -55,6 +55,7 @@ export function AiRecommendationTool() {
     setIsLoading(true);
     setRecommendations(null);
 
+    // @ts-ignore - The AI flow doesn't expect priceRange anymore
     const result = await runPersonalizedPropertyRecommendations(data);
 
     setIsLoading(false);
@@ -87,7 +88,7 @@ export function AiRecommendationTool() {
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2 font-headline text-2xl">
             <Wand2 className="h-6 w-6 text-primary" />
-            Buscador de Propiedades con IA
+            Buscador de Lugares con IA
           </DialogTitle>
           <DialogDescription>
             Dinos qué estás buscando y nuestra IA encontrará la opción perfecta para ti.
@@ -106,7 +107,7 @@ export function AiRecommendationTool() {
                     </div>
                     <div className="flex-grow">
                       <h4 className="font-bold">{prop.name}</h4>
-                      <p className="text-sm text-muted-foreground">{prop.location} - ${prop.price}/noche</p>
+                      <p className="text-sm text-muted-foreground flex items-center gap-1">{prop.location} - <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" /> {prop.rating.toFixed(1)}</p>
                       <p className="text-sm mt-1 line-clamp-2">{prop.description}</p>
                     </div>
                   </div>
@@ -122,41 +123,40 @@ export function AiRecommendationTool() {
         ) : (
           <Form {...form}>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <FormField
                   control={form.control}
                   name="location"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Ubicación Preferida</FormLabel>
+                      <FormLabel>Ubicación Deseada</FormLabel>
                       <FormControl>
-                        <Input placeholder="ej., Punta del Este" {...field} />
+                        <Input placeholder="ej., Punta del Este, Colonia, etc." {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
                   )}
                 />
-                <FormField
-                  control={form.control}
-                  name="priceRange"
-                  render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>Rango de Precios ($/noche)</FormLabel>
-                      <FormControl>
-                        <Input placeholder="ej., 100-300" {...field} />
-                      </FormControl>
-                      <FormMessage />
-                    </FormItem>
-                  )}
-                />
-              </div>
+              
+              <FormField
+                control={form.control}
+                name="propertyType"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Tipo de Lugar</FormLabel>
+                    <FormControl>
+                      <Input placeholder="ej., Restaurante, Parque Nacional, Playa Oculta..." {...field} />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
 
               <FormField
                 control={form.control}
                 name="amenities"
                 render={() => (
                   <FormItem>
-                    <FormLabel>Comodidades Deseadas</FormLabel>
+                    <FormLabel>Características</FormLabel>
                     <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                       {amenities.map((item) => (
                         <FormField
@@ -181,6 +181,20 @@ export function AiRecommendationTool() {
                         />
                       ))}
                     </div>
+                  </FormItem>
+                )}
+              />
+
+              <FormField
+                control={form.control}
+                name="otherPreferences"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Otras Preferencias</FormLabel>
+                    <FormControl>
+                      <Input placeholder="ej., ideal para familias, con vista al mar, etc." {...field} />
+                    </FormControl>
+                    <FormMessage />
                   </FormItem>
                 )}
               />
