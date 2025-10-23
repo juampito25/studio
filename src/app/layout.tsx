@@ -6,8 +6,8 @@ import { Footer } from '@/components/layout/footer';
 import { FirebaseClientProvider } from '@/firebase';
 
 export const metadata: Metadata = {
-  title: 'Stay Uruguay',
-  description: 'Descubre Uruguay de una manera diferente. Explora lugares únicos y vive experiencias inolvidables.',
+  title: 'Stay Uruguay - Lugares Secretos y Turismo Alternativo',
+  description: 'Descubre los tesoros ocultos de Uruguay. Una guía para exploradores que buscan turismo alternativo y experiencias auténticas más allá de lo convencional.',
 };
 
 export default function RootLayout({

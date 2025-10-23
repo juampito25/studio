@@ -22,6 +22,7 @@ export default function Home() {
             className="object-cover -z-10 brightness-50"
             priority
             data-ai-hint={heroImage.imageHint}
+            sizes="100vw"
           />
         )}
         <div className="container px-4 md:px-6 animate-fade-in-up">

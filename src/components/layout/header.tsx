@@ -1,8 +1,13 @@
 import Link from 'next/link';
-import { Send } from 'lucide-react';
+import { Send, Menu } from 'lucide-react';
 import { Button } from '../ui/button';
 import { AuthButton } from '../auth-button';
 import { Logo } from '../logo';
+import {
+  Sheet,
+  SheetContent,
+  SheetTrigger,
+} from "@/components/ui/sheet"
 
 export function Header() {
   return (
@@ -26,13 +31,44 @@ export function Header() {
           </Link>
         </nav>
         <div className="flex items-center gap-4">
-          <Button asChild>
-            <Link href="/submit-place">
-              <Send className="mr-2 h-4 w-4" />
-              Envía tu Lugar
-            </Link>
-          </Button>
+          <div className='hidden sm:flex'>
+             <Button asChild>
+                <Link href="/submit-place">
+                  <Send className="mr-2 h-4 w-4" />
+                  Envía tu Lugar
+                </Link>
+              </Button>
+          </div>
           <AuthButton />
+          <div className="md:hidden">
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="outline" size="icon">
+                  <Menu className="h-6 w-6" />
+                  <span className="sr-only">Abrir menú</span>
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="right">
+                <nav className="grid gap-6 text-lg font-medium mt-12">
+                  <Link href="/" className="text-foreground/80 hover:text-foreground transition-colors">
+                    Inicio
+                  </Link>
+                  <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
+                    Lugares
+                  </Link>
+                  <Link href="/#featured" className="text-foreground/80 hover:text-foreground transition-colors">
+                    Destacados
+                  </Link>
+                  <Link href="/contacto" className="text-foreground/80 hover:text-foreground transition-colors">
+                    Contacto
+                  </Link>
+                   <Link href="/submit-place" className="text-foreground/80 hover:text-foreground transition-colors">
+                    Envía tu Lugar
+                  </Link>
+                </nav>
+              </SheetContent>
+            </Sheet>
+          </div>
         </div>
       </div>
     </header>
