@@ -36,7 +36,7 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-export default async function PropertyDetailsPage({ params }: { params: { id: string } }) {
+export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
 
