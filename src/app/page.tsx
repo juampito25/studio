@@ -54,29 +54,12 @@ export default function Home() {
         </div>
       </section>
       
-      <section id="about" className="py-16 md:py-24 bg-secondary">
-        <div className="container px-4 md:px-6">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="font-headline text-3xl md:text-4xl font-bold">Vive Uruguay Como un Local</h2>
-              <p className="mt-4 text-lg text-foreground/80">
-                En Stay Uruguay, creemos en los viajes auténticos. Te mostramos lugares que son más que un simple destino; son una puerta de entrada a la cultura vibrante, los paisajes impresionantes y la cálida hospitalidad de Uruguay.
-              </p>
-              <p className="mt-4 text-foreground/80">
-                 Nuestra misión es guiarte hacia una experiencia memorable, conectándote con la verdadera esencia del país, lejos de las multitudes.
-              </p>
-            </div>
-            <div className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-lg">
-                {aboutImage &&
-                  <Image
-                      src={aboutImage.imageUrl}
-                      alt="Una encantadora calle en Uruguay"
-                      fill
-                      className="object-cover transition-transform duration-500 hover:scale-105"
-                      data-ai-hint={aboutImage.imageHint}
-                  />}
-            </div>
-          </div>
+      <section id="about" className="py-16 md:py-24 bg-secondary text-secondary-foreground">
+        <div className="container px-4 md:px-6 text-center">
+            <h2 className="font-headline text-3xl md:text-4xl font-bold">Vive Uruguay Como un Local</h2>
+            <p className="mt-4 text-lg max-w-3xl mx-auto">
+              En Stay Uruguay, creemos en los viajes auténticos. Te mostramos lugares que son más que un simple destino; son una puerta de entrada a la cultura vibrante, los paisajes impresionantes y la cálida hospitalidad de Uruguay. Nuestra misión es guiarte hacia una experiencia memorable, conectándote con la verdadera esencia del país, lejos de las multitudes.
+            </p>
         </div>
       </section>
     </>

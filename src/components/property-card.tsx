@@ -1,9 +1,8 @@
 import type { Property } from '@/types';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Card, CardContent, CardHeader } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { MapPin, Star } from 'lucide-react';
+import { Card } from '@/components/ui/card';
+import { MapPin } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 type PropertyCardProps = {
@@ -15,37 +14,32 @@ export function PropertyCard({ property }: PropertyCardProps) {
   
     return (
         <Link href={`/properties/${property.id}`} className="group block h-full">
-            <Card className="overflow-hidden h-full flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-                <CardHeader className="p-0">
-                    <div className="relative aspect-[4/3] w-full">
-                        {mainImage ? (
-                            <Image
-                                src={mainImage.imageUrl}
-                                alt={property.name}
-                                fill
-                                className="object-cover transition-transform duration-500 group-hover:scale-105"
-                                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                                data-ai-hint={mainImage.imageHint}
-                            />
-                        ) : (
-                            <div className="w-full h-full bg-muted flex items-center justify-center">
-                                <span className="text-muted-foreground">No image</span>
-                            </div>
-                        )}
-                         <div className="absolute top-3 right-3 bg-background/80 backdrop-blur-sm rounded-full px-3 py-1 flex items-center gap-1 text-sm font-semibold">
-                            <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" />
-                            <span>{property.rating.toFixed(1)}</span>
+            <Card className="overflow-hidden h-full flex flex-col transition-all duration-300 shadow-md hover:shadow-2xl">
+                <div className="relative aspect-[3/4] w-full">
+                    {mainImage ? (
+                        <Image
+                            src={mainImage.imageUrl}
+                            alt={property.name}
+                            fill
+                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                            data-ai-hint={mainImage.imageHint}
+                        />
+                    ) : (
+                        <div className="w-full h-full bg-muted flex items-center justify-center">
+                            <span className="text-muted-foreground">No image</span>
+                        </div>
+                    )}
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                    <div className="absolute bottom-0 left-0 p-4 text-white">
+                         <span className="text-xs font-semibold uppercase tracking-wider bg-accent text-accent-foreground px-2 py-1 rounded-full">{property.type}</span>
+                        <h3 className="font-headline text-2xl mt-2 font-bold leading-tight">{property.name}</h3>
+                        <div className="flex items-center gap-2 text-sm mt-1">
+                            <MapPin className="w-4 h-4"/>
+                            <span>{property.location}</span>
                         </div>
                     </div>
-                </CardHeader>
-                <CardContent className="p-4 flex-grow">
-                    <Badge variant="secondary" className="mb-2">{property.type}</Badge>
-                    <h3 className="font-headline text-xl mb-2 group-hover:text-accent transition-colors font-semibold leading-tight">{property.name}</h3>
-                    <div className="flex items-center gap-2 text-muted-foreground text-sm">
-                        <MapPin className="w-4 h-4"/>
-                        <span>{property.location}</span>
-                    </div>
-                </CardContent>
+                </div>
             </Card>
         </Link>
     );
