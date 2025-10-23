@@ -1,9 +1,9 @@
 import type { Property } from '@/types';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
+import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { BedDouble, Bath, MapPin, Star } from 'lucide-react';
+import { MapPin, Star } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 type PropertyCardProps = {
@@ -46,22 +46,6 @@ export function PropertyCard({ property }: PropertyCardProps) {
                         <span>{property.location}</span>
                     </div>
                 </CardContent>
-                <CardFooter className="p-4 border-t flex justify-between items-center">
-                    <div className="flex gap-4 text-sm font-semibold">
-                        {property.bedrooms > 0 && (
-                          <div className="flex items-center gap-1.5" title={`${property.bedrooms} dormitorios`}>
-                              <BedDouble className="w-4 h-4 text-primary" />
-                              <span>{property.bedrooms}</span>
-                          </div>
-                        )}
-                        {property.bathrooms > 0 && (
-                          <div className="flex items-center gap-1.5" title={`${property.bathrooms} baños`}>
-                              <Bath className="w-4 h-4 text-primary" />
-                              <span>{property.bathrooms}</span>
-                          </div>
-                        )}
-                    </div>
-                </CardFooter>
             </Card>
         </Link>
     );
