@@ -9,7 +9,7 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2 transition-transform hover:scale-105">
           <Building2 className="h-7 w-7 text-primary" />
-          <span className="font-headline text-2xl font-bold text-foreground">Stay Uruguay</span>
+          <span className="font-headline text-2xl font-bold text-foreground">STAY in URUGUAY</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           <Link href="/" className="text-foreground/80 hover:text-foreground transition-colors">

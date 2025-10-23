@@ -7,7 +7,7 @@ import { FirebaseClientProvider } from '@/firebase';
 
 export const metadata: Metadata = {
   title: 'Stay Uruguay',
-  description: 'Encuentra la propiedad de alquiler perfecta en Uruguay.',
+  description: 'Descubre Uruguay de una manera diferente. Explora lugares únicos y vive experiencias inolvidables.',
 };
 
 export default function RootLayout({

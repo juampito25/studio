@@ -3,110 +3,110 @@
     {
       "id": "hero",
       "description": "Hero image of a beautiful sunset over the coast in Uruguay.",
-      "imageUrl": "https://images.unsplash.com/photo-1676164539863-612beb931dfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx1cnVndWF5JTIwc3Vuc2V0fGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "uruguay sunset"
+      "imageUrl": "https://images.unsplash.com/photo-1544992333-56b0d2a2c110?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "uruguay coast"
     },
     {
       "id": "about",
       "description": "A charming cobblestone street in Colonia del Sacramento.",
-      "imageUrl": "https://images.unsplash.com/photo-1673009276557-da5200a3d387?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1cnVndWF5JTIwc3RyZWV0fGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "uruguay street"
+      "imageUrl": "https://images.unsplash.com/photo-1581454659983-db115456c641?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Colonia del Sacramento"
     },
     {
       "id": "prop1-1",
-      "description": "Exterior of a modern beach house.",
-      "imageUrl": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMGhvdXNlfGVufDB8fHx8MTc2MTIxMjE1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "beach house"
+      "description": "The iconic 'La Mano' sculpture on the beach in Punta del Este.",
+      "imageUrl": "https://images.unsplash.com/photo-1584823537873-a616788a4593?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Punta del Este"
     },
     {
       "id": "prop1-2",
-      "description": "Living room of a modern beach house.",
-      "imageUrl": "https://images.unsplash.com/photo-1672860044506-e3ec09653e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc2MTE5ODQzOXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "modern living room"
+      "description": "Luxurious modern living room with a coastal view.",
+      "imageUrl": "https://images.unsplash.com/photo-1615529182904-a48062a24a62?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "luxury living room"
     },
     {
       "id": "prop1-3",
-      "description": "Swimming pool of a modern beach house.",
-      "imageUrl": "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG91c2UlMjBwb29sfGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "house pool"
+      "description": "Infinity pool overlooking the ocean at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1543997630-d79a544673c6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "infinity pool sunset"
     },
     {
       "id": "prop2-1",
-      "description": "Exterior of a city apartment.",
-      "imageUrl": "https://images.unsplash.com/photo-1594484208280-efa00f96fc21?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcGFydG1lbnQlMjBidWlsZGluZ3xlbnwwfHx8fDE3NjEyMDUyODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "apartment building"
+      "description": "Salvo Palace (Palacio Salvo) in Montevideo's Plaza Independencia.",
+      "imageUrl": "https://images.unsplash.com/photo-1558202069-14a275a7b637?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Palacio Salvo Montevideo"
     },
     {
       "id": "prop2-2",
-      "description": "Interior of a city apartment with a view.",
-      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhcGFydG1lbnQlMjBpbnRlcmlvcnxlbnwwfHx8fDE3NjExMzQxODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "apartment interior"
+      "description": "Interior of a stylish apartment in Montevideo.",
+      "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Montevideo apartment"
     },
     {
       "id": "prop2-3",
-      "description": "Kitchen of a city apartment.",
-      "imageUrl": "https://images.unsplash.com/photo-1560185127-1902ccdc5094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2MTIyMDIzNHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "modern kitchen"
+      "description": "The Pocitos beach neighborhood in Montevideo.",
+      "imageUrl": "https://images.unsplash.com/photo-1629132649035-7a4907954131?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Pocitos Montevideo"
     },
     {
       "id": "prop3-1",
-      "description": "Exterior of a rustic chalet in the countryside.",
-      "imageUrl": "https://images.unsplash.com/photo-1698611229428-4f69fe4e82ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxydXN0aWMlMjBjaGFsZXR8ZW58MHx8fHwxNzYxMjQyMDAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "rustic chalet"
+      "description": "Villa Serrana, a scenic mountain village in Lavalleja.",
+      "imageUrl": "https://images.unsplash.com/photo-1588766372544-d899e6833139?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Villa Serrana Lavalleja"
     },
     {
       "id": "prop3-2",
-      "description": "Cozy living room with fireplace in a chalet.",
-      "imageUrl": "https://images.unsplash.com/photo-1610123172763-1f587473048f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3p5JTIwbGl2aW5nJTIwcm9vbXxlbnwwfHx8fDE3NjEyMzM0Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cozy living room"
+      "description": "Cozy living room with a fireplace in a cabin.",
+      "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "cozy cabin"
     },
     {
       "id": "prop3-3",
-      "description": "Bedroom in a rustic chalet.",
-      "imageUrl": "https://images.unsplash.com/photo-1617527042202-e588d3decc60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxydXN0aWMlMjBiZWRyb29tfGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "rustic bedroom"
+      "description": "Rolling hills of Lavalleja, Uruguay.",
+      "imageUrl": "https://live.staticflickr.com/5286/5323956973_633633b433_b.jpg",
+      "imageHint": "Lavalleja hills"
     },
     {
       "id": "prop4-1",
-      "description": "Luxury villa with ocean view.",
-      "imageUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB2aWxsYXxlbnwwfHx8fDE3NjExNzg4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "luxury villa"
+      "description": "The lighthouse of José Ignacio at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1632724898920-3363f9e387d6?q=80&w=2037&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Jose Ignacio lighthouse"
     },
     {
       "id": "prop4-2",
-      "description": "Infinity pool of a luxury villa.",
-      "imageUrl": "https://images.unsplash.com/photo-1603085429201-64dadaec4061?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxpbmZpbml0eSUyMHBvb2x8ZW58MHx8fHwxNzYxMTM3OTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "infinity pool"
+      "description": "A chic beach club in José Ignacio.",
+      "imageUrl": "https://images.unsplash.com/photo-1542213483-354343723438?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Jose Ignacio beach club"
     },
     {
       "id": "prop4-3",
-      "description": "Master bedroom with ocean view.",
-      "imageUrl": "https://images.unsplash.com/photo-1666433638132-16f0185d2fdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiZWRyb29tJTIwb2NlYW4lMjB2aWV3fGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "bedroom ocean view"
+      "description": "Stylish bedroom in a luxury villa.",
+      "imageUrl": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "luxury bedroom"
     },
     {
       "id": "prop5-1",
-      "description": "Charming house with a garden.",
-      "imageUrl": "https://images.unsplash.com/photo-1586175554766-77513ac248d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3VzZSUyMGdhcmRlbnxlbnwwfHx8fDE3NjEyMDQwMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "house garden"
+      "description": "The historic lighthouse of Colonia del Sacramento.",
+      "imageUrl": "https://images.unsplash.com/photo-1581454659983-db115456c641?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Colonia lighthouse"
     },
     {
       "id": "prop5-2",
-      "description": "Patio of a charming house.",
-      "imageUrl": "https://images.unsplash.com/photo-1661351224676-f1b437f6a9c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3VzZSUyMHBhdGlvfGVufDB8fHx8MTc2MTI0MjAwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "house patio"
+      "description": "Vintage car on a cobblestone street in Colonia.",
+      "imageUrl": "https://images.unsplash.com/photo-1563836169992-073ff5390544?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Colonia vintage car"
     },
     {
       "id": "prop6-1",
-      "description": "Penthouse apartment with city views.",
-      "imageUrl": "https://images.unsplash.com/photo-1671712040394-c963de1f6de1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZW50aG91c2UlMjBhcGFydG1lbnR8ZW58MHx8fHwxNzYxMTg1NjQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "penthouse apartment"
+      "description": "The World Trade Center complex in Montevideo.",
+      "imageUrl": "https://images.unsplash.com/photo-1627889679907-b7c05b9f1d56?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Montevideo WTC"
     },
     {
       "id": "prop6-2",
-      "description": "Rooftop terrace of a penthouse.",
-      "imageUrl": "https://images.unsplash.com/photo-1493246318656-5bfd4cfb29b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyb29mdG9wJTIwdGVycmFjZXxlbnwwfHx8fDE3NjEyMDQxNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "rooftop terrace"
+      "description": "Rooftop view over Montevideo at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1618776899999-d8922899d9b1?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "Montevideo rooftop"
     }
   ]
 }

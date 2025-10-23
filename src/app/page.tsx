@@ -26,10 +26,10 @@ export default function Home() {
         )}
         <div className="container px-4 md:px-6 animate-fade-in-up">
           <h1 className="font-headline text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter">
-            Tu Estancia Perfecta en Uruguay
+            STAY in URUGUAY
           </h1>
           <p className="max-w-[700px] mx-auto mt-4 md:text-xl">
-            Descubre casas y experiencias únicas. Viajes inolvidables comienzan con nosotros.
+            Descubre Uruguay de una manera diferente. Explora lugares únicos, tesoros ocultos y vive experiencias inolvidables.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 transition-transform hover:scale-105">
