@@ -1,0 +1,119 @@
+/**
+ * @file Firestore Security Rules
+ * @core-philosophy This ruleset enforces a user-centric model where users own their data and can contribute to public content. Data is segregated into user-owned profiles and property-related content (comments, photos).
+ * @data-structure
+ *   - /properties/{propertyId}: Public property information.
+ *   - /properties/{propertyId}/comments/{commentId}: Comments on properties, created by users.
+ *   - /properties/{propertyId}/userPhotos/{userPhotoId}: Photos of properties uploaded by users.
+ *   - /users/{userId}: User profile information.
+ * @key-security-decisions
+ *   - Users can only manage their own profile data.
+ *   - Anyone can read property information, comments, and photos.
+ *   - Only authenticated users can create comments and upload photos.
+ *   - Data validation is relaxed in this prototype to allow for rapid schema iteration, but authorization is strictly enforced.
+ * @denormalization-for-authorization User IDs are denormalized in comments and userPhotos to enable simple, performant ownership checks without additional reads.
+ * @structural-segregation Comments and user photos are stored in subcollections of properties, enabling fine-grained access control and efficient data retrieval.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    /**
+     * @description Rules for managing property information.
+     * @path /properties/{propertyId}
+     * @allow (get, list): Any user can read property information.
+     * @allow (create, update, delete): Not allowed (public read, owner-only write is NOT implemented yet)
+     * @deny (create): Always denied in this version.
+     * @deny (update): Always denied in this version.
+     * @deny (delete): Always denied in this version.
+     * @principle Public read, owner-only write requires a property owner field, but this entity is missing it, writes are denied for now.
+     */
+    match /properties/{propertyId} {
+      allow get, list: if true;
+      allow create, update, delete: if false; // TODO: Add owner validation once the schema is updated with an ownership field.
+    }
+
+    /**
+     * @description Rules for managing comments on properties.
+     * @path /properties/{propertyId}/comments/{commentId}
+     * @allow (get, list): Any user can read comments for a property.
+     * @allow (create): Only authenticated users can create comments.
+     * @allow (update, delete): Only the user who created the comment can update or delete it.
+     * @deny (create): Denied if the user is not authenticated.
+     * @deny (update): Denied if the user is not the owner of the comment.
+     * @deny (delete): Denied if the user is not the owner of the comment.
+     * @principle Enforces user ownership for comment modifications and deletions.
+     */
+    match /properties/{propertyId}/comments/{commentId} {
+      allow get, list: if true;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update: if isExistingOwner(request.auth.uid, resource.data.userId);
+      allow delete: if isExistingOwner(request.auth.uid, resource.data.userId);
+    }
+
+    /**
+     * @description Rules for managing user photos associated with properties.
+     * @path /properties/{propertyId}/userPhotos/{userPhotoId}
+     * @allow (get, list): Any user can read user photos for a property.
+     * @allow (create): Only authenticated users can upload photos.
+     * @allow (update, delete): Only the user who uploaded the photo can update or delete it.
+     * @deny (create): Denied if the user is not authenticated.
+     * @deny (update): Denied if the user is not the owner of the photo.
+     * @deny (delete): Denied if the user is not the owner of the photo.
+     * @principle Enforces user ownership for photo modifications and deletions.
+     */
+    match /properties/{propertyId}/userPhotos/{userPhotoId} {
+      allow get, list: if true;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update: if isExistingOwner(request.auth.uid, resource.data.userId);
+      allow delete: if isExistingOwner(request.auth.uid, resource.data.userId);
+    }
+
+    /**
+     * @description Rules for managing user profile information.
+     * @path /users/{userId}
+     * @allow (get): Any user can read any user's profile information.
+     * @allow (create): Only the user themselves can create their profile.
+     * @allow (update, delete): Only the user themselves can update or delete their profile.
+     * @deny (create): Denied if the user ID in the path does not match the authenticated user's ID.
+     * @deny (update): Denied if the user ID in the path does not match the authenticated user's ID.
+     * @deny (delete): Denied if the user ID in the path does not match the authenticated user's ID.
+     * @principle Enforces document ownership for user profiles, ensuring that only the user can modify their own data.
+     */
+    match /users/{userId} {
+      allow get, list: if isOwner(userId);
+      allow create: if isOwner(userId) && request.resource.data.id == request.auth.uid;
+      allow update: if isExistingOwner(userId, userId) && request.resource.data.id == resource.data.id;
+      allow delete: if isExistingOwner(userId, userId);
+    }
+
+    // --- Helper functions ---
+
+    /**
+     * @description Checks if the user is signed in.
+     * @return {bool} True if the user is signed in, false otherwise.
+     */
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    /**
+     * @description Checks if the user is the owner of the document based on the userId in the path.
+     * @param {string} userId The user ID from the path.
+     * @return {bool} True if the user is the owner, false otherwise.
+     */
+    function isOwner(userId) {
+      return request.auth.uid == userId;
+    }
+
+    /**
+     * @description Checks if the user is the owner of the document based on the userId in the data and that resource exists.
+     * @param {string} userId The user ID from the request.
+     * @param {string} resourceUserId The user ID from the resource data.
+     * @return {bool} True if the user is the owner and the resource exists, false otherwise.
+     */
+    function isExistingOwner(userId, resourceUserId) {
+        return isOwner(userId) && userId == resourceUserId && resource != null;
+    }
+  }
+}

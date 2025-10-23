@@ -1,0 +1,238 @@
+{
+  "entities": {
+    "Property": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Property",
+      "type": "object",
+      "description": "Represents a rental property in Uruguay.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the Property entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the property."
+        },
+        "location": {
+          "type": "string",
+          "description": "Location of the property (e.g., city, neighborhood)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the property."
+        },
+        "price": {
+          "type": "number",
+          "description": "Price of the property."
+        },
+        "amenities": {
+          "type": "array",
+          "description": "List of amenities offered by the property.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "imageUrls": {
+          "type": "array",
+          "description": "List of image URLs for the property.",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "location",
+        "description",
+        "price"
+      ]
+    },
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the User entity."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the user."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address of the user.",
+          "format": "email"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "email"
+      ]
+    },
+    "Comment": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Comment",
+      "type": "object",
+      "description": "Represents a user comment on a property.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the Comment entity."
+        },
+        "propertyId": {
+          "type": "string",
+          "description": "Reference to Property. (Relationship: Property 1:N Comment)"
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Comment)"
+        },
+        "text": {
+          "type": "string",
+          "description": "The comment text."
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Timestamp of when the comment was created.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "propertyId",
+        "userId",
+        "text",
+        "createdAt"
+      ]
+    },
+    "UserPhoto": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "UserPhoto",
+      "type": "object",
+      "description": "Represents a photo uploaded by a user related to a property.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the UserPhoto entity."
+        },
+        "propertyId": {
+          "type": "string",
+          "description": "Reference to Property. (Relationship: Property 1:N UserPhoto)"
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N UserPhoto)"
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of the uploaded image."
+        },
+        "description": {
+          "type": "string",
+          "description": "Optional description of the photo."
+        },
+        "uploadDate": {
+          "type": "string",
+          "description": "Timestamp of when the photo was uploaded.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "propertyId",
+        "userId",
+        "imageUrl",
+        "uploadDate"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/properties/{propertyId}",
+        "definition": {
+          "entityName": "Property",
+          "schema": {
+            "$ref": "#/backend/entities/Property"
+          },
+          "description": "Stores property information.",
+          "params": [
+            {
+              "name": "propertyId",
+              "description": "Unique identifier for the property."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/properties/{propertyId}/comments/{commentId}",
+        "definition": {
+          "entityName": "Comment",
+          "schema": {
+            "$ref": "#/backend/entities/Comment"
+          },
+          "description": "Stores comments for a specific property. Includes denormalized 'userId' for authorization independence.",
+          "params": [
+            {
+              "name": "propertyId",
+              "description": "Unique identifier for the property."
+            },
+            {
+              "name": "commentId",
+              "description": "Unique identifier for the comment."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/properties/{propertyId}/userPhotos/{userPhotoId}",
+        "definition": {
+          "entityName": "UserPhoto",
+          "schema": {
+            "$ref": "#/backend/entities/UserPhoto"
+          },
+          "description": "Stores user photos for a specific property. Includes denormalized 'userId' for authorization independence.",
+          "params": [
+            {
+              "name": "propertyId",
+              "description": "Unique identifier for the property."
+            },
+            {
+              "name": "userPhotoId",
+              "description": "Unique identifier for the user photo."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "User",
+          "schema": {
+            "$ref": "#/backend/entities/User"
+          },
+          "description": "Stores user profile information.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "Unique identifier for the user, matching the Firebase Auth UID."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore structure is designed to allow users to comment on properties and upload photos related to their experiences.  The structure prioritizes authorization independence by denormalizing user IDs into the `comments` and `userPhotos` subcollections. This avoids the need for `get()` calls in security rules to verify user identity, enabling atomic operations and improving security rule performance. Structural segregation is enforced by placing comments and photos within property-specific subcollections.  Path-based ownership is used for user data (profile). The structure also facilitates QAPs (Queries Are Not Filters) by ensuring that listing comments or photos for a property can be done securely without filtering based on user roles or permissions within the query itself.  All `comment` and `userPhoto` documents within a property inherit the property's authorization context.\n"
+  }
+}
