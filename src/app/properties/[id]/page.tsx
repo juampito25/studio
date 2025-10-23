@@ -32,7 +32,7 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+export default async function PropertyDetailsPage({ params }: { params: { id: string } }) {
   const property = properties.find(p => p.id === params.id);
 
   if (!property) {
