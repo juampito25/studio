@@ -1,19 +1,19 @@
 
 'use client';
 
-import { properties } from '@/lib/data';
+import { useState } from 'react';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import { Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin, Globe, Instagram, Lightbulb, Star, Map } from 'lucide-react';
+import { properties } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
 import Link from 'next/link';
 import { UserGeneratedContent } from '@/components/user-generated-content';
 import { ImageLightbox } from '@/components/image-lightbox';
-import { Property } from '@/types';
-import { useState } from 'react';
+import type { Property } from '@/types';
 
 type AmenityIconProps = {
   amenity: string;
@@ -38,14 +38,9 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
-  const property = properties.find(p => p.id === params.id);
+function ClientPropertyDetails({ property }: { property: Property }) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
-
-  if (!property) {
-    notFound();
-  }
 
   const propertyImages = property.images.map(id => PlaceHolderImages.find(img => img.id === id)).filter(Boolean);
 
@@ -161,4 +156,14 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
       />
     </div>
   );
+}
+
+export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+  const property = properties.find(p => p.id === params.id);
+
+  if (!property) {
+    notFound();
+  }
+
+  return <ClientPropertyDetails property={property} />;
 }
