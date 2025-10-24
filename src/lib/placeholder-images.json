@@ -57,7 +57,7 @@
     {
       "id": "prop3-1",
       "description": "Laguna de Rocha, a coastal lagoon in Uruguay.",
-      "imageUrl": "https://live.staticflickr.com/7438/27339322301_f2f796231d_b.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1629807498700-95b34e44f8b9?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "Laguna de Rocha"
     },
     {
@@ -75,7 +75,7 @@
     {
       "id": "prop4-1",
       "description": "The lighthouse of José Ignacio at sunset.",
-      "imageUrl": "https://images.unsplash.com/photo-1632724898920-3363f9e387d6?q=80&w=2037&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1697734325499-13e63b63297a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "Jose Ignacio lighthouse"
     },
     {
@@ -105,7 +105,7 @@
     {
       "id": "prop6-1",
       "description": "Inside Montevideo's Mercado del Puerto.",
-      "imageUrl": "https://live.staticflickr.com/5086/5349520934_03de3e35cf_b.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1579736349348-a0fde2c35f99?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "Montevideo market"
     },
     {
@@ -147,7 +147,7 @@
     {
       "id": "prop7-6",
       "description": "A person experiencing the cold chamber at Museo Andes 1972.",
-      "imageUrl": "/andes-cold-chamber.jpeg",
+      "imageUrl": "https://images.unsplash.com/photo-1549477028-52f25b5d3597?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "Andes museum cold chamber"
     }
   ]
