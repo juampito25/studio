@@ -25,7 +25,7 @@ export const properties: Property[] = [
     longDescription:
       'Dedicado a la memoria de las 29 personas que fallecieron en el accidente aéreo de los Andes en 1972, este museo es un homenaje conmovedor a la resiliencia y la supervivencia humana. Narra la historia de los 16 sobrevivientes que resistieron 72 días en las montañas. Una experiencia emotiva y profundamente humana.',
     amenities: ['Historia', 'Cultura', 'Exhibición interactiva'],
-    images: ['prop7-1', 'prop7-2', 'prop7-3', 'prop7-4', 'prop7-5', 'prop7-6'],
+    images: ['prop7-6', 'prop7-1', 'prop7-2', 'prop7-3', 'prop7-4', 'prop7-5'],
     type: 'Museo',
     website: 'http://www.mandes.uy/',
     instagram: 'https://www.instagram.com/museoandes1972/',
