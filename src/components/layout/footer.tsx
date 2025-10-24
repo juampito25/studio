@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="bg-secondary mt-auto py-8">
       <div className="container mx-auto px-4 md:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="flex items-center gap-2">
-          <Logo className="h-14 w-auto" />
+          <Logo className="h-14 w-28" />
         </div>
         <nav className="flex items-center gap-4 text-sm">
           <Link href="/contacto" className="text-muted-foreground hover:text-foreground transition-colors">Contacto</Link>

@@ -14,7 +14,7 @@ export function Header() {
     <header className="bg-background/80 backdrop-blur-sm sticky top-0 z-40 border-b">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2 transition-transform hover:scale-105">
-          <Logo className="h-16 w-auto" />
+          <Logo className="h-16 w-32" />
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           <Link href="/" className="text-foreground/80 hover:text-foreground transition-colors">
