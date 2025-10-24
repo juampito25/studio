@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Send, Menu, Instagram } from 'lucide-react';
+import { Send, Menu } from 'lucide-react';
 import { Button } from '../ui/button';
 import { AuthButton } from '../auth-button';
 import { Logo } from '../logo';
