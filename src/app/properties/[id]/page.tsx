@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { properties } from '@/lib/data';
-import { notFound, useParams } from 'next/navigation';
+import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
@@ -36,8 +36,7 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-export default function PropertyDetailsPage() {
-  const params = useParams();
+export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
 
