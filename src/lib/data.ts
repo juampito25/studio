@@ -91,4 +91,19 @@ export const properties: Property[] = [
     instagram: 'https://www.instagram.com/stay_in_uruguay/',
     travelTips: 'Es más animado al mediodía. Si bien la carne es la estrella, también hay opciones de mariscos. Los fines de semana suele haber artistas callejeros actuando en los alrededores.',
   },
+  {
+    id: '7',
+    name: 'Museo Andes 1972',
+    location: 'Montevideo',
+    rating: 4.9,
+    bedrooms: 0,
+    bathrooms: 0,
+    type: 'Museo',
+    longDescription: 'El Museo Andes 1972 está dedicado a la memoria de las 29 personas que fallecieron en el accidente aéreo de los Andes. Es un lugar que invita a la reflexión sobre una de las historias de supervivencia más impactantes del mundo. Recorre sus salas para entender la cronología de los hechos y la resiliencia del espíritu humano. Una de sus experiencias más inmersivas es la cámara de frío, que simula las temperaturas extremas que enfrentaron los sobrevivientes, ofreciendo una perspectiva sensorial única de su odisea.',
+    amenities: [],
+    images: ['prop7-6', 'prop7-1', 'prop7-2', 'prop7-3', 'prop7-4', 'prop7-5'],
+    website: 'https://www.mandes.uy/',
+    instagram: 'https://www.instagram.com/explore/locations/239605341/museo-andes-1972/',
+    travelTips: 'El museo se encuentra en el corazón de la Ciudad Vieja, ideal para combinar con un recorrido a pie por la zona. Tómate tu tiempo, la historia es profunda y emotiva. La cámara de frío es opcional pero muy recomendada para entender la magnitud del desafío.',
+  }
 ];

@@ -113,6 +113,42 @@
       "description": "A classic Uruguayan 'parrilla' (grill).",
       "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "Uruguayan parrilla"
+    },
+    {
+      "id": "prop7-1",
+      "description": "Exhibit inside Museo Andes 1972.",
+      "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipMcOHErUk4u_JktzRKszSsYJFzilUycm6DCTTp1=s680-w680-h510-rw",
+      "imageHint": "Andes museum exhibit"
+    },
+    {
+      "id": "prop7-2",
+      "description": "Exterior of Museo Andes 1972.",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwWB2gsyM-k0aLR1WEP3Sj5S53nEqoOA6mFxEEGxag7sYePW5sxlYa_Xjmae1TRQVGyy1NoIVAR-TyeCRSIu5nfE0wSxKwbIWs9pmB7tjxz7x-GBVLg8OzvtQ9t5khHl7EIM2lf=s680-w680-h510-rw",
+      "imageHint": "Andes museum exterior"
+    },
+    {
+      "id": "prop7-3",
+      "description": "Artifacts at Museo Andes 1972.",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyaDrBEi6Wq6OKhSbVqwKSmmMRrMWjH8TFVg4KlLzI6uJG5mhupRsr30vV9Qxfu05L4e_WJHSYLoD_ROsLvZonwRLOZcRNPzfiTLAejvFbD1qwU_IQnbZ_5jGA6ZT4gUiICeCC7SdFWcNw=s680-w680-h510-rw",
+      "imageHint": "Andes museum artifacts"
+    },
+    {
+      "id": "prop7-4",
+      "description": "Informational panels at Museo Andes 1972.",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIT1oZQuV_hMScGLzKSLDN9nOCZRTYnqAbCxGcXV53tPzj_ulWh3VMmbBgfXmYXseRh_ZEDzsQfdc3g2-XQDgq0l_DhVE_jwMd00ZLyv2TkS1V35BnQV79fMy6A2zjZQls1o3q=s680-w680-h510-rw",
+      "imageHint": "Andes museum panels"
+    },
+    {
+      "id": "prop7-5",
+      "description": "A detailed display at Museo Andes 1972.",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwZt69sbSzgIzx42rI1BT_xIruAAPPx5QVZYSaDfERl7-jkjFEMZb0g0bDQ0TXR1fGw0tdl94HhpCA8v8I2UtnF9PYkHwQgCNok-RYeyFHL2fFqew0TOUmr7BOJYxh2xw3uFXKEeQ=s680-w680-h510-rw",
+      "imageHint": "Andes museum display"
+    },
+    {
+      "id": "prop7-6",
+      "description": "A person experiencing the cold chamber at Museo Andes 1972.",
+      "imageUrl": "/andes-cold-chamber.jpeg",
+      "imageHint": "Andes museum cold chamber"
     }
   ]
 }
