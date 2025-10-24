@@ -12,6 +12,7 @@ import { Separator } from '@/components/ui/separator';
 import Link from 'next/link';
 import { UserGeneratedContent } from '@/components/user-generated-content';
 import { ImageLightbox } from '@/components/image-lightbox';
+import { Property } from '@/types';
 
 type AmenityIconProps = {
   amenity: string;
@@ -36,15 +37,9 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+function PropertyDetails({ property }: { property: Property }) {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
-
-  const property = properties.find(p => p.id === params.id);
-
-  if (!property) {
-    notFound();
-  }
 
   const propertyImages = property.images.map(id => PlaceHolderImages.find(img => img.id === id)).filter(Boolean);
 
@@ -160,4 +155,14 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
       />
     </div>
   );
+}
+
+export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+  const property = properties.find(p => p.id === params.id);
+
+  if (!property) {
+    notFound();
+  }
+
+  return <PropertyDetails property={property} />;
 }
