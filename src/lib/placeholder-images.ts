@@ -238,7 +238,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop9-2",
     "description": "Creek in Valle del Lunarejo.",
-    "imageUrl": "https://www.lamañana.uy/wp-content/uploads/2023/01/25-lunarejo.jpg",
+    "imageUrl": "https://www.xn--lamaana-7za.uy/wp-content/uploads/2023/01/25-lunarejo.jpg",
     "imageHint": "Valle del Lunarejo creek"
   },
   {
@@ -256,7 +256,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop9-5",
     "description": "Panoramic view of Valle del Lunarejo.",
-    "imageUrl": "https://www.lamañana.uy/wp-content/uploads/2020/10/valle-lunarejo-4-e1602868281794-1024x634.jpg",
+    "imageUrl": "https://www.xn--lamaana-7za.uy/wp-content/uploads/2020/10/valle-lunarejo-4-e1602868281794-1024x634.jpg",
     "imageHint": "Valle del Lunarejo panoramic"
   },
   {
@@ -294,5 +294,89 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Scenic view of Valle del Lunarejo from Tripadvisor.",
     "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/22/f5/20/valle-del-lunarejo.jpg?w=900&h=500&s=1",
     "imageHint": "Valle del Lunarejo scenic"
+  },
+  {
+    "id": "prop10-1",
+    "description": "Hiking trail in El Cañadón de la Palma.",
+    "imageUrl": "https://senderismoparatodos.uy/uploads/senderismoparatodos-68d00c73dcda1.jpg",
+    "imageHint": "Cañadón de la Palma trail"
+  },
+  {
+    "id": "prop10-2",
+    "description": "Scenic view of El Cañadón de la Palma.",
+    "imageUrl": "https://adventureuruguay.com/wp-content/uploads/2025/04/canadon.jpg",
+    "imageHint": "Cañadón de la Palma scenic"
+  },
+  {
+    "id": "prop10-3",
+    "description": "Rocky landscape in El Cañadón de la Palma.",
+    "imageUrl": "https://s1.wklcdn.com/image_302/9067841/80313523/52091230Master.jpg",
+    "imageHint": "Cañadón de la Palma landscape"
+  },
+  {
+    "id": "prop10-4",
+    "description": "Stream flowing through El Cañadón de la Palma.",
+    "imageUrl": "https://s1.wklcdn.com/image_111/3336107/33036745/21278320.400x300.jpg",
+    "imageHint": "Cañadón de la Palma stream"
+  },
+  {
+    "id": "prop10-5",
+    "description": "Hikers in El Cañadón de la Palma.",
+    "imageUrl": "https://s1.wklcdn.com/image_485/14571540/158684789/99522865.jpg",
+    "imageHint": "Cañadón de la Palma hikers"
+  },
+  {
+    "id": "prop10-6",
+    "description": "View from within the canyon.",
+    "imageUrl": "https://s2.wklcdn.com/image_485/14571540/158684788/99522833Master.jpg",
+    "imageHint": "Cañadón de la Palma canyon"
+  },
+  {
+    "id": "prop10-7",
+    "description": "Lush vegetation in El Cañadón de la Palma.",
+    "imageUrl": "https://s2.wklcdn.com/image_228/6861254/141406325/93438125.400x300.jpg",
+    "imageHint": "Cañadón de la Palma vegetation"
+  },
+  {
+    "id": "prop10-8",
+    "description": "Water stream in the canyon.",
+    "imageUrl": "https://s0.wklcdn.com/image_418/12545594/140641804/89178444.400x300.jpg",
+    "imageHint": "Cañadón de la Palma water"
+  },
+  {
+    "id": "prop10-9",
+    "description": "Rocky formations in El Cañadón de la Palma.",
+    "imageUrl": "https://s2.wklcdn.com/image_102/3081317/28283194/18070103.400x300.jpg",
+    "imageHint": "Cañadón de la Palma rocks"
+  },
+  {
+    "id": "prop10-10",
+    "description": "Group of hikers enjoying the view.",
+    "imageUrl": "https://determoymate.com/wp-content/uploads/2022/07/2b014a3d-1c7a-4dff-b1b4-0eec8ba3c832.jpg",
+    "imageHint": "Cañadón de la Palma group"
+  },
+  {
+    "id": "prop10-11",
+    "description": "People posing for a photo in the canyon.",
+    "imageUrl": "https://5abe975d04.clvaw-cdnwnd.com/c96f930b73e3dd863b5e9ebb72fe7cd4/200000785-b7717b869a/18121359_1692232060792419_8344206402751317768_o_1692232060792419.jpg?ph=5abe975d04",
+    "imageHint": "Cañadón de la Palma photo"
+  },
+  {
+    "id": "prop10-12",
+    "description": "Panoramic view of the canyon and hills.",
+    "imageUrl": "https://static.wixstatic.com/media/951134_8d5e7ec9aee042b0913b4268f548ee45~mv2.jpg/v1/fill/w_980,h_551,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/951134_8d5e7ec9aee042b0913b4268f548ee45~mv2.jpg",
+    "imageHint": "Cañadón de la Palma panoramic"
+  },
+  {
+    "id": "prop10-13",
+    "description": "View of the hills from the trail.",
+    "imageUrl": "https://pbs.twimg.com/media/FvY6pAsXwAI1X0O?format=jpg&name=large",
+    "imageHint": "Cañadón de la Palma hills"
+  },
+  {
+    "id": "prop10-14",
+    "description": "Natural landscape in the area.",
+    "imageUrl": "https://www.gub.uy/ministerio-interior/sites/ministerio-interior/files/imagenes/noticias/Paisaje.png",
+    "imageHint": "Cañadón de la Palma landscape"
   }
 ];
