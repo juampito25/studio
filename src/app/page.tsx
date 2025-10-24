@@ -63,8 +63,18 @@ export default function Home() {
         </div>
       </section>
       
-      <section id="about" className="py-16 md:py-24 bg-secondary text-secondary-foreground">
-        <div className="container px-4 md:px-6 text-center">
+      <section id="about" className="relative py-24 md:py-32 bg-secondary text-secondary-foreground">
+        {aboutImage && (
+            <Image
+                src={aboutImage.imageUrl}
+                alt="Calle de Colonia del Sacramento"
+                fill
+                className="object-cover -z-10 brightness-50"
+                sizes="100vw"
+                data-ai-hint={aboutImage.imageHint}
+            />
+        )}
+        <div className="container px-4 md:px-6 text-center text-white relative z-10">
             <h2 className="font-headline text-3xl md:text-4xl font-bold animate-fade-in-up [animation-delay:200ms]">Vive Uruguay Como un Local</h2>
             <p className="mt-4 text-lg max-w-3xl mx-auto animate-fade-in-up [animation-delay:400ms]">
               En Stay Uruguay, creemos en los viajes auténticos. Te mostramos lugares que son más que un simple destino; son una puerta de entrada a la cultura vibrante, los paisajes impresionantes y la cálida hospitalidad de Uruguay. Nuestra misión es guiarte hacia una experiencia memorable, conectándote con la verdadera esencia del país, lejos de las multitudes.
