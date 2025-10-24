@@ -40,7 +40,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop1-5",
     "description": "Sea lions in Cabo Polonio.",
-    "imageUrl": "https://images.unsplash.com/photo-1548468758-794695147c2e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1598013589634-94925625441d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "imageHint": "Cabo Polonio sea lions"
   },
   {
@@ -228,6 +228,71 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Aerial view of Castillo Morató.",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3UyJciLq24CUScR4hjO8991KT48iUfB0i9J-RDPBLkVLzdbkaxObMagHqDs_7JspwstQ&usqp=CAU",
     "imageHint": "Castillo Morató aerial"
+  },
+  {
+    "id": "prop9-1",
+    "description": "Valle del Lunarejo landscape.",
+    "imageUrl": "https://matiasvillegas.com/wp-content/uploads/2024/01/DJI_0911-Editar.jpg",
+    "imageHint": "Valle del Lunarejo landscape"
+  },
+  {
+    "id": "prop9-2",
+    "description": "Creek in Valle del Lunarejo.",
+    "imageUrl": "https://www.lamañana.uy/wp-content/uploads/2023/01/25-lunarejo.jpg",
+    "imageHint": "Valle del Lunarejo creek"
+  },
+  {
+    "id": "prop9-3",
+    "description": "View of the valley.",
+    "imageUrl": "https://ciudadmalvin.com/wp-content/uploads/2022/02/CG4.jpg",
+    "imageHint": "Valle del Lunarejo valley"
+  },
+  {
+    "id": "prop9-4",
+    "description": "Quebrada in Valle del Lunarejo.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUF9jOpC9yAVAwtE0hmRE6pIh74Trky41kNY6tZKvuhU1NVB-AHAWVCqlaZdWuwqvw-uo&usqp=CAU",
+    "imageHint": "Valle del Lunarejo quebrada"
+  },
+  {
+    "id": "prop9-5",
+    "description": "Panoramic view of Valle del Lunarejo.",
+    "imageUrl": "https://www.lamañana.uy/wp-content/uploads/2020/10/valle-lunarejo-4-e1602868281794-1024x634.jpg",
+    "imageHint": "Valle del Lunarejo panoramic"
+  },
+  {
+    "id": "prop9-6",
+    "description": "Waterfall in Valle del Lunarejo.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Valle_del_Lunarejo_35.JPG",
+    "imageHint": "Valle del Lunarejo waterfall"
+  },
+  {
+    "id": "prop9-7",
+    "description": "Posada in Valle del Lunarejo.",
+    "imageUrl": "https://www.valledellunarejo.uy/wp-content/uploads/2024/04/posada-lunarejo-uruguay.jpg",
+    "imageHint": "Valle del Lunarejo posada"
+  },
+  {
+    "id": "prop9-8",
+    "description": "Hills in Valle del Lunarejo.",
+    "imageUrl": "https://www.rivera.gub.uy/portal/wp-content/uploads/2020/01/8-2.jpg",
+    "imageHint": "Valle del Lunarejo hills"
+  },
+  {
+    "id": "prop9-9",
+    "description": "Native forest in Valle del Lunarejo.",
+    "imageUrl": "https://www.indra.org.uy/images/monte.jpg",
+    "imageHint": "Valle del Lunarejo forest"
+  },
+  {
+    "id": "prop9-10",
+    "description": "Hiking trail in Valle del Lunarejo.",
+    "imageUrl": "https://preview.redd.it/del-valle-del-lunarejo-m%C3%A1s-espec%C3%ADficamente-en-uno-de-los-v0-poeqvcujykh91.jpg?width=640&crop=smart&auto=webp&s=c1db59c90cef8466a52fac25f5ec0eb684407905",
+    "imageHint": "Valle del Lunarejo trail"
+  },
+  {
+    "id": "prop9-11",
+    "description": "Scenic view of Valle del Lunarejo from Tripadvisor.",
+    "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/22/f5/20/valle-del-lunarejo.jpg?w=900&h=500&s=1",
+    "imageHint": "Valle del Lunarejo scenic"
   }
 ];
-

@@ -56,5 +56,31 @@ export const properties: Property[] = [
     instagram: 'https://www.instagram.com/castillo.morato/?hl=es',
     travelTips: 'Es necesario coordinar la visita con anticipación, ya que es una propiedad privada. Es un lugar ideal para los amantes de la fotografía y la historia. Se recomienda llevar calzado cómodo para recorrer la estancia.',
   },
+  {
+    id: '9',
+    name: 'Valle del Lunarejo',
+    location: 'Rivera',
+    rating: 4.9,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription:
+      'Ubicado en el departamento de Rivera, el Valle del Lunarejo es un área protegida que forma parte del Sistema Nacional de Áreas Protegidas (SNAP) de Uruguay. Se caracteriza por sus quebradas, cerros, valles y una rica biodiversidad, siendo un refugio para especies de flora y fauna únicas. Es un destino ideal para el ecoturismo, ofreciendo senderismo, avistamiento de aves y paisajes espectaculares que contrastan con las llanuras típicas del país.',
+    amenities: ['Naturaleza', 'Senderismo', 'Ecoturismo', 'Aventura', 'Fotografía'],
+    images: [
+      'prop9-1',
+      'prop9-2',
+      'prop9-3',
+      'prop9-4',
+      'prop9-5',
+      'prop9-6',
+      'prop9-7',
+      'prop9-8',
+      'prop9-9',
+      'prop9-10',
+      'prop9-11',
+    ],
+    type: 'Spot Oculto / Reserva Natural',
+    instagram: 'https://www.instagram.com/lunarejo.uy/?hl=es-la',
+    travelTips: 'Planifica tu visita y contacta a los guías locales para aprovechar al máximo los senderos. El terreno puede ser exigente, así que usa calzado adecuado. No olvides tu cámara, los paisajes y la fauna son impresionantes.',
+  },
 ];
-
