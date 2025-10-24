@@ -163,7 +163,7 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'www.lamañana.uy',
+        hostname: 'www.xn--lamaana-7za.uy',
         port: '',
         pathname: '/**',
       },
