@@ -1,6 +1,4 @@
-'use client';
 
-import { useState } from 'react';
 import { properties } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -13,6 +11,7 @@ import Link from 'next/link';
 import { UserGeneratedContent } from '@/components/user-generated-content';
 import { ImageLightbox } from '@/components/image-lightbox';
 import { Property } from '@/types';
+import { useState } from 'react';
 
 type AmenityIconProps = {
   amenity: string;
@@ -37,7 +36,8 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-function PropertyDetails({ property }: { property: Property }) {
+function ClientPropertyDetails({ property }: { property: Property }) {
+  'use client';
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
 
@@ -164,5 +164,5 @@ export default function PropertyDetailsPage({ params }: { params: { id: string }
     notFound();
   }
 
-  return <PropertyDetails property={property} />;
+  return <ClientPropertyDetails property={property} />;
 }
