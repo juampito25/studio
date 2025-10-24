@@ -26,8 +26,8 @@ export function Header() {
           <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
             Experiencias
           </Link>
-          <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
-            Rutas
+          <Link href="/blogs" className="text-foreground/80 hover:text-foreground transition-colors">
+            Blog
           </Link>
           <Link href="/contacto" className="text-foreground/80 hover:text-foreground transition-colors">
             Contacto
@@ -62,8 +62,8 @@ export function Header() {
                   <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
                     Experiencias
                   </Link>
-                  <Link href="/properties" className="text-foreground/80 hover:text-foreground transition-colors">
-                    Rutas
+                  <Link href="/blogs" className="text-foreground/80 hover:text-foreground transition-colors">
+                    Blog
                   </Link>
                   <Link href="/contacto" className="text-foreground/80 hover:text-foreground transition-colors">
                     Contacto
