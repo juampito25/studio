@@ -15,7 +15,7 @@ import type { Property } from '@/types';
 export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
   const aboutImage = PlaceHolderImages.find(img => img.id === 'about');
-  const featuredProperties = properties.slice(0, 3);
+  const featuredProperties = properties.slice(2, 5);
   const [filteredProperties, setFilteredProperties] = useState<Property[]>(properties);
 
 
