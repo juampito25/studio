@@ -7,7 +7,7 @@ export function Logo({ className, ...props }: LogoProps) {
   return (
     <div className={cn("relative", className)} {...props}>
       <Image
-        src="/logo.png"
+        src="https://i.imgur.com/bfn0gQi.png"
         alt="Stay in Uruguay Logo"
         fill
         className="object-contain"
