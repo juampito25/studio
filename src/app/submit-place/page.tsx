@@ -11,10 +11,12 @@ import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Switch } from '@/components/ui/switch';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Upload, Crown, Loader2, PartyPopper } from 'lucide-react';
+import { Upload, Crown, Loader2, PartyPopper, ChevronRight } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
+import { cn } from '@/lib/utils';
 
 const amenitiesList = ['Wifi', 'Parking', 'Kitchen', 'Pool', 'AC', 'TV', 'Pet Friendly', 'Family Friendly'] as const;
 
@@ -71,6 +73,9 @@ export default function SubmitPlacePage() {
     setIsSubmitted(true);
     form.reset();
   };
+  
+  const isPromoteEnabled = form.watch('promote');
+
 
   if (isSubmitted) {
     return (
@@ -230,28 +235,67 @@ export default function SubmitPlacePage() {
                     )}
                 />
 
-                <FormField
-                  control={form.control}
-                  name="promote"
-                  render={({ field }) => (
-                    <FormItem>
-                      <Alert className="bg-accent/10 border-accent/50">
-                        <Crown className="h-5 w-5 text-accent" />
-                        <AlertTitle className="font-bold text-accent">¡Promociona tu Lugar!</AlertTitle>
-                        <AlertDescription className="flex items-center justify-between">
-                            <div>
-                                <p className="text-foreground/80">Destaca tu propiedad en la página de inicio y en los resultados de búsqueda para llegar a más viajeros.</p>
-                                <p className="font-bold mt-1">Costo: $50 USD (pago único)</p>
-                            </div>
-                           <Switch
-                            checked={field.value}
-                            onCheckedChange={field.onChange}
-                           />
-                        </AlertDescription>
-                      </Alert>
-                    </FormItem>
-                  )}
-                />
+                <Collapsible open={isPromoteEnabled} asChild>
+                  <div className='space-y-4'>
+                    <FormField
+                      control={form.control}
+                      name="promote"
+                      render={({ field }) => (
+                        <FormItem>
+                          <Alert className="bg-accent/10 border-accent/50">
+                             <CollapsibleTrigger asChild>
+                               <div className='flex items-center justify-between cursor-pointer'>
+                                  <div className='flex items-start gap-4'>
+                                    <Crown className="h-5 w-5 text-accent" />
+                                    <div>
+                                      <AlertTitle className="font-bold text-accent">¡Promociona tu Lugar!</AlertTitle>
+                                      <AlertDescription>
+                                        <p className="text-foreground/80">Destaca tu propiedad en la página de inicio y en los resultados de búsqueda para llegar a más viajeros.</p>
+                                      </AlertDescription>
+                                    </div>
+                                  </div>
+                                  <div className='flex items-center gap-4'>
+                                     <Switch
+                                      checked={field.value}
+                                      onCheckedChange={field.onChange}
+                                     />
+                                     <ChevronRight className={cn("transition-transform", isPromoteEnabled && "rotate-90")}/>
+                                  </div>
+                               </div>
+                             </CollapsibleTrigger>
+                          </Alert>
+                        </FormItem>
+                      )}
+                    />
+                    <CollapsibleContent>
+                       <Card className="border-accent/50">
+                          <CardHeader>
+                            <CardTitle className="text-lg">💸 Precios y Paquetes de Promoción</CardTitle>
+                            <CardDescription>Valores orientativos en pesos uruguayos.</CardDescription>
+                          </CardHeader>
+                          <CardContent className="space-y-6 text-sm">
+                              <div>
+                                  <h4 className="font-semibold mb-2">Por Publicación Individual</h4>
+                                  <ul className="list-disc list-inside space-y-1 text-muted-foreground">
+                                      <li><span className="font-medium text-foreground">Post básico (imagen + texto):</span> $300 a $600</li>
+                                      <li><span className="font-medium text-foreground">Post con diseño personalizado y difusión en redes:</span> $800 a $1.500</li>
+                                      <li><span className="font-medium text-foreground">Post con video o galería:</span> $1.500 a $2.500</li>
+                                  </ul>
+                              </div>
+                               <div>
+                                  <h4 className="font-semibold mb-2">Por Mensualidad (Paquete de Visibilidad)</h4>
+                                   <ul className="list-disc list-inside space-y-1 text-muted-foreground">
+                                      <li><span className="font-medium text-foreground">1 a 5 posteos mensuales:</span> $3.000 a $5.000</li>
+                                      <li><span className="font-medium text-foreground">5 a 10 posteos mensuales + redes + ficha web:</span> $5.000 a $8.000</li>
+                                      <li><span className="font-medium text-foreground">Paquete premium con diseño, difusión y estadísticas:</span> $8.000 a $12.000</li>
+                                  </ul>
+                              </div>
+                          </CardContent>
+                       </Card>
+                    </CollapsibleContent>
+                  </div>
+                </Collapsible>
+
 
                 <div className="text-right">
                   <Button type="submit" size="lg" disabled={isLoading}>
