@@ -1,4 +1,3 @@
-import data from './placeholder-images.json';
 
 export type ImagePlaceholder = {
   id: string;
@@ -7,4 +6,155 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;
+export const PlaceHolderImages: ImagePlaceholder[] = [
+  {
+    "id": "hero",
+    "description": "Hero image of a beautiful sunset over the coast in Uruguay.",
+    "imageUrl": "https://images.unsplash.com/photo-1689723744935-60e01c337543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxM3x8dXJ1Z3VheXxlbnwwfHx8fDE3NjEyNDg2ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "uruguay coast"
+  },
+  {
+    "id": "about",
+    "description": "A charming cobblestone street in Colonia del Sacramento.",
+    "imageUrl": "https://images.unsplash.com/photo-1712926631295-abed884a8000?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxDb2xvbmlhJTIwZGVsJTIwU2FjcmFtZW50b3xlbnwwfHx8fDE3NjEzMTEyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "Colonia del Sacramento"
+  },
+  {
+    "id": "prop1-1",
+    "description": "Trucks used to access Cabo Polonio.",
+    "imageUrl": "https://s3.amazonaws.com/turismorocha/destinos/5/med/cabo-polonio-021102000-1451876133.jpg",
+    "imageHint": "Cabo Polonio truck"
+  },
+  {
+    "id": "prop1-2",
+    "description": "Cabo Polonio beach and dunes.",
+    "imageUrl": "https://viajesoceanic.com/wp-content/uploads/2018/08/Cabo-Polonio-en-Uruguay6.jpg",
+    "imageHint": "Cabo Polonio beach"
+  },
+  {
+    "id": "prop1-4",
+    "description": "Starry night sky in Cabo Polonio.",
+    "imageUrl": "https://www.turismodeestrellas.com/media/files/2394_cabo-polonio-noche.jpg",
+    "imageHint": "Cabo Polonio night sky"
+  },
+  {
+    "id": "prop1-5",
+    "description": "Sea lions in Cabo Polonio.",
+    "imageUrl": "https://images.unsplash.com/photo-1598013589634-94925625441d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Cabo Polonio sea lions"
+  },
+  {
+    "id": "prop2-1",
+    "description": "Vineyard in Carmelo, Uruguay.",
+    "imageUrl": "https://images.unsplash.com/photo-1635812227406-6cfe0c5b9baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxDYXJtZWxvJTIwdmluZXlhcmR8ZW58MHx8fHwxNzYxMzExMjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "Carmelo vineyard"
+  },
+  {
+    "id": "prop2-2",
+    "description": "Luxurious hotel room with a view of a vineyard.",
+    "imageUrl": "https://images.unsplash.com/photo-1594557991443-16347a54544b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "vineyard hotel room"
+  },
+  {
+    "id": "prop2-3",
+    "description": "Wine tasting setup in a cellar.",
+    "imageUrl": "https://images.unsplash.com/photo-1529125475684-7a9a15a8645f?q=80&w=1939&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "wine tasting cellar"
+  },
+  {
+    "id": "prop3-1",
+    "description": "Laguna de Rocha, a coastal lagoon in Uruguay.",
+    "imageUrl": "https://images.unsplash.com/photo-1629807498700-95b34e44f8b9?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Laguna de Rocha"
+  },
+  {
+    "id": "prop3-2",
+    "description": "Cozy cabin living room with rustic decor.",
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "cozy cabin"
+  },
+  {
+    "id": "prop3-3",
+    "description": "Kayaking on a calm lagoon at sunset.",
+    "imageUrl": "https://images.unsplash.com/photo-1559190282-d464a4a58b59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "lagoon kayaking sunset"
+  },
+  {
+    "id": "prop4-1",
+    "description": "The lighthouse of José Ignacio at sunset.",
+    "imageUrl": "https://plus.unsplash.com/premium_photo-1697734325499-13e63b63297a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Jose Ignacio lighthouse"
+  },
+  {
+    "id": "prop4-2",
+    "description": "A chic beach club in José Ignacio.",
+    "imageUrl": "https://images.unsplash.com/photo-1542213483-354343723438?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Jose Ignacio beach club"
+  },
+  {
+    "id": "prop4-3",
+    "description": "Aerial view of Jose Ignacio beach.",
+    "imageUrl": "https://images.unsplash.com/photo-1587502591639-33318118f5ae?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Jose Ignacio aerial"
+  },
+  {
+    "id": "prop5-1",
+    "description": "The historic lighthouse of Colonia del Sacramento.",
+    "imageUrl": "https://images.unsplash.com/photo-1585036990555-9cc13a80059d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxDb2xvbmlhJTIwbGlnaHRob3VzZXxlbnwwfHx8fDE3NjEzMTEyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "Colonia lighthouse"
+  },
+  {
+    "id": "prop5-2",
+    "description": "Vintage car on a cobblestone street in Colonia.",
+    "imageUrl": "https://images.unsplash.com/photo-1563836169992-073ff5390544?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Colonia vintage car"
+  },
+  {
+    "id": "prop6-1",
+    "description": "Inside Montevideo's Mercado del Puerto.",
+    "imageUrl": "https://images.unsplash.com/photo-1579736349348-a0fde2c35f99?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Montevideo market"
+  },
+  {
+    "id": "prop6-2",
+    "description": "A classic Uruguayan 'parrilla' (grill).",
+    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "Uruguayan parrilla"
+  },
+  {
+    "id": "prop7-1",
+    "description": "Exhibit inside Museo Andes 1972.",
+    "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipMcOHErUk4u_JktzRKszSsYJFzilUycm6DCTTp1=s680-w680-h510-rw",
+    "imageHint": "Andes museum exhibit"
+  },
+  {
+    "id": "prop7-2",
+    "description": "Exterior of Museo Andes 1972.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwWB2gsyM-k0aLR1WEP3Sj5S53nEqoOA6mFxEEGxag7sYePW5sxlYa_Xjmae1TRQVGyy1NoIVAR-TyeCRSIu5nfE0wSxKwbIWs9pmB7tjxz7x-GBVLg8OzvtQ9t5khHl7EIM2lf=s680-w680-h510-rw",
+    "imageHint": "Andes museum exterior"
+  },
+  {
+    "id": "prop7-3",
+    "description": "Artifacts at Museo Andes 1972.",
+    "imageUrl": "https://images.unsplash.com/photo-1759753811134-956f7d7e5fcd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8QW5kZXMlMjBtdXNldW0lMjBhcnRpZmFjdHN8ZW58MHx8fHwxNzYxMzExMjE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "Andes museum artifacts"
+  },
+  {
+    "id": "prop7-4",
+    "description": "Informational panels at Museo Andes 1972.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIT1oZQuV_hMScGLzKSLDN9nOCZRTYnqAbCxGcXV53tPzj_ulWh3VMmbBgfXmYXseRh_ZEDzsQfdc3g2-XQDgq0l_DhVE_jwMd00ZLyv2TkS1V35BnQV79fMy6A2zjZQls1o3q=s680-w680-h510-rw",
+    "imageHint": "Andes museum panels"
+  },
+  {
+    "id": "prop7-5",
+    "description": "A detailed display at Museo Andes 1972.",
+    "imageUrl": "https://images.unsplash.com/photo-1564399579883-451a5d44ec08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxBbmRlcyUyMG11c2V1bSUyMGRpc3BsYXl8ZW58MHx8fHwxNzYxMzExMjE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageHint": "Andes museum display"
+  },
+  {
+    "id": "prop7-6",
+    "description": "A person experiencing the cold chamber at Museo Andes 1972.",
+    "imageUrl": "https://i.imgur.com/kwksSR9.png",
+    "imageHint": "Andes museum cold chamber"
+  }
+];
