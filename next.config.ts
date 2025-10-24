@@ -76,6 +76,12 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'vui.unsplash.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 };
