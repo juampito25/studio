@@ -1,4 +1,6 @@
 
+'use client';
+
 import { properties } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -36,10 +38,14 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
-function ClientPropertyDetails({ property }: { property: Property }) {
-  'use client';
+export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
+  const property = properties.find(p => p.id === params.id);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
+
+  if (!property) {
+    notFound();
+  }
 
   const propertyImages = property.images.map(id => PlaceHolderImages.find(img => img.id === id)).filter(Boolean);
 
@@ -155,14 +161,4 @@ function ClientPropertyDetails({ property }: { property: Property }) {
       />
     </div>
   );
-}
-
-export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
-  const property = properties.find(p => p.id === params.id);
-
-  if (!property) {
-    notFound();
-  }
-
-  return <ClientPropertyDetails property={property} />;
 }
