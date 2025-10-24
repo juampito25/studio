@@ -18,6 +18,7 @@ import Link from 'next/link';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { cn } from '@/lib/utils';
+import { Label } from '@/components/ui/label';
 
 const amenitiesList = ['Wifi', 'Parking', 'Kitchen', 'Pool', 'AC', 'TV', 'Pet Friendly', 'Family Friendly'] as const;
 
@@ -27,7 +28,7 @@ const promotionPackages = [
   { id: 'video-post', name: 'Post con video o galería', price: 2000, description: 'Mayor impacto visual.', type: 'individual' },
   { id: 'basic-monthly', name: 'Paquete Básico Mensual', price: 4000, description: '1 a 5 posteos mensuales.', type: 'mensual' },
   { id: 'plus-monthly', name: 'Paquete Plus Mensual', price: 6500, description: '5 a 10 posteos + redes + ficha web.', type: 'mensual' },
-  { id 'premium-monthly', name: 'Paquete Premium Mensual', price: 10000, description: 'Diseño, difusión y estadísticas.', type: 'mensual' },
+  { id: 'premium-monthly', name: 'Paquete Premium Mensual', price: 10000, description: 'Diseño, difusión y estadísticas.', type: 'mensual' },
 ];
 
 
