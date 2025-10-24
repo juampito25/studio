@@ -112,5 +112,20 @@ export const properties: Property[] = [
     website: 'https://determoymate.com/tienda/canadon-de-la-palma/',
     instagram: 'https://www.instagram.com/canadondelapalma/?hl=es',
     travelTips: 'Es imprescindible ir con guía, ya que los senderos no están señalizados. Lleva calzado de trekking resistente, abundante agua y protección solar. Prepárate para una caminata de varias horas con tramos exigentes, pero la recompensa visual vale cada paso.',
+  },
+  {
+    id: '11',
+    name: 'Parque Nacional Santa Teresa',
+    location: 'Rocha',
+    rating: 4.9,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'El Parque Nacional Santa Teresa es uno de los destinos más completos de la costa de Rocha. Ofrece una combinación única de historia, naturaleza y playa. Dentro de sus 3,000 hectáreas, encontrarás una fortaleza histórica, un inmenso parque con más de 2 millones de árboles, un invernadero, un zoológico de flora y fauna, y varias playas oceánicas como La Moza y Las Achiras. Es ideal para acampar, hacer senderismo, surfear o simplemente disfrutar de un día rodeado de naturaleza.',
+    amenities: ['Playa', 'Historia', 'Naturaleza', 'Camping', 'Senderismo', 'Surf'],
+    images: ['prop11-1', 'prop11-2', 'prop11-3', 'prop11-4', 'prop11-5', 'prop11-6', 'prop11-7', 'prop11-8', 'prop11-9', 'prop11-10', 'prop11-11', 'prop11-12'],
+    type: 'Parque Nacional',
+    website: 'https://turismorocha.gub.uy/atractivos/aire-libre/parque-nacional-santa-teresa',
+    instagram: 'https://www.instagram.com/parquesantateresa/?hl=es',
+    travelTips: 'El parque es enorme, así que es recomendable recorrerlo en auto o bicicleta. Si te gusta acampar, es uno de los mejores lugares del país para hacerlo. No te pierdas la visita a la Fortaleza de Santa Teresa para un viaje en el tiempo.'
   }
 ];

@@ -378,5 +378,77 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Natural landscape in the area.",
     "imageUrl": "https://www.gub.uy/ministerio-interior/sites/ministerio-interior/files/imagenes/noticias/Paisaje.png",
     "imageHint": "Cañadón de la Palma landscape"
+  },
+  {
+    "id": "prop11-1",
+    "description": "Fortaleza Santa Teresa",
+    "imageUrl": "https://uuee.ejercito.mil.uy/eehh/wp-content/uploads/sites/6/2024/08/IMG-20240228-WA0003-2.jpg",
+    "imageHint": "Santa Teresa fortress"
+  },
+  {
+    "id": "prop11-2",
+    "description": "Forest path in Santa Teresa Park",
+    "imageUrl": "https://losjunys.wordpress.com/wp-content/uploads/2015/01/img_8677.jpg",
+    "imageHint": "Santa Teresa forest"
+  },
+  {
+    "id": "prop11-3",
+    "description": "El Chorro area in Santa Teresa Park",
+    "imageUrl": "https://cdn1.infocasas.com.uy/repo/img/599332b60997b_blog.jpg",
+    "imageHint": "Santa Teresa El Chorro"
+  },
+  {
+    "id": "prop11-4",
+    "description": "Aerial view of Santa Teresa Park",
+    "imageUrl": "https://www.gub.uy/ministerio-turismo/sites/ministerio-turismo/files/imagenes/noticias/Parque%20Nacional%20Santa%20Teresa.jpg",
+    "imageHint": "Santa Teresa aerial"
+  },
+  {
+    "id": "prop11-5",
+    "description": "Entrance to Santa Teresa Park",
+    "imageUrl": "https://cdn1.infocasas.com.uy/repo/img/599332b54fa14_blog.jpg",
+    "imageHint": "Santa Teresa entrance"
+  },
+  {
+    "id": "prop11-6",
+    "description": "Beach within Santa Teresa Park",
+    "imageUrl": "https://statics.guiaturista.com.uy/2024/11/crop/672b5eb9b9277__1050x560.webp",
+    "imageHint": "Santa Teresa beach"
+  },
+  {
+    "id": "prop11-7",
+    "description": "Viewpoint in Santa Teresa Park",
+    "imageUrl": "https://www.globalnationalparks.com/es/wp-content/uploads/mirador-parque-nacional-santa-teresa.jpg",
+    "imageHint": "Santa Teresa viewpoint"
+  },
+  {
+    "id": "prop11-8",
+    "description": "Capibaras in Santa Teresa Park",
+    "imageUrl": "https://www.globalnationalparks.com/es/wp-content/uploads/parque-nacional-santa-teresa.jpg",
+    "imageHint": "Santa Teresa capybara"
+  },
+  {
+    "id": "prop11-9",
+    "description": "Old cannon at the fortress",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6KysWH_NAa-u8YBdpZSiBY_zgBrcXArN_ZEPR2yOb8eXk0KjSyW2FopfFTr1TF8uxrCM&usqp=CAU",
+    "imageHint": "fortress cannon"
+  },
+  {
+    "id": "prop11-10",
+    "description": "Potrerillo wildlife reserve in Santa Teresa",
+    "imageUrl": "https://uruguaytravel.org/uploads/large/parque-nacional-y-reserva-de-fauna-y-flora-el-potrerillo-de-santa-tere.webp",
+    "imageHint": "Santa Teresa wildlife"
+  },
+  {
+    "id": "prop11-11",
+    "description": "Surfing at a Santa Teresa beach",
+    "imageUrl": "https://www.guiadesurfing.com/img/fotos-picos/pque-santa-teresa/2.jpg",
+    "imageHint": "Santa Teresa surfing"
+  },
+  {
+    "id": "prop11-12",
+    "description": "Colorful flowers in the park's greenhouse",
+    "imageUrl": "https://stonek.com/FOTOS/_FOTOGRAFOS/dstonek/dstonek_20581.jpg",
+    "imageHint": "Santa Teresa greenhouse"
   }
 ];
