@@ -1,3 +1,5 @@
+'use client';
+
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -5,11 +7,17 @@ import { properties } from '@/lib/data';
 import { PropertyCard } from '@/components/property-card';
 import { AiRecommendationTool } from '@/components/ai-recommendation-tool';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { PropertySearchFilters } from '@/components/property-search-filters';
+import { useState } from 'react';
+import type { Property } from '@/types';
+
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
   const aboutImage = PlaceHolderImages.find(img => img.id === 'about');
   const featuredProperties = properties.slice(0, 3);
+  const [filteredProperties, setFilteredProperties] = useState<Property[]>(properties);
+
 
   return (
     <>
