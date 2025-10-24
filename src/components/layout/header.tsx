@@ -29,9 +29,6 @@ export function Header() {
           <Link href="/blogs" className="text-foreground/80 hover:text-foreground transition-colors">
             Blog
           </Link>
-           <Link href="https://www.instagram.com/stay_in_uruguay/" target='_blank' className="text-foreground/80 hover:text-foreground transition-colors">
-            Instagram
-          </Link>
           <Link href="/contacto" className="text-foreground/80 hover:text-foreground transition-colors">
             Contacto
           </Link>
@@ -67,9 +64,6 @@ export function Header() {
                   </Link>
                   <Link href="/blogs" className="text-foreground/80 hover:text-foreground transition-colors">
                     Blog
-                  </Link>
-                  <Link href="https://www.instagram.com/stay_in_uruguay/" target='_blank' className="text-foreground/80 hover:text-foreground transition-colors">
-                    Instagram
                   </Link>
                   <Link href="/contacto" className="text-foreground/80 hover:text-foreground transition-colors">
                     Contacto
