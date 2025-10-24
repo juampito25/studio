@@ -16,7 +16,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
     return (
         <Link href={`/properties/${property.id}`} className="group block h-full">
             <Card className="overflow-hidden h-full flex flex-col transition-all duration-300 shadow-md hover:shadow-2xl">
-                <div className="relative aspect-[4/3] w-full">
+                <div className="relative w-full h-56">
                     {mainImage ? (
                         <Image
                             src={mainImage.imageUrl}
