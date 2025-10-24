@@ -186,5 +186,48 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "A person experiencing the cold chamber at Museo Andes 1972.",
     "imageUrl": "https://i.imgur.com/kwksSR9.png",
     "imageHint": "Andes museum cold chamber"
+  },
+  {
+    "id": "prop8-1",
+    "description": "Front view of Castillo Morató.",
+    "imageUrl": "https://www.teledoce.com/wp-content/uploads/2021/09/castillo-morato-.jpg",
+    "imageHint": "Castillo Morató front"
+  },
+  {
+    "id": "prop8-2",
+    "description": "Side view of Castillo Morató.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlKuTkX1BkMUP54NwtrX8Fj2HKMi_sqiXNFFWk_FU3PhnIYBeUad6g1VKLQ5R0VMCcRIQ&usqp=CAU",
+    "imageHint": "Castillo Morató side"
+  },
+  {
+    "id": "prop8-3",
+    "description": "Entrance of Castillo Morató.",
+    "imageUrl": "https://saltograndeextra.com/wp-content/uploads/2022/04/morato3.jpg",
+    "imageHint": "Castillo Morató entrance"
+  },
+  {
+    "id": "prop8-4",
+    "description": "Another perspective of Castillo Morató.",
+    "imageUrl": "https://www.eltelegrafo.com/wp-content/uploads/2021/01/j01501.jpg",
+    "imageHint": "Castillo Morató perspective"
+  },
+  {
+    "id": "prop8-5",
+    "description": "Castillo Morató with surrounding nature.",
+    "imageUrl": "https://www.gub.uy/ministerio-turismo/sites/ministerio-turismo/files/styles/documento/public/imagenes/noticias/b9792159-e6c3-4f16-8dd6-328f70d854a5.jpeg?itok=cqO6ZutP",
+    "imageHint": "Castillo Morató nature"
+  },
+  {
+    "id": "prop8-6",
+    "description": "Interior view of Castillo Morató.",
+    "imageUrl": "https://castillomorato.com/sites/default/files/styles/responsive_image_768/public/media/image/j27598-678x380.jpg?itok=n2I7peqV",
+    "imageHint": "Castillo Morató interior"
+  },
+  {
+    "id": "prop8-7",
+    "description": "Aerial view of Castillo Morató.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3UyJciLq24CUScR4hjO8991KT48iUfB0i9J-RDPBLkVLzdbkaxObMagHqDs_7JspwstQ&usqp=CAU",
+    "imageHint": "Castillo Morató aerial"
   }
 ];
+
