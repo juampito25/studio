@@ -16,9 +16,20 @@ import { useToast } from '@/hooks/use-toast';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import Link from 'next/link';
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { cn } from '@/lib/utils';
 
 const amenitiesList = ['Wifi', 'Parking', 'Kitchen', 'Pool', 'AC', 'TV', 'Pet Friendly', 'Family Friendly'] as const;
+
+const promotionPackages = [
+  { id: 'basic-post', name: 'Post básico', price: 450, description: 'Imagen + texto.', type: 'individual' },
+  { id: 'custom-post', name: 'Post con diseño personalizado', price: 1150, description: 'Difusión en redes.', type: 'individual' },
+  { id: 'video-post', name: 'Post con video o galería', price: 2000, description: 'Mayor impacto visual.', type: 'individual' },
+  { id: 'basic-monthly', name: 'Paquete Básico Mensual', price: 4000, description: '1 a 5 posteos mensuales.', type: 'mensual' },
+  { id: 'plus-monthly', name: 'Paquete Plus Mensual', price: 6500, description: '5 a 10 posteos + redes + ficha web.', type: 'mensual' },
+  { id 'premium-monthly', name: 'Paquete Premium Mensual', price: 10000, description: 'Diseño, difusión y estadísticas.', type: 'mensual' },
+];
+
 
 const submitPlaceSchema = z.object({
   name: z.string().min(3, 'El nombre debe tener al menos 3 caracteres.'),
@@ -29,6 +40,7 @@ const submitPlaceSchema = z.object({
   photos: z.any().refine((files) => files?.length > 0, 'Se requiere al menos una foto.'),
   amenities: z.array(z.string()).optional(),
   promote: z.boolean().default(false),
+  promotionPackage: z.string().optional(),
 });
 
 type SubmitPlaceFormValues = z.infer<typeof submitPlaceSchema>;
@@ -51,31 +63,40 @@ export default function SubmitPlacePage() {
       promote: false,
     },
   });
+  
+  const isPromoteEnabled = form.watch('promote');
+  const selectedPackageId = form.watch('promotionPackage');
 
   const onSubmit = async (data: SubmitPlaceFormValues) => {
     setIsLoading(true);
-    console.log(data);
 
     // Simulate API call
     await new Promise(resolve => setTimeout(resolve, 2000));
 
     setIsLoading(false);
     
-    if (data.promote) {
-      // In a real app, you would redirect to a payment gateway here.
-      console.log('Redirecting to payment...');
+    if (data.promote && data.promotionPackage) {
+      const selectedPackage = promotionPackages.find(p => p.id === data.promotionPackage);
       toast({
-        title: '¡Casi listo! Completa el pago',
-        description: 'Serás redirigido para completar el pago de la promoción.',
+        title: 'Procediendo al pago',
+        description: `Has seleccionado el paquete "${selectedPackage?.name}" por $${selectedPackage?.price}. Serás redirigido para completar el pago.`,
       });
+       // In a real app, you would redirect to a payment gateway here.
+      console.log('Redirecting to payment for package:', selectedPackage);
+    } else {
+        toast({
+            title: '¡Envío Recibido!',
+            description: 'Tu lugar ha sido enviado a revisión. Gracias por compartir.',
+        });
     }
 
     setIsSubmitted(true);
     form.reset();
   };
   
-  const isPromoteEnabled = form.watch('promote');
-
+  const submitButtonText = isPromoteEnabled && selectedPackageId 
+    ? 'Continuar al Pago' 
+    : 'Enviar para Revisión';
 
   if (isSubmitted) {
     return (
@@ -234,66 +255,76 @@ export default function SubmitPlacePage() {
                     </FormItem>
                     )}
                 />
-
-                <Collapsible open={isPromoteEnabled} asChild>
-                  <div className='space-y-4'>
-                    <FormField
-                      control={form.control}
-                      name="promote"
-                      render={({ field }) => (
-                        <FormItem>
-                          <Alert className="bg-accent/10 border-accent/50">
-                             <CollapsibleTrigger asChild>
-                               <div className='flex items-center justify-between cursor-pointer'>
-                                  <div className='flex items-start gap-4'>
-                                    <Crown className="h-5 w-5 text-accent" />
-                                    <div>
-                                      <AlertTitle className="font-bold text-accent">¡Promociona tu Lugar!</AlertTitle>
-                                      <AlertDescription>
-                                        <p className="text-foreground/80">Destaca tu propiedad en la página de inicio y en los resultados de búsqueda para llegar a más viajeros.</p>
-                                      </AlertDescription>
-                                    </div>
-                                  </div>
-                                  <div className='flex items-center gap-4'>
-                                     <Switch
-                                      checked={field.value}
-                                      onCheckedChange={field.onChange}
-                                     />
-                                     <ChevronRight className={cn("transition-transform", isPromoteEnabled && "rotate-90")}/>
-                                  </div>
-                               </div>
-                             </CollapsibleTrigger>
-                          </Alert>
-                        </FormItem>
-                      )}
-                    />
-                    <CollapsibleContent>
+                <FormField
+                  control={form.control}
+                  name="promote"
+                  render={({ field }) => (
+                    <FormItem>
+                      <Alert className="bg-accent/10 border-accent/50">
+                          <div className='flex items-center justify-between'>
+                            <div className='flex items-start gap-4'>
+                              <Crown className="h-5 w-5 text-accent" />
+                              <div>
+                                <AlertTitle className="font-bold text-accent">¡Promociona tu Lugar!</AlertTitle>
+                                <AlertDescription>
+                                  <p className="text-foreground/80">Destaca tu propiedad para llegar a más viajeros.</p>
+                                </AlertDescription>
+                              </div>
+                            </div>
+                            <Switch
+                              checked={field.value}
+                              onCheckedChange={field.onChange}
+                            />
+                          </div>
+                      </Alert>
+                    </FormItem>
+                  )}
+                />
+                
+                <Collapsible open={isPromoteEnabled}>
+                  <CollapsibleContent>
                        <Card className="border-accent/50">
                           <CardHeader>
-                            <CardTitle className="text-lg">💸 Precios y Paquetes de Promoción</CardTitle>
-                            <CardDescription>Valores orientativos en pesos uruguayos.</CardDescription>
+                            <CardTitle className="text-lg">Selecciona un Paquete de Promoción</CardTitle>
+                            <CardDescription>Elige una opción para destacar tu publicación.</CardDescription>
                           </CardHeader>
-                          <CardContent className="space-y-6 text-sm">
-                              <div>
-                                  <h4 className="font-semibold mb-2">Por Publicación Individual</h4>
-                                  <ul className="list-disc list-inside space-y-1 text-muted-foreground">
-                                      <li><span className="font-medium text-foreground">Post básico (imagen + texto):</span> $300 a $600</li>
-                                      <li><span className="font-medium text-foreground">Post con diseño personalizado y difusión en redes:</span> $800 a $1.500</li>
-                                      <li><span className="font-medium text-foreground">Post con video o galería:</span> $1.500 a $2.500</li>
-                                  </ul>
-                              </div>
-                               <div>
-                                  <h4 className="font-semibold mb-2">Por Mensualidad (Paquete de Visibilidad)</h4>
-                                   <ul className="list-disc list-inside space-y-1 text-muted-foreground">
-                                      <li><span className="font-medium text-foreground">1 a 5 posteos mensuales:</span> $3.000 a $5.000</li>
-                                      <li><span className="font-medium text-foreground">5 a 10 posteos mensuales + redes + ficha web:</span> $5.000 a $8.000</li>
-                                      <li><span className="font-medium text-foreground">Paquete premium con diseño, difusión y estadísticas:</span> $8.000 a $12.000</li>
-                                  </ul>
-                              </div>
+                          <CardContent>
+                            <FormField
+                              control={form.control}
+                              name="promotionPackage"
+                              render={({ field }) => (
+                                <FormItem>
+                                  <FormControl>
+                                    <RadioGroup
+                                      onValueChange={field.onChange}
+                                      defaultValue={field.value}
+                                      className="grid grid-cols-1 md:grid-cols-2 gap-4"
+                                    >
+                                      {promotionPackages.map(pkg => (
+                                        <FormItem key={pkg.id}>
+                                          <FormControl>
+                                            <Label className="flex items-start gap-4 border rounded-lg p-4 cursor-pointer hover:bg-muted/50 has-[[data-state=checked]]:border-primary has-[[data-state=checked]]:bg-primary/5">
+                                              <RadioGroupItem value={pkg.id} id={pkg.id} className='mt-1'/>
+                                              <div className='grid gap-1.5'>
+                                                <div className='flex justify-between items-center'>
+                                                  <span className='font-semibold'>{pkg.name}</span>
+                                                  <span className='font-bold text-primary'>${pkg.price}</span>
+                                                </div>
+                                                <p className='text-sm text-muted-foreground'>{pkg.description}</p>
+                                              </div>
+                                            </Label>
+                                          </FormControl>
+                                        </FormItem>
+                                      ))}
+                                    </RadioGroup>
+                                  </FormControl>
+                                  <FormMessage />
+                                </FormItem>
+                              )}
+                            />
                           </CardContent>
                        </Card>
                     </CollapsibleContent>
-                  </div>
                 </Collapsible>
 
 
@@ -305,7 +336,7 @@ export default function SubmitPlacePage() {
                         Enviando...
                       </>
                     ) : (
-                      'Enviar para Revisión'
+                      submitButtonText
                     )}
                   </Button>
                 </div>
