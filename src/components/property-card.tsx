@@ -16,13 +16,13 @@ export function PropertyCard({ property }: PropertyCardProps) {
     return (
         <Link href={`/properties/${property.id}`} className="group block h-full">
             <Card className="overflow-hidden h-full flex flex-col transition-all duration-300 shadow-md hover:shadow-2xl">
-                <div className="relative w-full h-56">
+                <div className="relative w-full h-56 bg-muted">
                     {mainImage ? (
                         <Image
                             src={mainImage.imageUrl}
                             alt={property.name}
                             fill
-                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            className="object-contain transition-transform duration-500 group-hover:scale-105"
                             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                             data-ai-hint={mainImage.imageHint}
                         />
