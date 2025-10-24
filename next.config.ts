@@ -53,7 +53,7 @@ const nextConfig: NextConfig = {
         pathname: '/**',
       },
       {
-        protocol: 'https',
+        protocol: 'https,"',
         hostname: 'lens.usercontent.google.com',
         port: '',
         pathname: '/**',
@@ -67,6 +67,12 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'lh3.googleusercontent.com',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'searched-images.s3.us-west-2.amazonaws.com',
         port: '',
         pathname: '/**',
       },
