@@ -15,7 +15,6 @@ import type { Property } from '@/types';
 export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
   const aboutImage = PlaceHolderImages.find(img => img.id === 'about');
-  const featuredProperties = properties.slice(2, 5);
   const [filteredProperties, setFilteredProperties] = useState<Property[]>(properties);
 
 
@@ -52,14 +51,27 @@ export default function Home() {
       <section id="featured" className="py-16 md:py-24 bg-background">
         <div className="container px-4 md:px-6">
           <div className="text-center mb-12">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold animate-fade-in-up [animation-delay:200ms]">Lugares Únicos</h2>
-            <p className="text-muted-foreground mt-2 animate-fade-in-up [animation-delay:400ms]">Una selección de experiencias y rincones que no encontrarás en las guías tradicionales.</p>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold animate-fade-in-up [animation-delay:200ms]">Explora los Rincones de Uruguay</h2>
+            <p className="text-muted-foreground mt-2 animate-fade-in-up [animation-delay:400ms]">Usa nuestra búsqueda inteligente para encontrar ese lugar especial que se ajuste a tu espíritu aventurero.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {featuredProperties.map((property) => (
-              <PropertyCard key={property.id} property={property} />
-            ))}
-          </div>
+            <PropertySearchFilters
+                properties={properties}
+                onFilterChange={setFilteredProperties}
+            />
+             <div className="mt-12">
+                {filteredProperties.length > 0 ? (
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    {filteredProperties.map((property) => (
+                    <PropertyCard key={property.id} property={property} />
+                    ))}
+                </div>
+                ) : (
+                <div className="text-center py-16 border-2 border-dashed rounded-lg">
+                    <h3 className="text-xl font-semibold">No se Encontraron Lugares</h3>
+                    <p className="text-muted-foreground mt-2">Intenta ajustar tus filtros de búsqueda o haz clic en 'Restablecer' para ver todos los lugares.</p>
+                </div>
+                )}
+            </div>
         </div>
       </section>
       
