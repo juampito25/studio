@@ -64,13 +64,13 @@ export default function PropertyDetailsPage() {
             <CarouselContent>
               {propertyImages.map((image, index) => (
                 <CarouselItem key={index} onClick={() => image && handleImageClick(image.imageUrl)} className="cursor-pointer">
-                  <div className="aspect-video relative">
+                  <div className="aspect-video relative bg-black">
                     {image && (
                       <Image
                         src={image.imageUrl}
                         alt={`${property.name} - imagen ${index + 1}`}
                         fill
-                        className="object-cover"
+                        className="object-contain"
                         data-ai-hint={image.imageHint}
                         sizes="(max-width: 768px) 100vw, 60vw"
                       />
