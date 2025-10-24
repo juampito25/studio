@@ -44,6 +44,36 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "imageHint": "Cabo Polonio sea lions"
   },
   {
+    "id": "prop1-new-1",
+    "description": "Beach houses in Cabo Polonio.",
+    "imageUrl": "https://media.traveler.es/photos/61376900030de94d067fc9c9/master/w_1600%2Cc_limit/3775.jpg",
+    "imageHint": "Cabo Polonio houses"
+  },
+  {
+    "id": "prop1-new-2",
+    "description": "Cabo Polonio town view.",
+    "imageUrl": "https://www.portaldelcabo.com.uy/uploads/images/los%20mejores%20lugares%20para%20(69).png",
+    "imageHint": "Cabo Polonio town"
+  },
+  {
+    "id": "prop1-new-3",
+    "description": "Lighthouse of Cabo Polonio.",
+    "imageUrl": "https://media.istockphoto.com/id/628581772/es/foto/faro-de-cabo-polonio-rocha-uruguay.jpg?s=612x612&w=0&k=20&c=5FLmSsSLw8GCtJ7naVlA3meYNnKXpKJjRSRSN3GMUrU=",
+    "imageHint": "Cabo Polonio lighthouse"
+  },
+  {
+    "id": "prop1-new-4",
+    "description": "Aerial view of Cabo Polonio.",
+    "imageUrl": "https://mediaim.expedia.com/destination/2/f880fcdcc7ed4bcc7c200cc005103079.jpg",
+    "imageHint": "Cabo Polonio aerial"
+  },
+  {
+    "id": "prop1-new-5",
+    "description": "Ranchos in Cabo Polonio.",
+    "imageUrl": "https://images.trvl-media.com/lodging/20000000/19510000/19505800/19505748/ccf66313.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+    "imageHint": "Cabo Polonio ranchos"
+  },
+  {
     "id": "prop2-1",
     "description": "Vineyard in Carmelo, Uruguay.",
     "imageUrl": "https://images.unsplash.com/photo-1635812227406-6cfe0c5b9baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxDYXJtZWxvJTIwdmluZXlhcmR8ZW58MHx8fHwxNzYxMzExMjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
