@@ -1,3 +1,4 @@
+'use client';
 
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -38,7 +39,6 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
 
 // This is now a Client Component because it uses hooks
 function ClientPropertyDetails({ property }: { property: Property }) {
-  'use client';
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
 
