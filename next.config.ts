@@ -32,7 +32,7 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'www.eltelegrafo.com' },
       { protocol: 'https', hostname: '*.gub.uy' },
       { protocol: 'https', hostname: 'castillomorato.com' },
-      { protocol: 'httpshttps', hostname: 'matiasvillegas.com' },
+      { protocol: 'https', hostname: 'matiasvillegas.com' },
       { protocol: 'https', hostname: 'www.xn--lamaana-7za.uy' },
       { protocol: 'https', hostname: 'ciudadmalvin.com' },
       { protocol: 'https', hostname: 'upload.wikimedia.org' },
