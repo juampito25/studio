@@ -1,7 +1,4 @@
 
-'use client';
-
-import { useState } from 'react';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
@@ -14,6 +11,7 @@ import Link from 'next/link';
 import { UserGeneratedContent } from '@/components/user-generated-content';
 import { ImageLightbox } from '@/components/image-lightbox';
 import type { Property } from '@/types';
+import { useState } from 'react';
 
 type AmenityIconProps = {
   amenity: string;
@@ -38,7 +36,9 @@ function AmenityIcon({ amenity }: AmenityIconProps) {
   }
 }
 
+// This is now a Client Component because it uses hooks
 function ClientPropertyDetails({ property }: { property: Property }) {
+  'use client';
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedImage, setSelectedImage] = useState('');
 
@@ -158,6 +158,7 @@ function ClientPropertyDetails({ property }: { property: Property }) {
   );
 }
 
+// This is the Server Component page
 export default function PropertyDetailsPage({ params }: { params: { id: string } }) {
   const property = properties.find(p => p.id === params.id);
 
