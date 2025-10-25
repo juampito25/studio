@@ -56,6 +56,7 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'uruguaytravel.org' },
       { protocol: 'https', hostname: 'www.guiadesurfing.com' },
       { protocol: 'https', hostname: 'stonek.com' },
+      { protocol: 'https', hostname: 'www.stonek.com' },
       { protocol: 'https', hostname: 'quebradadeloscuervos.com.uy' },
       { protocol: 'https', hostname: '7maravillas.uy' },
       { protocol: 'https', hostname: 'uruguaysothebysrealty.com' },
