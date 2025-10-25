@@ -1,18 +1,18 @@
 'use client';
 
+import { useState } from 'react';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Badge } from '@/components/ui/badge';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 import { Wifi, ParkingSquare, Utensils, Waves, Snowflake, Tv, MapPin, Globe, Instagram, Lightbulb, Star, Map } from 'lucide-react';
 import { properties } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Separator } from '@/components/ui/separator';
-import Link from 'next/link';
 import { UserGeneratedContent } from '@/components/user-generated-content';
 import { ImageLightbox } from '@/components/image-lightbox';
 import type { Property } from '@/types';
-import { useState } from 'react';
 
 type AmenityIconProps = {
   amenity: string;
