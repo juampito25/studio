@@ -127,5 +127,20 @@ export const properties: Property[] = [
     website: 'https://turismorocha.gub.uy/atractivos/aire-libre/parque-nacional-santa-teresa',
     instagram: 'https://www.instagram.com/parquesantateresa/?hl=es',
     travelTips: 'El parque es enorme, así que es recomendable recorrerlo en auto o bicicleta. Si te gusta acampar, es uno de los mejores lugares del país para hacerlo. No te pierdas la visita a la Fortaleza de Santa Teresa para un viaje en el tiempo.'
+  },
+  {
+    id: '12',
+    name: 'Quebrada de los Cuervos',
+    location: 'Treinta y Tres',
+    rating: 4.9,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'La Quebrada de los Cuervos es un área protegida y una de las maravillas naturales de Uruguay, ubicada en el departamento de Treinta y Tres. Es un profundo cañón tallado por el arroyo Yerbal Chico, que crea un microclima subtropical único en el país. Este paraíso para el ecoturismo ofrece senderos desafiantes, vistas panorámicas impresionantes desde sus miradores, y la posibilidad de avistar una flora y fauna diversa, incluyendo el cuervo de cabeza roja que le da nombre. Es una aventura ideal para quienes buscan conectar con la naturaleza más salvaje y espectacular de Uruguay.',
+    amenities: ['Naturaleza', 'Senderismo', 'Ecoturismo', 'Aventura', 'Fotografía'],
+    images: ['prop12-1', 'prop12-2', 'prop12-3', 'prop12-4', 'prop12-5', 'prop12-6', 'prop12-7', 'prop12-8', 'prop12-9', 'prop12-10', 'prop12-11', 'prop12-12', 'prop12-13'],
+    type: 'Spot Oculto / Paisaje Protegido',
+    website: 'https://quebradadeloscuervos.com.uy/',
+    instagram: 'https://www.instagram.com/quebradadeloscuervos/',
+    travelTips: 'Es recomendable visitar el centro de visitantes para obtener mapas e información sobre los senderos. Utiliza calzado adecuado para trekking, ya que algunos caminos son empinados y rocosos. No olvides llevar agua, protector solar y repelente de insectos.',
   }
 ];

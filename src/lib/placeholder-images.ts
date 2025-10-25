@@ -450,5 +450,83 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Colorful flowers in the park's greenhouse",
     "imageUrl": "https://stonek.com/FOTOS/_FOTOGRAFOS/dstonek/dstonek_20581.jpg",
     "imageHint": "Santa Teresa greenhouse"
+  },
+  {
+    "id": "prop12-1",
+    "description": "Trekking in Quebrada de los Cuervos.",
+    "imageUrl": "https://quebradadeloscuervos.com.uy/images/trekking.jpg",
+    "imageHint": "Quebrada Cuervos trekking"
+  },
+  {
+    "id": "prop12-2",
+    "description": "Panoramic view of Quebrada de los Cuervos.",
+    "imageUrl": "https://www.gub.uy/ministerio-turismo/sites/ministerio-turismo/files/imagenes/noticias/Quebrada%20de%20los%20Cuervos.jpeg",
+    "imageHint": "Quebrada Cuervos panoramic"
+  },
+  {
+    "id": "prop12-3",
+    "description": "View of the canyon in Quebrada de los Cuervos.",
+    "imageUrl": "https://7maravillas.uy/wp-content/uploads/2021/01/quebrada-cuervos-foto-uruguay-natural.jpg",
+    "imageHint": "Quebrada Cuervos canyon"
+  },
+  {
+    "id": "prop12-4",
+    "description": "Landscape of Quebrada de los Cuervos.",
+    "imageUrl": "https://determoymate.com/wp-content/uploads/2022/07/Principal-2.jpg",
+    "imageHint": "Quebrada Cuervos landscape"
+  },
+  {
+    "id": "prop12-5",
+    "description": "Protected area of Quebrada de los Cuervos.",
+    "imageUrl": "https://www.ambiente.gub.uy/oan/wp-content/uploads/2020/12/09-10.jpg",
+    "imageHint": "Quebrada Cuervos area"
+  },
+  {
+    "id": "prop12-6",
+    "description": "Aerial shot of the fields near Quebrada de los Cuervos.",
+    "imageUrl": "https://uruguaysothebysrealty.com/img-props/campos/156/580/386/0001121.jpeg",
+    "imageHint": "Quebrada Cuervos fields"
+  },
+  {
+    "id": "prop12-7",
+    "description": "Information sign at Quebrada de los Cuervos.",
+    "imageUrl": "https://www.infoturismo19.com.uy/wp-content/uploads/2023/09/Quebrada.png",
+    "imageHint": "Quebrada Cuervos sign"
+  },
+  {
+    "id": "prop12-8",
+    "description": "Scenic viewpoint at Quebrada de los Cuervos.",
+    "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/03/e9/b8/79/quebrada-de-los-cuervos.jpg?w=900&h=500&s=1",
+    "imageHint": "Quebrada Cuervos viewpoint"
+  },
+  {
+    "id": "prop12-9",
+    "description": "Hiking trail in the canyon.",
+    "imageUrl": "https://ciudadmalvin.com/wp-content/uploads/2021/11/IMG-20211114-WA0008.jpg",
+    "imageHint": "Quebrada Cuervos trail"
+  },
+  {
+    "id": "prop12-10",
+    "description": "View of the canyon from another angle.",
+    "imageUrl": "https://7maravillas.uy/wp-content/uploads/2021/03/quebradadeloscuervos_2.jpg",
+    "imageHint": "Quebrada Cuervos view"
+  },
+  {
+    "id": "prop12-11",
+    "description": "River flowing through Quebrada de los Cuervos.",
+    "imageUrl": "https://imagenes.montevideo.com.uy/imgnoticias/201101/309605.jpg",
+    "imageHint": "Quebrada Cuervos river"
+  },
+  {
+    "id": "prop12-12",
+    "description": "Close-up of the lush vegetation.",
+    "imageUrl": "https://www.stonek.com/FOTOS/_FOTOGRAFOS/dstonek/dstonek_55621.jpg",
+    "imageHint": "Quebrada Cuervos vegetation"
+  },
+  {
+    "id": "prop12-13",
+    "description": "A different perspective of the hiking trail.",
+    "imageUrl": "https://ciudadmalvin.com/wp-content/uploads/2021/11/1-1.jpg",
+    "imageHint": "Quebrada Cuervos trail perspective"
   }
 ];
