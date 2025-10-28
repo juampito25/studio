@@ -205,5 +205,20 @@ export const properties: Property[] = [
     type: 'Spot Oculto / Naturaleza',
     instagram: 'https://www.instagram.com/explore/search/keyword/?q=%23cuchilladehaedo',
     travelTips: 'El acceso puede requerir una caminata, por lo que es recomendable llevar calzado cómodo y agua. Es un lugar ideal para la fotografía de paisajes, especialmente después de las lluvias, cuando la cascada lleva más agua.'
+  },
+  {
+    id: '16',
+    name: 'Pozo Hondo',
+    location: 'Tacuarembó',
+    rating: 4.8,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'Pozo Hondo es una impresionante cascada y piscina natural escondida en Valle Edén, Tacuarembó. Este salto de agua, rodeado de una exuberante vegetación, cae sobre rocas formando una olla profunda de aguas claras y refrescantes. Es un destino ideal para los amantes del ecoturismo, ofreciendo un lugar perfecto para nadar, disfrutar de la naturaleza y escapar del calor. La belleza del entorno y la tranquilidad del lugar lo convierten en una verdadera joya oculta del norte de Uruguay.',
+    amenities: ['Naturaleza', 'Cascada', 'Nadar', 'Aventura', 'Fotografía'],
+    images: ['prop16-1', 'prop16-2', 'prop16-3', 'prop16-4', 'prop16-5', 'prop16-6', 'prop16-7'],
+    type: 'Spot Oculto / Naturaleza',
+    website: 'https://www.descubriendouruguay.com/Archivo/AL-FONDO-Y-ADENTRO-uc177573',
+    instagram: 'https://www.instagram.com/explore/search/keyword/?q=%23pozohondo',
+    travelTips: 'El acceso implica una caminata por senderos naturales, por lo que es recomendable llevar calzado cómodo y antideslizante. En verano, es un lugar muy popular, así que si buscas tranquilidad, considera visitarlo en días de semana. No olvides tu traje de baño para disfrutar de un chapuzón en la olla.'
   }
 ];

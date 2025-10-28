@@ -59,6 +59,9 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'www.elpandelospobres.com' },
       { protocol: 'https', hostname: 'iglesiacatolica.org.uy' },
       { protocol: 'https', hostname: 'encrypted-tbn0.gstatic.com' },
+      { protocol: 'https', hostname: 'blogger.googleusercontent.com' },
+      { protocol: 'https', hostname: 'media-cdn.tripadvisor.com' },
+      { protocol: 'https', hostname: 'www.descubriendouruguay.com' },
     ],
   },
 };

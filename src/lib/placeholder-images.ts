@@ -100,7 +100,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop3-2",
     "description": "Cozy cabin living room with rustic decor.",
-    "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "imageHint": "cozy cabin"
   },
   {
@@ -654,5 +654,47 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Wide shot of Cascada Haedo.",
     "imageUrl": "https://i.imgur.com/LjQy28s.png",
     "imageHint": "Haedo waterfall wide"
+  },
+  {
+    "id": "prop16-1",
+    "description": "View of Pozo Hondo from above.",
+    "imageUrl": "https://tresalavuelta.wordpress.com/wp-content/uploads/2021/10/aaa-1.jpg",
+    "imageHint": "Pozo Hondo above"
+  },
+  {
+    "id": "prop16-2",
+    "description": "The waterfall at Pozo Hondo.",
+    "imageUrl": "https://imagenes.montevideo.com.uy/imgnoticias/201208/374101.jpg",
+    "imageHint": "Pozo Hondo waterfall"
+  },
+  {
+    "id": "prop16-3",
+    "description": "Pozo Hondo in Valle Eden.",
+    "imageUrl": "https://viajesoceanic.com/wp-content/uploads/2018/05/Pozo-Hondo-en-Valle-Eden.jpg",
+    "imageHint": "Pozo Hondo Valle Eden"
+  },
+  {
+    "id": "prop16-4",
+    "description": "Natural pool at Pozo Hondo.",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3mHavcybszH9wM8L6M_26hFuE3yOTd6EYrbA8MuXzo0X5yz7R8wbE81Tkplgbnh86wd7iUAvKydBiUmpdz9Eor1mk2xaJ01dmJPeytW0MieBexdIDMNjcsBut2Ltnj5TKJFdbTbPNUNg/s1600/9.jpg",
+    "imageHint": "Pozo Hondo pool"
+  },
+  {
+    "id": "prop16-5",
+    "description": "People swimming in Pozo Hondo.",
+    "imageUrl": "https://ciudadmalvin.com/wp-content/uploads/2022/03/pozohondo.jpg",
+    "imageHint": "Pozo Hondo swimming"
+  },
+  {
+    "id": "prop16-6",
+    "description": "A different angle of the Pozo Hondo waterfall.",
+    "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/08/24/12/bb/pozo-hondo.jpg",
+    "imageHint": "Pozo Hondo angle"
+  },
+  {
+    "id": "prop16-7",
+    "description": "Wide shot of the Pozo Hondo area.",
+    "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/08/24/14/32/pozo-hondo.jpg",
+    "imageHint": "Pozo Hondo wide"
   }
 ];
