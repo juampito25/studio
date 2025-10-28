@@ -112,7 +112,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop4-1",
     "description": "The lighthouse of José Ignacio at sunset.",
-    "imageUrl": "https://plus.unsplash.com/premium_photo-1697734325499-13e63b63297a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
+    "imageUrl": "https://plus.unsplash.com/premium_photo-1697734325499-13e63b63297a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "imageHint": "Jose Ignacio lighthouse"
   },
   {
@@ -562,7 +562,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop13-6",
     "description": "Another view of a stupa at the temple.",
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_KcKLpPtJ2tRH50b2Yh2lDAKPQCw4V5lBNcoSkmxU5vj2XAg2u5y_8clfbXNlbSCqSLwk7P-gfi0zPRg8VYO9nTJIM2LqFIQCqd89n8N4-vCLwp0aiMiEt1mtvGMvS5XJS4vB=s680-w68_B=s680-w680-h510-rw",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_KcKLpPtJ2tRH50b2Yh2lDAKPQCw4V5lBNcoSkmxU5vj2XAg2u5y_8clfbXNlbSCqSLwk7P-gfi0zPRg8VYO9nTJIM2LqFIQCqd89n8N4-vCLwp0aiMiEt1mtvGMvS5XJS4vB=s680-w6_B=s680-w680-h510-rw",
     "imageHint": "Buddhist Temple stupa side"
   },
   {
@@ -630,5 +630,29 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Path leading up to the sanctuary.",
     "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHozW_Tk5mXI9u0X24R0Df4hfyqJNwMj5Q4Y14FHGEMRJNGJYkxR49LipDi4PlZdqabBA&usqp=CAU",
     "imageHint": "Santuario Verdún path"
+  },
+  {
+    "id": "prop15-1",
+    "description": "Cascada Haedo waterfall stream.",
+    "imageUrl": "https://i.imgur.com/dwuZKW6.png",
+    "imageHint": "Haedo waterfall"
+  },
+  {
+    "id": "prop15-2",
+    "description": "View from the top of Cascada Haedo.",
+    "imageUrl": "https://i.imgur.com/BuxbcGn.png",
+    "imageHint": "Haedo waterfall view"
+  },
+  {
+    "id": "prop15-3",
+    "description": "People enjoying Cascada Haedo.",
+    "imageUrl": "https://i.imgur.com/jh8VUyB.png",
+    "imageHint": "Haedo waterfall people"
+  },
+  {
+    "id": "prop15-4",
+    "description": "Wide shot of Cascada Haedo.",
+    "imageUrl": "https://i.imgur.com/LjQy28s.png",
+    "imageHint": "Haedo waterfall wide"
   }
 ];

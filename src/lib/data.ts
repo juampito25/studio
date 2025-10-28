@@ -191,5 +191,19 @@ export const properties: Property[] = [
     website: 'https://iglesiacatolica.org.uy/virgen-del-verdun/',
     instagram: 'https://www.instagram.com/explore/locations/329906419/virgen-del-verdun/',
     travelTips: 'La subida puede ser exigente, por lo que se recomienda llevar calzado cómodo y agua. Si buscas una experiencia más tranquila, evita visitarlo durante la festividad del 19 de abril, que es cuando recibe la mayor cantidad de peregrinos.'
+  },
+  {
+    id: '15',
+    name: 'Cascada Haedo',
+    location: 'Tacuarembó',
+    rating: 4.7,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'La Cascada Haedo, también conocida como Salto de Agua de Haedo, es un rincón natural de gran belleza ubicado en la Cuchilla de Haedo, en el límite entre Tacuarembó y Salto. Este salto de agua, rodeado de vegetación nativa, ofrece un paisaje sereno y es ideal para quienes buscan una escapada de senderismo y contacto directo con la naturaleza. El sonido del agua y el entorno verde crean una atmósfera perfecta para relajarse y disfrutar del aire libre.',
+    amenities: ['Naturaleza', 'Senderismo', 'Aventura', 'Fotografía'],
+    images: ['prop15-1', 'prop15-2', 'prop15-3', 'prop15-4'],
+    type: 'Spot Oculto / Naturaleza',
+    instagram: 'https://www.instagram.com/explore/search/keyword/?q=%23cuchilladehaedo',
+    travelTips: 'El acceso puede requerir una caminata, por lo que es recomendable llevar calzado cómodo y agua. Es un lugar ideal para la fotografía de paisajes, especialmente después de las lluvias, cuando la cascada lleva más agua.'
   }
 ];
