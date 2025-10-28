@@ -100,7 +100,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop3-2",
     "description": "Cozy cabin living room with rustic decor.",
-    "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-cbb6c34cf08b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
     "imageHint": "cozy cabin"
   },
   {
@@ -118,7 +118,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop4-2",
     "description": "A chic beach club in José Ignacio.",
-    "imageUrl": "https://images.unsplash.com/photo-1542213483-354343723438?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1542213483-354343723438?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
     "imageHint": "Jose Ignacio beach club"
   },
   {
@@ -142,13 +142,13 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop6-1",
     "description": "Inside Montevideo's Mercado del Puerto.",
-    "imageUrl": "https://images.unsplash.com/photo-1579736349348-a0fde2c35f99?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1579736349348-a0fde2c35f99?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
     "imageHint": "Montevideo market"
   },
   {
     "id": "prop6-2",
     "description": "A classic Uruguayan 'parrilla' (grill).",
-    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
     "imageHint": "Uruguayan parrilla"
   },
   {
@@ -448,7 +448,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop11-12",
     "description": "Colorful flowers in the park's greenhouse",
-    "imageUrl": "https://stonek.com/FOTOS/_FOTOGRAFOS/dstonek/dstonek_20581.jpg",
+    "imageUrl": "https://www.stonek.com/FOTOS/_FOTOGRAFOS/dstonek/dstonek_20581.jpg",
     "imageHint": "Santa Teresa greenhouse"
   },
   {
@@ -528,5 +528,71 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "A different perspective of the hiking trail.",
     "imageUrl": "https://ciudadmalvin.com/wp-content/uploads/2021/11/1-1.jpg",
     "imageHint": "Quebrada Cuervos trail perspective"
+  },
+  {
+    "id": "prop13-1",
+    "description": "Main building of the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipMKH1b7cOwAODKj5HNlunTLkpmV8pvlUIvuAWBg=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple building"
+  },
+  {
+    "id": "prop13-2",
+    "description": "Panoramic view of the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxd7eIgQsRRI3g_086Jwl2H8hwyAgFNhlUrGtkPO9hG6hkLIBN-LpsNgoY9Ehas1kEf2FGZcmguqKrWx8FFYP2fHjlBCpjpJ-IOYJJyXTb6F8Mll9FWp3Xa3x02pfn4M0e8g5xffQ=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple panoramic"
+  },
+  {
+    "id": "prop13-3",
+    "description": "Stupa at the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwTbcmhY80vEsOh7FPoXHp7juD1XzgMf549Qr3bNi8zIhQapo3yfErKOrsw-hTP1IU38-gma3PalCqAqoPh_9XBcQK3Jfiru-Sq_AkatfrkzCrYagRR11V7mRO8U2-5bJ_O0qs=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple stupa"
+  },
+  {
+    "id": "prop13-4",
+    "description": "View of the temple with hills in the background.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwFSkmH2OJOgjwxoa_N3S-EskNe4EfBJO-jsKIjOjpc4RF4TsI_mYeeI1I4d326GPUesy6rPE3LGr3VljPj1D3f8BOnTGpxDcCBoj2vgpJ3Fjj0zp821uPAn7Zy5-taBodrykjJ=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple hills"
+  },
+  {
+    "id": "prop13-5",
+    "description": "Architectural detail of the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5oLiPHeujabjnCtYLNJtrEff5Ziu4eLyh7F5YQf8cQUD50HHTsomkZOuA3vQ8ugaF3ibo2lLvIptgMBLGge_rsbr7ho4A4_3bVA_XQZoDthAs7Wpl2n6uB04hGUKoXu8wxVIy=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple architecture"
+  },
+  {
+    "id": "prop13-6",
+    "description": "Another view of a stupa at the temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_KcKLpPtJ2tRH50b2Yh2lDAKPQCw4V5lBNcoSkmxU5vj2XAg2u5y_8clfbXNlbSCqSLwk7P-gfi0zPRg8VYO9nTJIM2LqFIQCqd89n8N4-vCLwp0aiMiEt1mtvGMvS5XJS4vB=s680-w68_B=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple stupa side"
+  },
+  {
+    "id": "prop13-7",
+    "description": "Landscape surrounding the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyg5gu0gnvxVkdG3Yhmq34OPpU5wDiUDi83IgFAVDuXBmHsmbpHK9ATNpM6KFtTdeQmJicqav4VTca4H59RFmA0nk3DGpv1giJ9NLSshLqetCMn4rMjUlVbdCWpLTbbgSu13NRxTQ=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple landscape"
+  },
+  {
+    "id": "prop13-8",
+    "description": "Entrance detail of the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOYp3xKmUUFa2_Dn-Xm8VQ4_AASdDzmqDw3UiU2M5Bl6N1aB4FmgC9HmlJR35Ky26GGskQbREES02WsUa-b8TvvquTkE6TrW0kgpy4WXr84oqRzS-vbxq4iyLhqF7UmMfQXjVd=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple entrance"
+  },
+  {
+    "id": "prop13-9",
+    "description": "Flags and stupa at the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBJXng6EyfuhHnXT-A7hrIOQC1rQ5_0zZEyvFhLoXHA5cx22HAayKVwBIkt6czvFj7Zg-l22n3b31aap-xCAvTtqdGDvqT1PFsscuhk4rQ6vf1ALqdd32xHgvNKT89H78qrjD2mw=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple flags"
+  },
+  {
+    "id": "prop13-10",
+    "description": "Side view of the main temple building.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgcRI6EhCLXewHLX-N8bE73pDdDVpGcwy6FjLgN4NK8tvKBOmHVj-LkOP4dgqtTyklHq4H0lbJ8ySZYtPOFlJCT2INnvsrqBp9-TIk6H9ZPNynmwOBxX4DLsbOhsJK7CZVmQ_7=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple side"
+  },
+  {
+    "id": "prop13-11",
+    "description": "Detailed view of the temple's roof.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIjv6Nmh8NAbn0PBusZI_e8J1HfqJmQ4RJUGe_L-i-rQPxKwbRq4PyjE3oEdnMy2B-uTfm_IdVInxfbqSAyCxirrHd07X4UngZ4s9Y4wbbGg_iVyBx2UPslxWrPTBbiMMfAfar=s680-w680-h510-rw",
+    "imageHint": "Buddhist Temple roof"
   }
 ];

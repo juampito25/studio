@@ -142,5 +142,32 @@ export const properties: Property[] = [
     website: 'https://quebradadeloscuervos.com.uy/',
     instagram: 'https://www.instagram.com/quebradadeloscuervos/',
     travelTips: 'Es recomendable visitar el centro de visitantes para obtener mapas e información sobre los senderos. Utiliza calzado adecuado para trekking, ya que algunos caminos son empinados y rocosos. No olvides llevar agua, protector solar y repelente de insectos.',
+  },
+  {
+    id: '13',
+    name: 'Templo Budista Chagdud Gonpa Sengue Dzong',
+    location: 'Lavalleja',
+    rating: 4.9,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'En el corazón de las sierras de Lavalleja, el Templo Budista Chagdud Gonpa Sengue Dzong es un oasis de paz y espiritualidad. Este centro de budismo tibetano, con su arquitectura tradicional y rodeado de naturaleza, ofrece un refugio para la meditación y el autoconocimiento. Los visitantes pueden explorar sus estupas, admirar las vistas panorámicas y participar en retiros y enseñanzas. Es una experiencia única para conectar con la tranquilidad y la cultura budista en un entorno natural impresionante.',
+    amenities: ['Espiritualidad', 'Naturaleza', 'Meditación', 'Cultura', 'Vistas Panorámicas'],
+    images: [
+      'prop13-1',
+      'prop13-2',
+      'prop13-3',
+      'prop13-4',
+      'prop13-5',
+      'prop13-6',
+      'prop13-7',
+      'prop13-8',
+      'prop13-9',
+      'prop13-10',
+      'prop13-11'
+    ],
+    type: 'Lugar / Experiencia',
+    website: 'https://www.senguedzong.org/',
+    instagram: 'https://www.instagram.com/senguedzong.uy/',
+    travelTips: 'Verifica los horarios de visita y las actividades abiertas al público en su sitio web antes de ir. Es un lugar de retiro espiritual, por lo que se pide mantener silencio y una actitud respetuosa. La vestimenta debe ser modesta.'
   }
 ];
