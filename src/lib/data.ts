@@ -167,7 +167,7 @@ export const properties: Property[] = [
     ],
     type: 'Lugar / Experiencia',
     website: 'https://www.senguedzong.org/',
-    instagram: 'https://www.instagram.com/senguedzong.uy/',
+    instagram: 'https://www.instagram.com/explore/locations/476331405766392/templo-budista-sengue-dzong/?hl=es',
     travelTips: 'Verifica los horarios de visita y las actividades abiertas al público en su sitio web antes de ir. Es un lugar de retiro espiritual, por lo que se pide mantener silencio y una actitud respetuosa. La vestimenta debe ser modesta.'
   }
 ];
