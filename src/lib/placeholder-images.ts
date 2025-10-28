@@ -106,13 +106,13 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop3-3",
     "description": "Kayaking on a calm lagoon at sunset.",
-    "imageUrl": "https://images.unsplash.com/photo-1559190282-d464a4a58b59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1559190282-d464a4a58b59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
     "imageHint": "lagoon kayaking sunset"
   },
   {
     "id": "prop4-1",
     "description": "The lighthouse of José Ignacio at sunset.",
-    "imageUrl": "https://plus.unsplash.com/premium_photo-1697734325499-13e63b63297a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageUrl": "https://plus.unsplash.com/premium_photo-1697734325499-13e63b63297a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
     "imageHint": "Jose Ignacio lighthouse"
   },
   {
@@ -322,7 +322,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop10-5",
     "description": "Hikers in El Cañadón de la Palma.",
-    "imageUrl": "https://s1.wklcdn.com/image_485/14571540/158684789/99522865.jpg",
+    "imageUrl": "https://s2.wklcdn.com/image_485/14571540/158684789/99522865.jpg",
     "imageHint": "Cañadón de la Palma hikers"
   },
   {
@@ -594,5 +594,41 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Detailed view of the temple's roof.",
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIjv6Nmh8NAbn0PBusZI_e8J1HfqJmQ4RJUGe_L-i-rQPxKwbRq4PyjE3oEdnMy2B-uTfm_IdVInxfbqSAyCxirrHd07X4UngZ4s9Y4wbbGg_iVyBx2UPslxWrPTBbiMMfAfar=s680-w680-h510-rw",
     "imageHint": "Buddhist Temple roof"
+  },
+  {
+    "id": "prop14-1",
+    "description": "Aerial view of Santuario de la Virgen del Verdún.",
+    "imageUrl": "https://lavalleja.uy/wp-content/uploads/2020/10/head_verdun.jpg",
+    "imageHint": "Santuario Verdún aerial"
+  },
+  {
+    "id": "prop14-2",
+    "description": "View of the hill and sanctuary.",
+    "imageUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/ac/52/c6/cerro-del-verdun.jpg?w=1200&h=1200&s=1",
+    "imageHint": "Cerro del Verdún"
+  },
+  {
+    "id": "prop14-3",
+    "description": "Statue of the Virgin del Verdún.",
+    "imageUrl": "https://www.elpandelospobres.com/sites/default/files/styles/epp__imagen_noticia_800x533px/public/noticias/virgen_del_verdun.jpg?itok=Q31ZnGyc",
+    "imageHint": "Virgen del Verdún statue"
+  },
+  {
+    "id": "prop14-4",
+    "description": "Closer view of the sanctuary on the hill.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1AXAzI9pIPy43t77OmrFPi0V0IIhiERgasvN8y3DEG-DSfLeCAyEbZDn3K9AQmcmb9mk&usqp=CAU",
+    "imageHint": "Santuario Verdún close"
+  },
+  {
+    "id": "prop14-5",
+    "description": "The statue of the Virgin in detail.",
+    "imageUrl": "https://www.elpandelospobres.com/sites/default/files/noticias/virgen_del_verdun.jpg",
+    "imageHint": "Virgen del Verdún detail"
+  },
+  {
+    "id": "prop14-6",
+    "description": "Path leading up to the sanctuary.",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHozW_Tk5mXI9u0X24R0Df4hfyqJNwMj5Q4Y14FHGEMRJNGJYkxR49LipDi4PlZdqabBA&usqp=CAU",
+    "imageHint": "Santuario Verdún path"
   }
 ];

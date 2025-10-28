@@ -169,5 +169,27 @@ export const properties: Property[] = [
     website: 'https://lavalleja.uy/bienestar-y-espiritualidad/templo-budista/',
     instagram: 'https://www.instagram.com/explore/locations/476331405766392/templo-budista-sengue-dzong/?hl=es',
     travelTips: 'Verifica los horarios de visita y las actividades abiertas al público en su sitio web antes de ir. Es un lugar de retiro espiritual, por lo que se pide mantener silencio y una actitud respetuosa. La vestimenta debe ser modesta.'
+  },
+  {
+    id: '14',
+    name: 'Santuario de la Virgen del Verdún',
+    location: 'Lavalleja',
+    rating: 4.8,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'Ubicado en la cima del Cerro del Verdún, este santuario es uno de los principales centros de peregrinación religiosa de Uruguay. Cada 19 de abril, miles de fieles acuden para venerar a la Virgen del Verdún. Más allá de su importancia religiosa, el lugar ofrece vistas panorámicas espectaculares del paisaje serrano de Lavalleja. La subida al cerro, de unos 325 metros de altura, es una experiencia en sí misma, combinando devoción, naturaleza y un paisaje inolvidable.',
+    amenities: ['Espiritualidad', 'Naturaleza', 'Vistas Panorámicas', 'Senderismo'],
+    images: [
+      'prop14-1',
+      'prop14-2',
+      'prop14-3',
+      'prop14-4',
+      'prop14-5',
+      'prop14-6'
+    ],
+    type: 'Santuario / Lugar',
+    website: 'https://iglesiacatolica.org.uy/virgen-del-verdun/',
+    instagram: 'https://www.instagram.com/explore/locations/329906419/virgen-del-verdun/',
+    travelTips: 'La subida puede ser exigente, por lo que se recomienda llevar calzado cómodo y agua. Si buscas una experiencia más tranquila, evita visitarlo durante la festividad del 19 de abril, que es cuando recibe la mayor cantidad de peregrinos.'
   }
 ];
