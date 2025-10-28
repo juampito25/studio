@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
       { protocol: 'https', hostname: 'images.unsplash.com' },
-      { protocol: 'https', hostname: 'i.imgur.com' },
+      { protocol: 'https', hostname: '*.imgur.com' },
       { protocol: 'https', hostname: 'picsum.photos' },
       { protocol: 'https', hostname: '*.googleusercontent.com' },
       { protocol: 'https', hostname: 's3.amazonaws.com' },
@@ -20,7 +20,7 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'www.turismodeestrellas.com' },
       { protocol: 'https', hostname: 'media.traveler.es' },
       { protocol: 'https', hostname: 'www.portaldelcabo.com.uy' },
-      { protocol: 'https', hostname: 'media.istockphoto.com' },
+      { protocol: 'httpshttps', hostname: 'media.istockphoto.com' },
       { protocol: 'https', hostname: '*.trvl-media.com' },
       { protocol: 'https', hostname: 'www.teledoce.com' },
       { protocol: 'https', hostname: 'saltograndeextra.com' },
@@ -49,7 +49,7 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'www.globalnationalparks.com' },
       { protocol: 'https', hostname: 'uruguaytravel.org' },
       { protocol: 'https', hostname: 'www.guiadesurfing.com' },
-      { protocol: 'https', hostname: 'www.stonek.com' },
+      { protocol: 'https,"', hostname: 'www.stonek.com' },
       { protocol: 'https', hostname: 'quebradadeloscuervos.com.uy' },
       { protocol: 'https', hostname: '7maravillas.uy' },
       { protocol: 'https', hostname: 'uruguaysothebysrealty.com' },
