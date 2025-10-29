@@ -31,6 +31,7 @@ export const properties: Property[] = [
     website: 'http://www.mandes.uy/',
     instagram: 'https://www.instagram.com/museoandes1972/',
     travelTips: 'Tómate tu tiempo para leer los testimonios y ver los objetos recuperados. Es una visita intensa, así que es bueno ir sin prisa. Ubicado en la Ciudad Vieja, puedes combinarlo con un paseo por la zona.',
+    isSponsored: true,
   },
   {
     id: '8',
@@ -126,7 +127,8 @@ export const properties: Property[] = [
     type: 'Parque Nacional',
     website: 'https://turismorocha.gub.uy/atractivos/aire-libre/parque-nacional-santa-teresa',
     instagram: 'https://www.instagram.com/parquesantateresa/?hl=es',
-    travelTips: 'El parque es enorme, así que es recomendable recorrerlo en auto o bicicleta. Si te gusta acampar, es uno de los mejores lugares del país para hacerlo. No te pierdas la visita a la Fortaleza de Santa Teresa para un viaje en el tiempo.'
+    travelTips: 'El parque es enorme, así que es recomendable recorrerlo en auto o bicicleta. Si te gusta acampar, es uno de los mejores lugares del país para hacerlo. No te pierdas la visita a la Fortaleza de Santa Teresa para un viaje en el tiempo.',
+    isSponsored: true,
   },
   {
     id: '12',
@@ -150,7 +152,7 @@ export const properties: Property[] = [
     rating: 4.9,
     bedrooms: 0,
     bathrooms: 0,
-    longDescription: 'En el corazón de las sierras de Lavalleja, el Templo Budista Chagdud Gonpa Sengue Dzong es un oasis de paz y espiritualidad. Este centro de budismo tibetano, con su arquitectura tradicional y rodeado de naturaleza, ofrece un refugio para la meditación y el autoconocimiento. Los visitantes pueden explorar sus estupas, admirar las vistas panorámicas y participar en retiros y enseñanzas. Es una experiencia única para conectar con la tranquilidad y la cultura budista en un entorno natural impresionante.',
+    longDescription: 'En el corazón de las sierras de Lavalleja, el Templo Budista Chagdud Gonpa Sengue Dzong es un oasis de paz y espiritualidad. Este centro de budismo tibetano, con su arquitectura tradicional и rodeado de naturaleza, ofrece un refugio para la meditación y el autoconocimiento. Los visitantes pueden explorar sus estupas, admirar las vistas panorámicas y participar en retiros y enseñanzas. Es una experiencia única para conectar con la tranquilidad y la cultura budista en un entorno natural impresionante.',
     amenities: ['Espiritualidad', 'Naturaleza', 'Meditación', 'Cultura', 'Vistas Panorámicas'],
     images: [
       'prop13-1',

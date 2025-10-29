@@ -1,3 +1,4 @@
+
 export type Property = {
   id: string;
   name: string;
@@ -12,4 +13,5 @@ export type Property = {
   website?: string;
   instagram?: string;
   travelTips?: string;
+  isSponsored?: boolean;
 };

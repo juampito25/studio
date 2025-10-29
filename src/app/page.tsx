@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Button } from '@/components/ui/button';
@@ -10,6 +11,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { PropertySearchFilters } from '@/components/property-search-filters';
 import { useState } from 'react';
 import type { Property } from '@/types';
+import { SponsoredPlaces } from '@/components/sponsored-places';
 
 
 export default function Home() {
@@ -58,6 +60,7 @@ export default function Home() {
                 properties={properties}
                 onFilterChange={setFilteredProperties}
             />
+             <SponsoredPlaces />
              <div className="mt-12">
                 {filteredProperties.length > 0 ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
