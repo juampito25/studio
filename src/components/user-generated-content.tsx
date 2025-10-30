@@ -13,6 +13,7 @@ import Image from 'next/image';
 import { useToast } from '@/hooks/use-toast';
 import { addDocumentNonBlocking } from '@/firebase/non-blocking-updates';
 import { Alert, AlertDescription, AlertTitle } from './ui/alert';
+import { AuthButton } from './auth-button';
 
 interface UserGeneratedContentProps {
   propertyId: string;
@@ -24,13 +25,13 @@ export function UserGeneratedContent({ propertyId }: UserGeneratedContentProps) 
   const { toast } = useToast();
 
   const commentsRef = useMemoFirebase(
-    () => collection(firestore, 'properties', propertyId, 'comments'),
+    () => firestore ? collection(firestore, 'properties', propertyId, 'comments') : null,
     [firestore, propertyId]
   );
   const { data: comments, isLoading: isLoadingComments } = useCollection(commentsRef);
 
   const photosRef = useMemoFirebase(
-    () => collection(firestore, 'properties', propertyId, 'userPhotos'),
+    () => firestore ? collection(firestore, 'properties', propertyId, 'userPhotos') : null,
     [firestore, propertyId]
   );
   const { data: userPhotos, isLoading: isLoadingPhotos } = useCollection(photosRef);
@@ -111,8 +112,8 @@ export function UserGeneratedContent({ propertyId }: UserGeneratedContentProps) 
         <Alert>
           <MessageCircle className="h-4 w-4" />
           <AlertTitle>¡Únete a la conversación!</AlertTitle>
-          <AlertDescription>
-            <Button variant="link" className="p-0 h-auto">Inicia sesión</Button> para dejar un comentario o subir una foto.
+          <AlertDescription className="flex items-center gap-2">
+            Inicia sesión para dejar un comentario o subir una foto. <AuthButton />
           </AlertDescription>
         </Alert>
       );

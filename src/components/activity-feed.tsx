@@ -15,6 +15,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { formatDistanceToNow } from 'date-fns';
 import { es } from 'date-fns/locale';
+import { Alert, AlertTitle, AlertDescription } from '@/components/ui/alert';
+import { AuthButton } from './auth-button';
 
 // Define unified activity item types
 type ActivityItem =
@@ -172,7 +174,7 @@ export function ActivityFeed() {
         setActivity(combined);
       } catch (err: any) {
         console.error("Error fetching activity feed:", err);
-        setError("No se pudo cargar el muro de novedades. Es posible que necesites iniciar sesión para ver los comentarios.");
+        setError("No se pudo cargar la sección de comentarios. Por favor, inicia sesión para ver la actividad de la comunidad.");
       } finally {
         setIsLoading(false);
       }
@@ -189,33 +191,32 @@ export function ActivityFeed() {
     );
   }
 
-  if (error) {
-    return (
-        <Card className="mt-4 bg-destructive/10 border-destructive/50">
-            <CardHeader>
-                <CardTitle>Error al Cargar</CardTitle>
-                <CardDescription>{error}</CardDescription>
-            </CardHeader>
-        </Card>
-    );
-  }
-  
-  if (activity.length === 0) {
-      return <p className="text-center text-muted-foreground py-20">Aún no hay actividad. ¡Sé el primero en comentar!</p>
-  }
+  const staticActivities = activity.filter(item => item.type === 'new_property');
+  const commentActivities = activity.filter(item => item.type === 'new_comment');
 
   return (
     <div className="space-y-6">
-      {activity.map(item => {
-        switch (item.type) {
-          case 'new_property':
-            return <NewPropertyCard key={item.id} property={item.data as Property} />;
-          case 'new_comment':
-            return <NewCommentCard key={item.id} comment={item.data as CommentItem} />;
-          default:
-            return null;
-        }
-      })}
+      {error && (
+        <Alert variant="destructive">
+          <MessageCircle className="h-4 w-4" />
+          <AlertTitle>Error al Cargar Comentarios</AlertTitle>
+          <AlertDescription className="flex flex-col sm:flex-row sm:items-center sm:gap-2">
+            {error} <AuthButton />
+          </AlertDescription>
+        </Alert>
+      )}
+
+      {!error && commentActivities.map(item => (
+        <NewCommentCard key={item.id} comment={item.data as CommentItem} />
+      ))}
+      
+      {staticActivities.map(item => (
+         <NewPropertyCard key={item.id} property={item.data as Property} />
+      ))}
+
+      {!isLoading && activity.length === 0 && (
+         <p className="text-center text-muted-foreground py-20">Aún no hay actividad. ¡Sé el primero en comentar!</p>
+      )}
     </div>
   );
 }
