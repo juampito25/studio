@@ -237,5 +237,20 @@ export const properties: Property[] = [
     website: 'https://safariminero.com/',
     instagram: 'https://www.instagram.com/safari.minero/?hl=es',
     travelTips: 'Se recomienda usar ropa cómoda, calzado cerrado y protección solar. Te proporcionarán las herramientas necesarias, pero no olvides llevar una mochila para guardar tus hallazgos. ¡Prepárate para ensuciarte y divertirte!',
+  },
+  {
+    id: '18',
+    name: 'Universo Pittamiglio - Castillo del Alquimista',
+    location: 'Montevideo',
+    rating: 4.8,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'El Castillo Pittamiglio es una obra arquitectónica única y enigmática en el corazón de Montevideo. Construido por el excéntrico alquimista Humberto Pittamiglio, el castillo es un laberinto de símbolos, pasadizos estrechos y una ecléctica mezcla de estilos arquitectónicos. Cada rincón está cargado de simbolismo masónico, templario y alquímico. Hoy, funciona como un espacio cultural que ofrece visitas guiadas, obras de teatro y eventos que buscan desentrañar los misterios que su creador dejó atrás.',
+    amenities: ['Cultura', 'Misterio', 'Arquitectura', 'Historia', 'Arte'],
+    images: ['prop18-1', 'prop18-2', 'prop18-3', 'prop18-4', 'prop18-5', 'prop18-6', 'prop18-7', 'prop18-8'],
+    type: 'Museo / Experiencia',
+    website: 'https://www.universopittamiglio.com/',
+    instagram: 'https://www.instagram.com/universopittamiglio_montevideo/?hl=es',
+    travelTips: 'Realiza una visita guiada para no perderte ninguno de los secretos y la simbología oculta del castillo. El espacio es laberíntico, así que mantente cerca del grupo. Consulta la agenda, ya que a menudo hay eventos y obras de teatro temáticas que enriquecen la visita.',
   }
 ];
