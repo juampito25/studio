@@ -222,5 +222,20 @@ export const properties: Property[] = [
     website: 'https://www.descubriendouruguay.com/Archivo/AL-FONDO-Y-ADENTRO-uc177573',
     instagram: 'https://www.instagram.com/explore/search/keyword/?q=%23pozohondo',
     travelTips: 'El acceso implica una caminata por senderos naturales, por lo que es recomendable llevar calzado cómodo y antideslizante. En verano, es un lugar muy popular, así que si buscas tranquilidad, considera visitarlo en días de semana. No olvides tu traje de baño para disfrutar de un chapuzón en la olla.'
+  },
+  {
+    id: '17',
+    name: 'Safari Minero',
+    location: 'Artigas',
+    rating: 4.9,
+    bedrooms: 0,
+    bathrooms: 0,
+    longDescription: 'Embárcate en una aventura única con Safari Minero en Artigas, la capital de las ágatas y amatistas. Esta experiencia te lleva a las canteras a cielo abierto donde podrás buscar y recolectar tus propias piedras preciosas. Es una actividad fascinante para todas las edades, que combina la emoción de la búsqueda del tesoro con el aprendizaje sobre la geología y la riqueza mineral de Uruguay.',
+    amenities: ['Aventura', 'Naturaleza', 'Minería', 'Geología', 'Familia'],
+    images: ['prop17-1', 'prop17-2', 'prop17-3', 'prop17-4', 'prop17-5', 'prop17-6', 'prop17-7', 'prop17-8', 'prop17-9'],
+    type: 'Experiencia / Aventura',
+    website: 'https://safariminero.com/',
+    instagram: 'https://www.instagram.com/safari.minero/?hl=es',
+    travelTips: 'Se recomienda usar ropa cómoda, calzado cerrado y protección solar. Te proporcionarán las herramientas necesarias, pero no olvides llevar una mochila para guardar tus hallazgos. ¡Prepárate para ensuciarte y divertirte!',
   }
 ];

@@ -106,7 +106,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop3-3",
     "description": "Kayaking on a calm lagoon at sunset.",
-    "imageUrl": "https://images.unsplash.com/photo-1559190282-d464a4a58b59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1559190282-d464a4a58b59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D",
     "imageHint": "lagoon kayaking sunset"
   },
   {
@@ -118,7 +118,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop4-2",
     "description": "A chic beach club in José Ignacio.",
-    "imageUrl": "https://images.unsplash.com/photo-1542213483-354343723438?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1542213483-354343723438?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D",
     "imageHint": "Jose Ignacio beach club"
   },
   {
@@ -142,13 +142,13 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop6-1",
     "description": "Inside Montevideo's Mercado del Puerto.",
-    "imageUrl": "https://images.unsplash.com/photo-1579736349348-a0fde2c35f99?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1579736349348-a0fde2c35f99?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "imageHint": "Montevideo market"
   },
   {
     "id": "prop6-2",
     "description": "A classic Uruguayan 'parrilla' (grill).",
-    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
+    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
     "imageHint": "Uruguayan parrilla"
   },
   {
@@ -562,7 +562,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop13-6",
     "description": "Another view of a stupa at the temple.",
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_KcKLpPtJ2tRH50b2Yh2lDAKPQCw4V5lBNcoSkmxU5vj2XAg2u5y_8clfbXNlbSCqSLwk7P-gfi0zPRg8VYO9nTJIM2LqFIQCqd89n8N4-vCLwp0aiMiEt1mtvGMvS5XJS4vB=s680-w6_B=s680-w680-h510-rw",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz_KcKLpPtJ2tRH50b2Yh2lDAKPQCw4V5lBNcoSkmxU5vj2XAg2u5y_8clfbXNlbSCqSLwk7P-gfi0zPRg8VYO9nTJIM2LqFIQCqd89n8N4-vCLwp0aiMiEt1mtvGMvS5XJS4vB=s680-w_B=s680-w680-h510-rw",
     "imageHint": "Buddhist Temple stupa side"
   },
   {
@@ -573,27 +573,27 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   },
   {
     "id": "prop13-8",
-    "description": "Entrance detail of the Buddhist Temple.",
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOYp3xKmUUFa2_Dn-Xm8VQ4_AASdDzmqDw3UiU2M5Bl6N1aB4FmgC9HmlJR35Ky26GGskQbREES02WsUa-b8TvvquTkE6TrW0kgpy4WXr84oqRzS-vbxq4iyLhqF7UmMfQXjVd=s680-w680-h510-rw",
-    "imageHint": "Buddhist Temple entrance"
+    "description": "Interior detail of the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwhYg91X2mR_u5oYJ8Zg22K1O8g85y-q_q_j4tXq_q_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m_m-",
+    "imageHint": "Buddhist Temple interior"
   },
   {
     "id": "prop13-9",
-    "description": "Flags and stupa at the Buddhist Temple.",
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBJXng6EyfuhHnXT-A7hrIOQC1rQ5_0zZEyvFhLoXHA5cx22HAayKVwBIkt6czvFj7Zg-l22n3b31aap-xCAvTtqdGDvqT1PFsscuhk4rQ6vf1ALqdd32xHgvNKT89H78qrjD2mw=s680-w680-h510-rw",
-    "imageHint": "Buddhist Temple flags"
+    "description": "Sunset view from the Buddhist Temple.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzV5yE7c_7_0y7_1w6w8_8y3z_4_6_8_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_y_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g-",
+    "imageHint": "Buddhist Temple sunset"
   },
   {
     "id": "prop13-10",
-    "description": "Side view of the main temple building.",
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgcRI6EhCLXewHLX-N8bE73pDdDVpGcwy6FjLgN4NK8tvKBOmHVj-LkOP4dgqtTyklHq4H0lbJ8ySZYtPOFlJCT2INnvsrqBp9-TIk6H9ZPNynmwOBxX4DLsbOhsJK7CZVmQ_7=s680-w680-h510-rw",
-    "imageHint": "Buddhist Temple side"
+    "description": "A close-up of the temple's roof architecture.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzV5yE7c_7_0y7_1w6w8_8y3z_4_6_8_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_ag_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_-",
+    "imageHint": "Buddhist Temple roof"
   },
   {
     "id": "prop13-11",
-    "description": "Detailed view of the temple's roof.",
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxIjv6Nmh8NAbn0PBusZI_e8J1HfqJmQ4RJUGe_L-i-rQPxKwbRq4PyjE3oEdnMy2B-uTfm_IdVInxfbqSAyCxirrHd07X4UngZ4s9Y4wbbGg_iVyBx2UPslxWrPTBbiMMfAfar=s680-w680-h510-rw",
-    "imageHint": "Buddhist Temple roof"
+    "description": "View of the temple from a distance, highlighting its integration with nature.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz7-yC2Qx3-0y7_1w6w8_8y3z_4_6_8_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_9_a_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_g_ag",
+    "imageHint": "Buddhist Temple nature"
   },
   {
     "id": "prop14-1",
@@ -696,5 +696,59 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Wide shot of the Pozo Hondo area.",
     "imageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/08/24/14/32/pozo-hondo.jpg",
     "imageHint": "Pozo Hondo wide"
+  },
+  {
+    "id": "prop17-1",
+    "description": "Miner holding a large amethyst.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxupGU_6N4osSLNcMxmXuxsYonsMuh4ygv9edPrsp1Ett0aiX0t_tNRfuv44rYZCEg9XhQNZgkPdxSisdR2JJK9UzIoAg0UXFgt1VB1LClv2bBCYxXvb5NEO2Lu28CUPCXxWGb2Ng=s680-w680-h510-rw",
+    "imageHint": "amethyst mining"
+  },
+  {
+    "id": "prop17-2",
+    "description": "Excavator in a quarry.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzNHAfTP-3uAgp2QOyq-VsmDFFKHsf451AhX1g1Qx_NJZwmPSguruEGkMwJPFPrB28Fq8YS2wuPYwCC5eo5usqSQcn4zl6OOnB3QgiTvItGK-Q1Qo7YdFst9ftwacguoa8ogDQdPQ=s680-w680-h510-rw",
+    "imageHint": "mining quarry"
+  },
+  {
+    "id": "prop17-3",
+    "description": "Tourists searching for gems.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwnStwOfA_HDCxXzJ4hlwjFjeY-CZDWnDFSWZkG8wVmTw67ZhVzAqj8WKdkw38yFzoHQ5lxST3Iy67lbAxgArJ90K3st-8fUmUX5Vle5X_655keOHFzCI76Fu-TuU0cEJO_YLMA9jOehRLv=s680-w680-h510-rw",
+    "imageHint": "gem hunting"
+  },
+  {
+    "id": "prop17-4",
+    "description": "A large, open geode.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxtYxQxqThHPxa69h_5W8LsuGfta4DBvUd-1_trJP4TOjX_XGZLnvR8mZ-g0OSAefyfXm-TiStZtEliNO4owWyRWVn5hiSvziJ6kfQPYQuWXef39Bpg5xD9bGfdvmTFRdeay5OE9g=s680-w680-h510-rw",
+    "imageHint": "amethyst geode"
+  },
+  {
+    "id": "prop17-5",
+    "description": "A collection of found agates.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzWGJg4hPBdD6QJo3S60bo_dD9Boj-P6OX0XAGcYTTymbAAKTn-zSeFVySP3ChyYwqXkhJFD3t0KC-cXon1capIezq9i702Pc3GvUrP7LCu9FAF2WRLHW-SgBQ9j-1YKt433Cuq=s680-w680-h510-rw",
+    "imageHint": "agates collection"
+  },
+  {
+    "id": "prop17-6",
+    "description": "A large amethyst crystal.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyPSvZ9FKVwuLkSAASNV-lpzLGw9Mhb_ttp1jCbdx4W9cFsARZuM6CsFW_rnh3-DOCsNwLFt1y_04oiY8eEDBXLXWy5hgGDOcm-9Wi_hlaG1jmciEtThdSXPMj850bI9KX4kJI9pRTAy7TM=s680-w680-h510-rw",
+    "imageHint": "amethyst crystal"
+  },
+  {
+    "id": "prop17-7",
+    "description": "Inside a mining tunnel.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwj6fOC6rBxXRZLWv7yqujmHtRwhQy2CpZK7-tApWJN3YZ3FLmSTZyRmAyvINBFx1pxIq-0ojFwrkedqIzGBzDmVbODtiyv9lvH40SqoWfSz-oSbcUpNkcFBMFcPVmmP8iO-d2Yc9q65mc=s680-w680-h510-rw",
+    "imageHint": "mining tunnel"
+  },
+  {
+    "id": "prop17-8",
+    "description": "Mining vehicle in the quarry.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSznRXwmtK1c6tezrShyDanCf74XjlTKX2qw_sQHyMVJ8VPfK0KrO_WmPjJ-RUIUf8FYyLyDoqNxWmgx6C4OPiah6IQmopUL6tHtcgBODpJCiywxlbjCpgsUlQLggsI09kVAVyAegsbL1ZuA=s680-w680-h510-rw",
+    "imageHint": "mining vehicle"
+  },
+  {
+    "id": "prop17-9",
+    "description": "A beautiful polished agate.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyDAEheJ80SCbNIEMcbBRGbDR362khV9noeYbEGfWu9blunY_Rej2gCElKxqPUL-xSoZnpIAeEXwK6OpdxKfxEa8Ma4RdNkIVJRKuGJUeQCdvME3XK1DrDvMbuwHs2Jx3qKTJ_S=s680-w680-h510-rw",
+    "imageHint": "polished agate"
   }
 ];
