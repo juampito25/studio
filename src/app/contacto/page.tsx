@@ -1,3 +1,4 @@
+
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Mail, Instagram } from 'lucide-react';
@@ -24,7 +25,7 @@ export default function ContactoPage() {
           </CardHeader>
           <CardContent>
             <Button asChild>
-              <a href="mailto:hola@stayinuruguay.com">Enviar un Correo</a>
+              <a href="mailto:stayinuruguay@gmail.com">Enviar un Correo</a>
             </Button>
           </CardContent>
         </Card>
