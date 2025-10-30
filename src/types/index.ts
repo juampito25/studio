@@ -14,4 +14,5 @@ export type Property = {
   instagram?: string;
   travelTips?: string;
   isSponsored?: boolean;
+  createdAt: string; // ISO 8601 date string
 };

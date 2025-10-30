@@ -15,6 +15,7 @@ export const properties: Property[] = [
     images: ['prop1-1', 'prop1-2', 'prop1-4', 'prop1-new-1', 'prop1-new-2', 'prop1-new-3', 'prop1-new-4', 'prop1-new-5', 'prop1-5'],
     type: 'Pueblo / Spot Oculto',
     travelTips: 'Lleva efectivo, ya que no hay cajeros automáticos. La electricidad es limitada (principalmente generadores o paneles solares), así que prepárate para desconectar. La noche estrellada aquí es inolvidable.',
+    createdAt: '2024-05-01T12:00:00Z',
   },
   {
     id: '7',
@@ -32,6 +33,7 @@ export const properties: Property[] = [
     instagram: 'https://www.instagram.com/museoandes1972/',
     travelTips: 'Tómate tu tiempo para leer los testimonios y ver los objetos recuperados. Es una visita intensa, así que es bueno ir sin prisa. Ubicado en la Ciudad Vieja, puedes combinarlo con un paseo por la zona.',
     isSponsored: true,
+    createdAt: '2024-05-05T12:00:00Z',
   },
   {
     id: '8',
@@ -56,6 +58,7 @@ export const properties: Property[] = [
     website: 'https://castillomorato.com/es',
     instagram: 'https://www.instagram.com/castillo.morato/?hl=es',
     travelTips: 'Es necesario coordinar la visita con anticipación, ya que es una propiedad privada. Es un lugar ideal para los amantes de la fotografía y la historia. Se recomienda llevar calzado cómodo para recorrer la estancia.',
+    createdAt: '2024-05-10T12:00:00Z',
   },
   {
     id: '9',
@@ -83,6 +86,7 @@ export const properties: Property[] = [
     type: 'Spot Oculto / Reserva Natural',
     instagram: 'https://www.instagram.com/lunarejo.uy/?hl=es-la',
     travelTips: 'Planifica tu visita y contacta a los guías locales para aprovechar al máximo los senderos. El terreno puede ser exigente, así que usa calzado adecuado. No olvides tu cámara, los paisajes y la fauna son impresionantes.',
+    createdAt: '2024-05-12T12:00:00Z',
   },
    {
     id: '10',
@@ -113,6 +117,7 @@ export const properties: Property[] = [
     website: 'https://determoymate.com/tienda/canadon-de-la-palma/',
     instagram: 'https://www.instagram.com/canadondelapalma/?hl=es',
     travelTips: 'Es imprescindible ir con guía, ya que los senderos no están señalizados. Lleva calzado de trekking resistente, abundante agua y protección solar. Prepárate para una caminata de varias horas con tramos exigentes, pero la recompensa visual vale cada paso.',
+    createdAt: '2024-05-15T12:00:00Z',
   },
   {
     id: '11',
@@ -129,6 +134,7 @@ export const properties: Property[] = [
     instagram: 'https://www.instagram.com/parquesantateresa/?hl=es',
     travelTips: 'El parque es enorme, así que es recomendable recorrerlo en auto o bicicleta. Si te gusta acampar, es uno de los mejores lugares del país para hacerlo. No te pierdas la visita a la Fortaleza de Santa Teresa para un viaje en el tiempo.',
     isSponsored: true,
+    createdAt: '2024-05-18T12:00:00Z',
   },
   {
     id: '12',
@@ -144,6 +150,7 @@ export const properties: Property[] = [
     website: 'https://quebradadeloscuervos.com.uy/',
     instagram: 'https://www.instagram.com/quebradadeloscuervos/',
     travelTips: 'Es recomendable visitar el centro de visitantes para obtener mapas e información sobre los senderos. Utiliza calzado adecuado para trekking, ya que algunos caminos son empinados y rocosos. No olvides llevar agua, protector solar y repelente de insectos.',
+    createdAt: '2024-05-20T12:00:00Z',
   },
   {
     id: '13',
@@ -170,7 +177,8 @@ export const properties: Property[] = [
     type: 'Lugar / Experiencia',
     website: 'https://lavalleja.uy/bienestar-y-espiritualidad/templo-budista/',
     instagram: 'https://www.instagram.com/explore/locations/476331405766392/templo-budista-sengue-dzong/?hl=es',
-    travelTips: 'Verifica los horarios de visita y las actividades abiertas al público en su sitio web antes de ir. Es un lugar de retiro espiritual, por lo que se pide mantener silencio y una actitud respetuosa. La vestimenta debe ser modesta.'
+    travelTips: 'Verifica los horarios de visita y las actividades abiertas al público en su sitio web antes de ir. Es un lugar de retiro espiritual, por lo que se pide mantener silencio y una actitud respetuosa. La vestimenta debe ser modesta.',
+    createdAt: '2024-05-22T12:00:00Z',
   },
   {
     id: '14',
@@ -192,7 +200,8 @@ export const properties: Property[] = [
     type: 'Santuario / Lugar',
     website: 'https://iglesiacatolica.org.uy/virgen-del-verdun/',
     instagram: 'https://www.instagram.com/explore/locations/329906419/virgen-del-verdun/',
-    travelTips: 'La subida puede ser exigente, por lo que se recomienda llevar calzado cómodo y agua. Si buscas una experiencia más tranquila, evita visitarlo durante la festividad del 19 de abril, que es cuando recibe la mayor cantidad de peregrinos.'
+    travelTips: 'La subida puede ser exigente, por lo que se recomienda llevar calzado cómodo y agua. Si buscas una experiencia más tranquila, evita visitarlo durante la festividad del 19 de abril, que es cuando recibe la mayor cantidad de peregrinos.',
+    createdAt: '2024-05-24T12:00:00Z',
   },
   {
     id: '15',
@@ -206,7 +215,8 @@ export const properties: Property[] = [
     images: ['prop15-1', 'prop15-2', 'prop15-3', 'prop15-4'],
     type: 'Spot Oculto / Naturaleza',
     instagram: 'https://www.instagram.com/explore/search/keyword/?q=%23cuchilladehaedo',
-    travelTips: 'El acceso puede requerir una caminata, por lo que es recomendable llevar calzado cómodo y agua. Es un lugar ideal para la fotografía de paisajes, especialmente después de las lluvias, cuando la cascada lleva más agua.'
+    travelTips: 'El acceso puede requerir una caminata, por lo que es recomendable llevar calzado cómodo y agua. Es un lugar ideal para la fotografía de paisajes, especialmente después de las lluvias, cuando la cascada lleva más agua.',
+    createdAt: '2024-05-26T12:00:00Z',
   },
   {
     id: '16',
@@ -221,7 +231,8 @@ export const properties: Property[] = [
     type: 'Spot Oculto / Naturaleza',
     website: 'https://www.descubriendouruguay.com/Archivo/AL-FONDO-Y-ADENTRO-uc177573',
     instagram: 'https://www.instagram.com/explore/search/keyword/?q=%23pozohondo',
-    travelTips: 'El acceso implica una caminata por senderos naturales, por lo que es recomendable llevar calzado cómodo y antideslizante. En verano, es un lugar muy popular, así que si buscas tranquilidad, considera visitarlo en días de semana. No olvides tu traje de baño para disfrutar de un chapuzón en la olla.'
+    travelTips: 'El acceso implica una caminata por senderos naturales, por lo que es recomendable llevar calzado cómodo y antideslizante. En verano, es un lugar muy popular, así que si buscas tranquilidad, considera visitarlo en días de semana. No olvides tu traje de baño para disfrutar de un chapuzón en la olla.',
+    createdAt: '2024-05-28T12:00:00Z',
   },
   {
     id: '17',
@@ -237,6 +248,7 @@ export const properties: Property[] = [
     website: 'https://safariminero.com/',
     instagram: 'https://www.instagram.com/safari.minero/?hl=es',
     travelTips: 'Se recomienda usar ropa cómoda, calzado cerrado y protección solar. Te proporcionarán las herramientas necesarias, pero no olvides llevar una mochila para guardar tus hallazgos. ¡Prepárate para ensuciarte y divertirte!',
+    createdAt: '2024-05-30T12:00:00Z',
   },
   {
     id: '18',
@@ -252,6 +264,6 @@ export const properties: Property[] = [
     website: 'https://www.universopittamiglio.com/',
     instagram: 'https://www.instagram.com/universopittamiglio_montevideo/?hl=es',
     travelTips: 'Realiza una visita guiada para no perderte ninguno de los secretos y la simbología oculta del castillo. El espacio es laberíntico, así que mantente cerca del grupo. Consulta la agenda, ya que a menudo hay eventos y obras de teatro temáticas que enriquecen la visita.',
+    createdAt: '2024-06-02T12:00:00Z',
   }
 ];
-
