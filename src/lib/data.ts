@@ -13,7 +13,7 @@ export const properties: Property[] = [
       'Un pueblo sin carreteras, sin alumbrado público y casi sin electricidad. Cabo Polonio es una experiencia rústica y desconectada del mundo, famosa por su faro, sus dunas gigantes y la colonia de lobos marinos más grande del país. Se accede únicamente en camiones 4x4 autorizados que atraviesan el desierto.',
     amenities: ['Naturaleza', 'Playa', 'Aventura'],
     images: ['prop1-1', 'prop1-2', 'prop1-4', 'prop1-new-1', 'prop1-new-2', 'prop1-new-3', 'prop1-new-4', 'prop1-new-5', 'prop1-5'],
-    type: 'Pueblo',
+    type: 'Pueblo / Spot Oculto',
     travelTips: 'Lleva efectivo, ya que no hay cajeros automáticos. La electricidad es limitada (principalmente generadores o paneles solares), así que prepárate para desconectar. La noche estrellada aquí es inolvidable.',
   },
   {
@@ -254,3 +254,4 @@ export const properties: Property[] = [
     travelTips: 'Realiza una visita guiada para no perderte ninguno de los secretos y la simbología oculta del castillo. El espacio es laberíntico, así que mantente cerca del grupo. Consulta la agenda, ya que a menudo hay eventos y obras de teatro temáticas que enriquecen la visita.',
   }
 ];
+
