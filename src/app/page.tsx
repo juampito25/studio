@@ -15,8 +15,8 @@ import { SponsoredPlaces } from '@/components/sponsored-places';
 
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(img => img.id === 'hero');
-  const aboutImage = PlaceHolderImages.find(img => img.id === 'about');
+  const heroImage = PlaceHolderImages.find(img => img.id === 'prop9-1');
+  const aboutImage = PlaceHolderImages.find(img => img.id === 'prop8-1');
   const [filteredProperties, setFilteredProperties] = useState<Property[]>(properties);
 
 

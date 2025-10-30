@@ -8,18 +8,6 @@ export type ImagePlaceholder = {
 
 export const PlaceHolderImages: ImagePlaceholder[] = [
   {
-    "id": "hero",
-    "description": "Hero image of a beautiful sunset over the coast in Uruguay.",
-    "imageUrl": "https://images.unsplash.com/photo-1689723744935-60e01c337543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxM3x8dXJ1Z3VheXxlbnwwfHx8fDE3NjEyNDg2ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageHint": "uruguay coast"
-  },
-  {
-    "id": "about",
-    "description": "A charming cobblestone street in Colonia del Sacramento.",
-    "imageUrl": "https://images.unsplash.com/photo-1712926631295-abed884a8000?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxDb2xvbmlhJTIwZGVsJTIwU2FjcmFtZW50b3xlbnwwfHx8fDE3NjEzMTEyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "imageHint": "Colonia del Sacramento"
-  },
-  {
     "id": "blog-rincones",
     "description": "A hidden waterfall in a lush green forest, representing a secret spot.",
     "imageUrl": "https://images.unsplash.com/photo-1500373994708-4d7814771659?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
@@ -594,6 +582,24 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Interior detail of the Buddhist Temple.",
     "imageUrl": "https://i.imgur.com/KzDBt13.jpeg",
     "imageHint": "Buddhist Temple interior"
+  },
+  {
+    "id": "prop13-9",
+    "description": "Main stupa at the Buddhist Temple.",
+    "imageUrl": "https://i.imgur.com/M6L4b8s.jpeg",
+    "imageHint": "Buddhist Temple main stupa"
+  },
+  {
+    "id": "prop13-10",
+    "description": "Flags at the Buddhist Temple.",
+    "imageUrl": "https://i.imgur.com/eP49a64.jpeg",
+    "imageHint": "Buddhist Temple flags"
+  },
+  {
+    "id": "prop13-11",
+    "description": "Hills view from the Buddhist Temple.",
+    "imageUrl": "https://i.imgur.com/sWFNJg8.jpeg",
+    "imageHint": "Buddhist Temple hills view"
   },
   {
     "id": "prop14-1",
