@@ -20,6 +20,24 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "imageHint": "Colonia del Sacramento"
   },
   {
+    "id": "blog-rincones",
+    "description": "A hidden waterfall in a lush green forest, representing a secret spot.",
+    "imageUrl": "https://images.unsplash.com/photo-1500373994708-4d7814771659?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "hidden waterfall"
+  },
+  {
+    "id": "blog-sabores",
+    "description": "A close-up of a delicious Uruguayan 'asado' on a grill.",
+    "imageUrl": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "uruguayan asado"
+  },
+  {
+    "id": "blog-aventuras",
+    "description": "A person kayaking on a beautiful, serene lake at sunset.",
+    "imageUrl": "https://images.unsplash.com/photo-1559190282-d464a4a58b59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "imageHint": "kayaking sunset"
+  },
+  {
     "id": "prop1-1",
     "description": "Trucks used to access Cabo Polonio.",
     "imageUrl": "https://s3.amazonaws.com/turismorocha/destinos/5/med/cabo-polonio-021102000-1451876133.jpg",
@@ -576,24 +594,6 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Interior detail of the Buddhist Temple.",
     "imageUrl": "https://i.imgur.com/KzDBt13.jpeg",
     "imageHint": "Buddhist Temple interior"
-  },
-  {
-    "id": "prop13-9",
-    "description": "Sunset view from the Buddhist Temple.",
-    "imageUrl": "https://i.imgur.com/KzDBt13.jpeg",
-    "imageHint": "Buddhist Temple sunset"
-  },
-  {
-    "id": "prop13-10",
-    "description": "A close-up of the temple's roof architecture.",
-    "imageUrl": "https://i.imgur.com/KzDBt13.jpeg",
-    "imageHint": "Buddhist Temple roof"
-  },
-  {
-    "id": "prop13-11",
-    "description": "View of the temple from a distance, highlighting its integration with nature.",
-    "imageUrl": "https://i.imgur.com/KzDBt13.jpeg",
-    "imageHint": "Buddhist Temple nature"
   },
   {
     "id": "prop14-1",
