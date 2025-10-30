@@ -134,9 +134,12 @@ export function ActivityFeed() {
   const firestore = useFirestore();
 
   useEffect(() => {
-    if (!firestore) return;
-
     const fetchActivities = async () => {
+      if (!firestore) {
+        // Firestore is not yet available, wait.
+        return;
+      }
+      
       setIsLoading(true);
       setError(null);
       try {
@@ -214,7 +217,7 @@ export function ActivityFeed() {
          <NewPropertyCard key={item.id} property={item.data as Property} />
       ))}
 
-      {!isLoading && activity.length === 0 && (
+      {!isLoading && activity.length === 0 && !error && (
          <p className="text-center text-muted-foreground py-20">Aún no hay actividad. ¡Sé el primero en comentar!</p>
       )}
     </div>
