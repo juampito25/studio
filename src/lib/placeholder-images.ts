@@ -804,5 +804,83 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Symbolic details within the castle.",
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7jzTUl5lhC3jVElARPU9PirMVI6b65Rzmsw13E9ypxvDEQKRKhDyxH1PB-0QyldOuRZsvcrlKyltn2lKUsoABpC09qfQLdYwd3X5zTjJHUgMrQ6hsQHNFdPFKlH-dPfUcY-_rwA=s680-w680-h510-rw",
     "imageHint": "Pittamiglio symbols"
+  },
+  {
+    "id": "prop19-1",
+    "description": "Big Bang Nature Stays - Main dome view.",
+    "imageUrl": "https://www.revistabodas.com.uy/wp-content/uploads/2023/11/big-bang-rodrigo-borthagaray.jpg",
+    "imageHint": "glamping dome"
+  },
+  {
+    "id": "prop19-2",
+    "description": "Interior of a Big Bang dome.",
+    "imageUrl": "https://web-bigbox.storage.googleapis.com/uploads/activity/54822817-d3cc-4e1e-a8b8-5c863680f749.jpg",
+    "imageHint": "dome interior"
+  },
+  {
+    "id": "prop19-3",
+    "description": "Aerial view of Big Bang Nature Stays.",
+    "imageUrl": "https://infonegocios.info/content/images/2024/07/03/470652/conversions/Eramine-(1)-medium-size.jpg",
+    "imageHint": "glamping aerial view"
+  },
+  {
+    "id": "prop19-4",
+    "description": "Dome with a wooden deck.",
+    "imageUrl": "https://images.trvl-media.com/lodging/102000000/101740000/101737000/101736998/4c62f426.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill",
+    "imageHint": "dome deck"
+  },
+  {
+    "id": "prop19-5",
+    "description": "Night view of a dome.",
+    "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipMYXkwy1njGStayh2gdkWqHAUZf5SsD9V4nWbZu=s680-w680-h510-rw",
+    "imageHint": "dome night"
+  },
+  {
+    "id": "prop19-6",
+    "description": "Dome interior with bed.",
+    "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipN3gHcCCwKPqJN1I2WdkpXOfKIAfkGSxXIbpII6=s680-w680-h510-rw",
+    "imageHint": "dome bedroom"
+  },
+  {
+    "id": "prop19-7",
+    "description": "Dome with a scenic background.",
+    "imageUrl": "https://lh3.googleusercontent.com/p/AF1QipPjKNjsVxfThwHnYc5-0ZyZtVfc2MznN0HqJj7r=s680-w680-h510-rw",
+    "imageHint": "dome scenery"
+  },
+  {
+    "id": "prop19-8",
+    "description": "Dome living area.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzBlGwquvP6UUraNvLXmXydbUYDkts6FE_F49HN7hgJF9nGT4JMOnOW_gj_r0mDGioNYO6zGDu3RvpvZc9ODlMAjKWEjxsY0YeVKeiT30U4KLoAODeGUa8pBF0Tk7tkjYD-pXAJ=s680-w680-h510-rw",
+    "imageHint": "dome living area"
+  },
+  {
+    "id": "prop19-9",
+    "description": "Relaxing area inside the dome.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyh7b390gkMBi91LzHQeJeMNJcu9V8DYpbj9rTvOyPTONHkTlJBeEo6OE0iZ9yDQFT7UC5_fA2C3doq3xKEKeauXSBTw2jaUPnVRC5D4Jrn97V5VATgh_RxHeDPWICjNPcN-cavvQ=s680-w680-h510-rw",
+    "imageHint": "dome relaxing"
+  },
+  {
+    "id": "prop19-10",
+    "description": "Bathroom inside the dome.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxJHUoaR1pKz-XZnHHfI3pZIQb05OM6Q9dXZuAGesJjuM31Sl_Yqwatj-I2p85X23672J5AiF-ZPgLdlXXl3Fc9pXhAbYzxQHOKHsWDfvClzf1B_M11kH-x1PvybHSk4luCIPvP=s680-w680-h510-rw",
+    "imageHint": "dome bathroom"
+  },
+  {
+    "id": "prop19-11",
+    "description": "Breakfast with a view.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwM1KLoOMSNbnk5hGOZz_calnYycoZTdzFGLKZp7WHGNf4EO-nfqUKhVXKDBA6yv7UHnGmvT2VVi8cA9x27z8u3KizFamxQcVrh6WOkzeUV8LkgDgyaHZfxy3wejE5CeiR1liKF=s680-w680-h510-rw",
+    "imageHint": "dome breakfast"
+  },
+  {
+    "id": "prop19-12",
+    "description": "Dome at night with stars.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyLUqgETycox89bgUVn1OlvCMPeCAFGJOH6pUDTYzOVndBCky_H10MnrO5DAuKLQQ7PhSXRpMHn5HP8YTmUUBlzmII4otyuvUzc7-JMJxS5bszm0NXCfuHB6tppBhpI9uxvZipK=s680-w680-h510-rw",
+    "imageHint": "dome stars"
+  },
+  {
+    "id": "prop19-13",
+    "description": "Dome exterior in the landscape.",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyyD7C7x2UWxD5zeY5SfJap7oO3SNc6cI2PZ6Yf9RJfs9NJPQr3yfx9jSoYFnlB9udITZdEO8KUQKg1kgooW4lK7-N6pNfBNVOE6-XunUdfKZE0MxMBPAVQmpMUEsm1M4X16vre=s680-w680-h510-rw",
+    "imageHint": "dome landscape"
   }
 ];
