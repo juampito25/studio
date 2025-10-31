@@ -5,6 +5,7 @@ import {
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
   updateProfile,
+  User,
 } from 'firebase/auth';
 import { getStorage, ref, uploadBytes, getDownloadURL } from 'firebase/storage';
 
@@ -59,4 +60,22 @@ export function initiateEmailSignIn(
     console.error('Error during sign in:', error);
     // Handle errors here
   });
+}
+
+
+export async function updateUserProfile(
+  user: User,
+  displayName: string,
+  photoFile: File | null
+): Promise<void> {
+  try {
+    let photoURL = user.photoURL;
+    if (photoFile) {
+      photoURL = await uploadProfilePicture(user.uid, photoFile);
+    }
+    await updateProfile(user, { displayName, photoURL });
+     // onAuthStateChanged will detect the change and trigger the Firestore update.
+  } catch (error) {
+    console.error("Error updating profile: ", error);
+  }
 }
