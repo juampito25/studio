@@ -9,7 +9,7 @@ import { PropertyCard } from '@/components/property-card';
 import { AiRecommendationTool } from '@/components/ai-recommendation-tool';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { PropertySearchFilters } from '@/components/property-search-filters';
-import { useState } from 'react';
+import { useState, useCallback } from 'react';
 import type { Property } from '@/types';
 import { SponsoredPlaces } from '@/components/sponsored-places';
 
@@ -18,6 +18,10 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'prop9-1');
   const aboutImage = PlaceHolderImages.find(img => img.id === 'prop8-1');
   const [filteredProperties, setFilteredProperties] = useState<Property[]>(properties);
+
+  const handleFilterChange = useCallback((newFilteredProperties: Property[]) => {
+    setFilteredProperties(newFilteredProperties);
+  }, []);
 
 
   return (
@@ -58,7 +62,7 @@ export default function Home() {
           </div>
             <PropertySearchFilters
                 properties={properties}
-                onFilterChange={setFilteredProperties}
+                onFilterChange={handleFilterChange}
             />
              <SponsoredPlaces />
              <div className="mt-12">

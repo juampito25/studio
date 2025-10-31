@@ -1,6 +1,7 @@
+
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useCallback } from 'react';
 import type { Property } from '@/types';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
@@ -21,9 +22,17 @@ export function PropertySearchFilters({ properties, onFilterChange }: PropertySe
   const locations = useMemo(() => ['all', ...Array.from(new Set(properties.map(p => p.location)))], [properties]);
   const types = useMemo(() => ['all', ...Array.from(new Set(properties.map(p => p.type)))], [properties]);
   
-  const locationsSpanish = useMemo(() => ({'all': 'Todas', ...Object.fromEntries(locations.slice(1).map(l => [l, l]))}), [locations]);
-  const typesSpanish = useMemo(() => ({'all': 'Todos', ...Object.fromEntries(types.slice(1).map(t => [t, t]))}), [types]);
+  const locationsSpanish = useMemo(() => {
+    const spanishMap: Record<string, string> = {'all': 'Todas'};
+    locations.slice(1).forEach(l => spanishMap[l] = l);
+    return spanishMap;
+  }, [locations]);
 
+  const typesSpanish = useMemo(() => {
+    const spanishMap: Record<string, string> = {'all': 'Todos'};
+    types.slice(1).forEach(t => spanishMap[t] = t);
+    return spanishMap;
+  }, [types]);
 
   useEffect(() => {
     const filtered = properties.filter(property => {
@@ -40,11 +49,11 @@ export function PropertySearchFilters({ properties, onFilterChange }: PropertySe
     onFilterChange(filtered);
   }, [searchTerm, location, type, properties, onFilterChange]);
 
-  const handleReset = () => {
+  const handleReset = useCallback(() => {
     setSearchTerm('');
     setLocation('all');
     setType('all');
-  };
+  }, []);
 
   return (
     <Card className="p-4 md:p-6 bg-secondary">
