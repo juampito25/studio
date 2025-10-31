@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { useUser, useFirestore, useCollection, useMemoFirebase } from '@/firebase';
-import { collection, doc, addDoc, serverTimestamp } from 'firebase/firestore';
+import { collection, serverTimestamp } from 'firebase/firestore';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { Input } from '@/components/ui/input';
@@ -55,17 +55,15 @@ export function UserGeneratedContent({ propertyId }: UserGeneratedContentProps) 
       createdAt: serverTimestamp(),
     };
 
-    try {
-      const commentsCollection = collection(firestore, 'properties', propertyId, 'comments');
-      addDocumentNonBlocking(commentsCollection, newComment);
-      setCommentText('');
-      toast({
-        title: '¡Comentario agregado!',
-        description: 'Gracias por compartir tu opinión.',
-      });
-    } finally {
-      setIsSubmittingComment(false);
-    }
+    const commentsCollection = collection(firestore, 'properties', propertyId, 'comments');
+    addDocumentNonBlocking(commentsCollection, newComment);
+    
+    setIsSubmittingComment(false);
+    setCommentText('');
+    toast({
+      title: '¡Comentario agregado!',
+      description: 'Gracias por compartir tu opinión.',
+    });
   };
 
   const handlePhotoUpload = async () => {
@@ -88,18 +86,16 @@ export function UserGeneratedContent({ propertyId }: UserGeneratedContentProps) 
       uploadDate: serverTimestamp(),
     };
 
-    try {
-      const photosCollection = collection(firestore, 'properties', propertyId, 'userPhotos');
-      addDocumentNonBlocking(photosCollection, newUserPhoto);
-      setPhotoFile(null);
-      setPhotoDescription('');
-      toast({
-        title: '¡Foto subida!',
-        description: 'Tu foto se ha agregado a la galería del lugar.',
-      });
-    } finally {
-      setIsUploadingPhoto(false);
-    }
+    const photosCollection = collection(firestore, 'properties', propertyId, 'userPhotos');
+    addDocumentNonBlocking(photosCollection, newUserPhoto);
+
+    setIsUploadingPhoto(false);
+    setPhotoFile(null);
+    setPhotoDescription('');
+    toast({
+      title: '¡Foto subida!',
+      description: 'Tu foto se ha agregado a la galería del lugar.',
+    });
   };
 
   const renderContent = () => {
