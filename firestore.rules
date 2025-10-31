@@ -72,19 +72,14 @@ service cloud.firestore {
     /**
      * @description Rules for managing user profile information.
      * @path /users/{userId}
-     * @allow (get): Any user can read any user's profile information.
-     * @allow (create): Only the user themselves can create their profile.
-     * @allow (update, delete): Only the user themselves can update or delete their profile.
-     * @deny (create): Denied if the user ID in the path does not match the authenticated user's ID.
-     * @deny (update): Denied if the user ID in the path does not match the authenticated user's ID.
-     * @deny (delete): Denied if the user ID in the path does not match the authenticated user's ID.
-     * @principle Enforces document ownership for user profiles, ensuring that only the user can modify their own data.
+     * @allow (get): Authenticated users can read other users' profiles.
+     * @allow (create, update, delete): Only the user themselves can manage their profile.
+     * @principle Enforces document ownership for modifications, but allows read access for community features.
      */
     match /users/{userId} {
-      allow get, list: if isOwner(userId);
-      allow create: if isOwner(userId) && request.resource.data.id == request.auth.uid;
-      allow update: if isExistingOwner(userId, userId) && request.resource.data.id == resource.data.id;
-      allow delete: if isExistingOwner(userId, userId);
+      allow get: if isSignedIn();
+      allow create, update: if isOwner(userId);
+      allow delete: if isOwner(userId);
     }
 
     // --- Helper functions ---

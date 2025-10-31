@@ -33,12 +33,14 @@ import {
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { useState } from 'react';
-import { LogOut, Loader2 } from 'lucide-react';
+import { LogOut, Loader2, Camera } from 'lucide-react';
 import { getAuth, signOut } from 'firebase/auth';
 
 function AuthForm() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [name, setName] = useState('');
+  const [photoFile, setPhotoFile] = useState<File | null>(null);
   const auth = useAuth();
 
   const handleSignIn = () => {
@@ -46,7 +48,7 @@ function AuthForm() {
   };
 
   const handleSignUp = () => {
-    initiateEmailSignUp(auth, email, password);
+    initiateEmailSignUp(auth, email, password, name, photoFile);
   };
 
   return (
@@ -86,6 +88,16 @@ function AuthForm() {
       <TabsContent value="signup">
         <div className="space-y-4 py-4">
           <div className="space-y-2">
+            <Label htmlFor="name-signup">Nombre</Label>
+            <Input
+              id="name-signup"
+              type="text"
+              placeholder="Tu nombre"
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+            />
+          </div>
+          <div className="space-y-2">
             <Label htmlFor="email-signup">Email</Label>
             <Input
               id="email-signup"
@@ -103,6 +115,23 @@ function AuthForm() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
             />
+          </div>
+          <div className="space-y-2">
+            <Label>Foto de Perfil (Opcional)</Label>
+            <div className="relative border-2 border-dashed border-muted rounded-lg p-4 text-center hover:border-primary transition-colors">
+              <Camera className="mx-auto h-8 w-8 text-muted-foreground mb-2" />
+              <span className="text-xs text-muted-foreground">
+                {photoFile ? photoFile.name : 'Arrastra una foto o haz clic'}
+              </span>
+              <Input
+                type="file"
+                accept="image/*"
+                className="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
+                onChange={(e) =>
+                  setPhotoFile(e.target.files ? e.target.files[0] : null)
+                }
+              />
+            </div>
           </div>
         </div>
         <DialogFooter>
@@ -134,7 +163,7 @@ export function AuthButton() {
                 alt={user.displayName ?? 'User'}
               />
               <AvatarFallback>
-                {user.email?.charAt(0).toUpperCase() ?? 'U'}
+                {user.displayName?.charAt(0).toUpperCase() ?? user.email?.charAt(0).toUpperCase() ?? 'U'}
               </AvatarFallback>
             </Avatar>
           </Button>
