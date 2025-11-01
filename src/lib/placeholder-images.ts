@@ -882,5 +882,59 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Dome exterior in the landscape.",
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyyD7C7x2UWxD5zeY5SfJap7oO3SNc6cI2PZ6Yf9RJfs9NJPQr3yfx9jSoYFnlB9udITZdEO8KUQKg1kgooW4lK7-N6pNfBNVOE6-XunUdfKZE0MxMBPAVQmpMUEsm1M4X16vre=s680-w680-h510-rw",
     "imageHint": "dome landscape"
+  },
+  {
+    "id": "prop20-1",
+    "description": "Street view in Colonia del Sacramento.",
+    "imageUrl": "https://fotos.perfil.com/2025/08/01/colonia-al-otro-lado-del-rio-2072782.jpg",
+    "imageHint": "Colonia street"
+  },
+  {
+    "id": "prop20-2",
+    "description": "Lighthouse in Colonia del Sacramento.",
+    "imageUrl": "https://res.cloudinary.com/worldpackers/image/upload/c_fill,f_jpg,h_600,q_auto,w_900/v1/guides/article_cover/g27c1aqekydggs660pr6?_a=BACADKGT",
+    "imageHint": "Colonia lighthouse"
+  },
+  {
+    "id": "prop20-3",
+    "description": "Historic street with vintage car.",
+    "imageUrl": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/07/b4/92/d3.jpg",
+    "imageHint": "Colonia vintage car"
+  },
+  {
+    "id": "prop20-4",
+    "description": "Cobblestone street with flowers.",
+    "imageUrl": "https://www.carpemundi.com.br/wp-content/uploads/2020/01/colonia-sacramento.jpg",
+    "imageHint": "Colonia cobblestone street"
+  },
+  {
+    "id": "prop20-5",
+    "description": "Waterfront view in Colonia del Sacramento.",
+    "imageUrl": "https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2019/05/21105858/foto-colonia-destacada.jpg",
+    "imageHint": "Colonia waterfront"
+  },
+  {
+    "id": "prop20-6",
+    "description": "City gate of Colonia del Sacramento.",
+    "imageUrl": "https://www.ovpm.org/wp-content/uploads/2019/10/colonia4-1400x675-c-center.jpg",
+    "imageHint": "Colonia city gate"
+  },
+  {
+    "id": "prop20-7",
+    "description": "Charming street corner in Colonia.",
+    "imageUrl": "https://www.portalesdeluruguay.com.uy/uploads/images/blog_new_36315_9286.jpg",
+    "imageHint": "Colonia street corner"
+  },
+  {
+    "id": "prop20-8",
+    "description": "Another view of the city gate.",
+    "imageUrl": "https://www.danielreyes.com/images/upload/Destino%20Colonia/Portal.jpg",
+    "imageHint": "Colonia gate"
+  },
+  {
+    "id": "prop20-9",
+    "description": "Night view of a street in Colonia.",
+    "imageUrl": "https://i0.wp.com/coloniauy.com/wp-content/uploads/2025/03/noche-en-colonia-del-sacramento.webp?fit=800%2C515&ssl=1",
+    "imageHint": "Colonia night"
   }
 ];
