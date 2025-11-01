@@ -802,7 +802,7 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop18-8",
     "description": "Symbolic details within the castle.",
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7jzTUl5lhC3jVElARPU9PirMVI6b65Rzmsw13E9ypxvDEQKRKhDyxH1PB-0QyldOuRZsvcrlKyltn2lKUsoABpC09qfQLdYwd3X5zTjJHUgMrQ6hsQHNFdPFKlH-dPfUcY-_rwA=s680-w680-h510-rw",
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw7jzTUl5lhC3jVElARPU9PirMVIb6b65Rzmsw13E9ypxvDEQKRKhDyxH1PB-0QyldOuRZsvcrlKyltn2lKUsoABpC09qfQLdYwd3X5zTjJHUgMrQ6hsQHNFdPFKlH-dPfUcY-_rwA=s680-w680-h510-rw",
     "imageHint": "Pittamiglio symbols"
   },
   {
@@ -940,44 +940,50 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
   {
     "id": "prop22-1",
     "description": "Exterior view of the cabin in Santa Ana.",
-    "imageUrl": "https://i.imgur.com/8a4m3R5.jpeg",
+    "imageUrl": "https://i.imgur.com/nLWx0le.jpeg",
     "imageHint": "cabin exterior"
   },
   {
     "id": "prop22-2",
     "description": "Living room area of the cabin.",
-    "imageUrl": "https://i.imgur.com/Uo2wJ2u.jpeg",
+    "imageUrl": "https://i.imgur.com/nBVRsXE.jpeg",
     "imageHint": "cabin living room"
   },
   {
     "id": "prop22-3",
     "description": "Bedroom of the cabin.",
-    "imageUrl": "https://i.imgur.com/W2O2gYv.jpeg",
+    "imageUrl": "https://i.imgur.com/tt581ak.jpeg",
     "imageHint": "cabin bedroom"
   },
   {
     "id": "prop22-4",
     "description": "Kitchen and dining area.",
-    "imageUrl": "https://i.imgur.com/iJjYJgO.jpeg",
+    "imageUrl": "https://i.imgur.com/RDujIgY.jpeg",
     "imageHint": "cabin kitchen"
   },
   {
     "id": "prop22-5",
     "description": "Bathroom of the cabin.",
-    "imageUrl": "https://i.imgur.com/eE6I0aA.jpeg",
+    "imageUrl": "https://i.imgur.com/KqF2Djp.jpeg",
     "imageHint": "cabin bathroom"
   },
   {
     "id": "prop22-6",
     "description": "Outdoor deck and grill area.",
-    "imageUrl": "https://i.imgur.com/oKz4bL3.jpeg",
+    "imageUrl": "https://i.imgur.com/EbpdtTT.jpeg",
     "imageHint": "cabin deck"
   },
   {
     "id": "prop22-7",
     "description": "Path leading to the cabin.",
-    "imageUrl": "https://i.imgur.com/o7oOFf2.jpeg",
+    "imageUrl": "https://i.imgur.com/xYcfREQ.jpeg",
     "imageHint": "cabin path"
+  },
+  {
+    "id": "prop22-8",
+    "description": "Another view of the exterior.",
+    "imageUrl": "https://i.imgur.com/AtcW6BP.jpeg",
+    "imageHint": "cabin exterior"
   }
 ];
 

@@ -307,7 +307,7 @@ export const properties: Property[] = [
     bathrooms: 1,
     longDescription: 'Disfruta de la tranquilidad en esta acogedora cabaña ubicada en el Balneario Santa Ana. Rodeada de árboles y a pocos pasos de la playa, es el lugar ideal para relajarse y desconectar. La cabaña cuenta con un dormitorio, un living con sofá cama, parrillero y un deck de madera perfecto para disfrutar del aire libre. Ideal para parejas o familias pequeñas que buscan una escapada serena en contacto con la naturaleza.',
     amenities: ['Wifi', 'Kitchen', 'TV', 'AC', 'Parking'],
-    images: ['prop22-1', 'prop22-2', 'prop22-3', 'prop22-4', 'prop22-5', 'prop22-6', 'prop22-7'],
+    images: ['prop22-1', 'prop22-2', 'prop22-3', 'prop22-4', 'prop22-5', 'prop22-6', 'prop22-7', 'prop22-8'],
     type: 'Experiencia / Alojamiento',
     website: 'https://es-l.airbnb.com/rooms/22326221',
     travelTips: 'Santa Ana es un balneario muy tranquilo, ideal para caminar, andar en bicicleta y disfrutar de la playa. Aprovecha el parrillero para hacer un asado al estilo uruguayo. El deck es perfecto para leer un libro o tomar mate por la tarde.',
