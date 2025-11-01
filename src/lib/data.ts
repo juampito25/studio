@@ -307,7 +307,7 @@ export const properties: Property[] = [
     bathrooms: 1,
     longDescription: 'Relájate en esta escapada única y tranquila. Casa de barro en el bosque, un lugar mágico a 8 cuadras de la playa, ideal para descansar y conectar con la naturaleza.',
     amenities: ['Wifi', 'Parking', 'Kitchen', 'Pet Friendly'],
-    images: ['prop21-1', 'prop21-2', 'prop21-3', 'prop21-4', 'prop21-5'],
+    images: ['prop21-new-1', 'prop21-new-2', 'prop21-new-3', 'prop21-new-4', 'prop21-new-5', 'prop21-new-6'],
     type: 'Spot Oculto / Alojamiento',
     website: 'https://es-l.airbnb.com/rooms/1395889246903385355',
     travelTips: 'Ideal para quienes buscan desconectar de la rutina y disfrutar de la serenidad del bosque, sin estar lejos del mar. Al ser una construcción de barro, la casa mantiene una temperatura agradable de forma natural.',

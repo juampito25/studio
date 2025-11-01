@@ -938,34 +938,40 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "imageHint": "Colonia night"
   },
   {
-    "id": "prop21-1",
-    "description": "Exterior view of the mud house in the forest.",
-    "imageUrl": "https://i.imgur.com/gK65ZqG.jpeg",
-    "imageHint": "mud house exterior"
-  },
-  {
-    "id": "prop21-2",
+    "id": "prop21-new-1",
     "description": "Interior of the mud house, showing the living area.",
-    "imageUrl": "https://i.imgur.com/yO8tY8l.jpeg",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/c7de5ecb-d558-484a-9f2c-56e5beb2aa93.jpeg?im_w=720",
     "imageHint": "mud house interior"
   },
   {
-    "id": "prop21-3",
+    "id": "prop21-new-2",
+    "description": "Exterior view of the mud house in the forest.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/33a0cb83-45ff-4647-b6fa-11d52f6c0fa8.jpeg?im_w=720",
+    "imageHint": "mud house exterior"
+  },
+  {
+    "id": "prop21-new-3",
+    "description": "Kitchen area of the mud house.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/9e220036-5bae-49fa-89c2-d6933e6cedef.jpeg?im_w=720",
+    "imageHint": "mud house kitchen"
+  },
+  {
+    "id": "prop21-new-4",
     "description": "The cozy bedroom of the mud house.",
-    "imageUrl": "https://i.imgur.com/eE5W1uL.jpeg",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/e0c553b2-3af2-4376-8b97-d34aaff19ecc.jpeg?im_w=1200",
     "imageHint": "mud house bedroom"
   },
   {
-    "id": "prop21-4",
-    "description": "Outdoor seating area and hammock.",
-    "imageUrl": "https://i.imgur.com/HqP3tA3.jpeg",
-    "imageHint": "mud house hammock"
+    "id": "prop21-new-5",
+    "description": "Outdoor seating area.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/2bdabd90-0c94-412b-bc1a-be097bb33b71.jpeg?im_w=720",
+    "imageHint": "mud house outdoor"
   },
   {
-    "id": "prop21-5",
-    "description": "Kitchen area of the mud house.",
-    "imageUrl": "https://i.imgur.com/uRj0p61.jpeg",
-    "imageHint": "mud house kitchen"
+    "id": "prop21-new-6",
+    "description": "Outdoor hammock and relaxation area.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/87040041-67bb-4696-bfa8-1f4c45a73f2a.jpeg?im_w=1200",
+    "imageHint": "mud house hammock"
   }
 ];
 
