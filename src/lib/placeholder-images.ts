@@ -936,5 +936,37 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Night view of a street in Colonia.",
     "imageUrl": "https://i0.wp.com/coloniauy.com/wp-content/uploads/2025/03/noche-en-colonia-del-sacramento.webp?fit=800%2C515&ssl=1",
     "imageHint": "Colonia night"
+  },
+  {
+    "id": "prop21-1",
+    "description": "Exterior view of the mud house in the forest.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/33a0cb83-45ff-4647-b6fa-11d52f6c0fa8.jpeg?im_w=1200",
+    "imageHint": "mud house exterior"
+  },
+  {
+    "id": "prop21-2",
+    "description": "Interior of the mud house, showing the living area.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/c7de5ecb-d558-484a-9f2c-56e5beb2aa93.jpeg?im_w=1200",
+    "imageHint": "mud house interior"
+  },
+  {
+    "id": "prop21-3",
+    "description": "The cozy bedroom of the mud house.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/a3b43269-fd73-482e-99e9-b97d5d643747.jpeg?im_w=960",
+    "imageHint": "mud house bedroom"
+  },
+  {
+    "id": "prop21-4",
+    "description": "Outdoor seating area and hammock.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/e0c553b2-3af2-4376-8b97-d34aaff19ecc.jpeg?im_w=1200",
+    "imageHint": "mud house hammock"
+  },
+  {
+    "id": "prop21-5",
+    "description": "Kitchen area of the mud house.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1395889246903385355/original/9e220036-5bae-49fa-89c2-d6933e6cedef.jpeg?im_w=1200",
+    "imageHint": "mud house kitchen"
   }
 ];
+
+    

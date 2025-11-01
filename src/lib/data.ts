@@ -297,5 +297,22 @@ export const properties: Property[] = [
     instagram: 'https://www.instagram.com/bigbang_naturestays/?hl=es',
     travelTips: 'Reserva con anticipación, especialmente en temporada alta. Aprovecha la noche para observar las estrellas, es uno de sus mayores atractivos. Ideal para una escapada romántica o un retiro de tranquilidad.',
     createdAt: '2024-06-05T12:00:00Z',
+  },
+  {
+    id: '21',
+    name: 'Casa de barro en el bosque',
+    location: 'Santa Ana',
+    rating: 4.9,
+    bedrooms: 1,
+    bathrooms: 1,
+    longDescription: 'Relájate en esta escapada única y tranquila. Casa de barro en el bosque, un lugar mágico a 8 cuadras de la playa, ideal para descansar y conectar con la naturaleza.',
+    amenities: ['Wifi', 'Parking', 'Kitchen', 'Pet Friendly'],
+    images: ['prop21-1', 'prop21-2', 'prop21-3', 'prop21-4', 'prop21-5'],
+    type: 'Spot Oculto / Alojamiento',
+    website: 'https://es-l.airbnb.com/rooms/1395889246903385355',
+    travelTips: 'Ideal para quienes buscan desconectar de la rutina y disfrutar de la serenidad del bosque, sin estar lejos del mar. Al ser una construcción de barro, la casa mantiene una temperatura agradable de forma natural.',
+    createdAt: '2024-06-12T12:00:00Z',
   }
 ];
+
+    
