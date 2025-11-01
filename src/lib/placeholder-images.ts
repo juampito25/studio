@@ -984,6 +984,48 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Another view of the exterior.",
     "imageUrl": "https://i.imgur.com/AtcW6BP.jpeg",
     "imageHint": "cabin exterior"
+  },
+  {
+    "id": "prop23-1",
+    "description": "Exterior view of Altos de Salamanca country house.",
+    "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/552842328.jpg?k=2ca4f5509c4d6991555a35484b5c424333c57316032f40f77dccc468f7c049a5&o=&hp=1",
+    "imageHint": "country house exterior"
+  },
+  {
+    "id": "prop23-2",
+    "description": "Pool area at Altos de Salamanca.",
+    "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/523509760.jpg?k=b0e2d95552dd88edca18451736ce24ff8ae86f982b5235c968271e1ed18a0c61&o=&hp=1",
+    "imageHint": "country house pool"
+  },
+  {
+    "id": "prop23-3",
+    "description": "Bedroom at Altos de Salamanca.",
+    "imageUrl": "https://a0.muscache.com/im/pictures/hosting/Hosting-1068074250033945911/original/5825b415-3ecf-4834-ad1b-aae410cd3ecf.jpeg",
+    "imageHint": "country house bedroom"
+  },
+  {
+    "id": "prop23-4",
+    "description": "Living room and kitchen area at Altos de Salamanca.",
+    "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/552843096.jpg?k=e5f72661fa47816b47651733c08681339ab09f16aff7ea128d11fc42719a8ae1&o=",
+    "imageHint": "country house living"
+  },
+  {
+    "id": "prop23-5",
+    "description": "View of the sierras from the property.",
+    "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/523508995.jpg?k=067cccd7bfdcfe53d012e222e3f9516ea4e3ea18f273c9ab4ab108b81008fd46&o=&hp=1",
+    "imageHint": "sierras view"
+  },
+  {
+    "id": "prop23-6",
+    "description": "Outdoor grill area at Altos de Salamanca.",
+    "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/523509308.jpg?k=07e196f7ad05ee62ec708ab17312102a80e94c15f0d75625fbdfe4651b52cdb7&o=&hp=1",
+    "imageHint": "country house grill"
+  },
+  {
+    "id": "prop23-7",
+    "description": "Bathroom at Altos de Salamanca.",
+    "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/523508777.jpg?k=51dbc18f3759c6c6b08a6f3b48e43dcb6bded70f9c938649f32920fe43903bd7&o=",
+    "imageHint": "country house bathroom"
   }
 ];
 

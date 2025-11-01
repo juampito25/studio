@@ -125,8 +125,6 @@ export const properties: Property[] = [
       'prop10-9',
       'prop10-10',
       'prop10-11',
-      'prop10-12',
-      'prop10-13',
       'prop10-14'
     ],
     type: 'Spot Oculto / Ecoturismo',
@@ -312,6 +310,21 @@ export const properties: Property[] = [
     website: 'https://es-l.airbnb.com/rooms/22326221',
     travelTips: 'Santa Ana es un balneario muy tranquilo, ideal para caminar, andar en bicicleta y disfrutar de la playa. Aprovecha el parrillero para hacer un asado al estilo uruguayo. El deck es perfecto para leer un libro o tomar mate por la tarde.',
     createdAt: '2024-07-25T12:00:00Z',
+  },
+  {
+    id: '23',
+    name: 'Casa de campo en las sierras Altos de Salamanca',
+    location: 'Arequita, Lavalleja',
+    rating: 4.9,
+    bedrooms: 2,
+    bathrooms: 1,
+    longDescription: 'Experimenta la serenidad de las sierras en Altos de Salamanca. Esta casa de campo es un refugio de paz rodeado de naturaleza, ideal para desconectar de la rutina. Disfruta de la piscina con vistas espectaculares, un parrillero para asados memorables y la comodidad de un espacio diseñado para el descanso. Con capacidad para 5 huéspedes, es perfecto para familias o grupos de amigos que buscan una experiencia auténtica en el campo uruguayo.',
+    amenities: ['Pool', 'Kitchen', 'Wifi', 'AC', 'Parking', 'TV'],
+    images: ['prop23-1', 'prop23-2', 'prop23-3', 'prop23-4', 'prop23-5', 'prop23-6', 'prop23-7'],
+    type: 'Experiencia / Alojamiento',
+    website: 'https://es-l.airbnb.com/rooms/1068074250033945911',
+    travelTips: 'Ideal para desconectar y disfrutar de la naturaleza. Aprovecha la piscina y las increíbles vistas a las sierras. No olvides visitar el Cerro Arequita, que se encuentra muy cerca.',
+    createdAt: '2024-07-26T12:00:00Z',
   }
 ];
 
