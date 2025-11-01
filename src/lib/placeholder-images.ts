@@ -936,6 +936,48 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Night view of a street in Colonia.",
     "imageUrl": "https://i0.wp.com/coloniauy.com/wp-content/uploads/2025/03/noche-en-colonia-del-sacramento.webp?fit=800%2C515&ssl=1",
     "imageHint": "Colonia night"
+  },
+  {
+    "id": "prop22-1",
+    "description": "Exterior view of the cabin in Santa Ana.",
+    "imageUrl": "https://i.imgur.com/8a4m3R5.jpeg",
+    "imageHint": "cabin exterior"
+  },
+  {
+    "id": "prop22-2",
+    "description": "Living room area of the cabin.",
+    "imageUrl": "https://i.imgur.com/Uo2wJ2u.jpeg",
+    "imageHint": "cabin living room"
+  },
+  {
+    "id": "prop22-3",
+    "description": "Bedroom of the cabin.",
+    "imageUrl": "https://i.imgur.com/W2O2gYv.jpeg",
+    "imageHint": "cabin bedroom"
+  },
+  {
+    "id": "prop22-4",
+    "description": "Kitchen and dining area.",
+    "imageUrl": "https://i.imgur.com/iJjYJgO.jpeg",
+    "imageHint": "cabin kitchen"
+  },
+  {
+    "id": "prop22-5",
+    "description": "Bathroom of the cabin.",
+    "imageUrl": "https://i.imgur.com/eE6I0aA.jpeg",
+    "imageHint": "cabin bathroom"
+  },
+  {
+    "id": "prop22-6",
+    "description": "Outdoor deck and grill area.",
+    "imageUrl": "https://i.imgur.com/oKz4bL3.jpeg",
+    "imageHint": "cabin deck"
+  },
+  {
+    "id": "prop22-7",
+    "description": "Path leading to the cabin.",
+    "imageUrl": "https://i.imgur.com/o7oOFf2.jpeg",
+    "imageHint": "cabin path"
   }
 ];
 

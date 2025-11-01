@@ -297,6 +297,21 @@ export const properties: Property[] = [
     instagram: 'https://www.instagram.com/bigbang_naturestays/?hl=es',
     travelTips: 'Reserva con anticipación, especialmente en temporada alta. Aprovecha la noche para observar las estrellas, es uno de sus mayores atractivos. Ideal para una escapada romántica o un retiro de tranquilidad.',
     createdAt: '2024-06-05T12:00:00Z',
+  },
+  {
+    id: '22',
+    name: 'Cabaña en Santa Ana',
+    location: 'Santa Ana, Colonia',
+    rating: 4.9,
+    bedrooms: 1,
+    bathrooms: 1,
+    longDescription: 'Disfruta de la tranquilidad en esta acogedora cabaña ubicada en el Balneario Santa Ana. Rodeada de árboles y a pocos pasos de la playa, es el lugar ideal para relajarse y desconectar. La cabaña cuenta con un dormitorio, un living con sofá cama, parrillero y un deck de madera perfecto para disfrutar del aire libre. Ideal para parejas o familias pequeñas que buscan una escapada serena en contacto con la naturaleza.',
+    amenities: ['Wifi', 'Kitchen', 'TV', 'AC', 'Parking'],
+    images: ['prop22-1', 'prop22-2', 'prop22-3', 'prop22-4', 'prop22-5', 'prop22-6', 'prop22-7'],
+    type: 'Experiencia / Alojamiento',
+    website: 'https://es-l.airbnb.com/rooms/22326221',
+    travelTips: 'Santa Ana es un balneario muy tranquilo, ideal para caminar, andar en bicicleta y disfrutar de la playa. Aprovecha el parrillero para hacer un asado al estilo uruguayo. El deck es perfecto para leer un libro o tomar mate por la tarde.',
+    createdAt: '2024-07-25T12:00:00Z',
   }
 ];
 
