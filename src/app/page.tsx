@@ -9,7 +9,7 @@ import { PropertyCard } from '@/components/property-card';
 import { AiRecommendationTool } from '@/components/ai-recommendation-tool';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { PropertySearchFilters } from '@/components/property-search-filters';
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
 import type { Property } from '@/types';
 import { SponsoredPlaces } from '@/components/sponsored-places';
 
@@ -18,12 +18,6 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'prop9-1');
   const aboutImage = PlaceHolderImages.find(img => img.id === 'prop8-1');
   const [filteredProperties, setFilteredProperties] = useState<Property[]>(properties);
-
-  const visibleProperties = useMemo(() => {
-    // This could be any filtering logic. For now, it just returns the filtered properties.
-    return filteredProperties;
-  }, [filteredProperties]);
-
 
   return (
     <>
@@ -67,9 +61,9 @@ export default function Home() {
             />
              <SponsoredPlaces />
              <div className="mt-12">
-                {visibleProperties.length > 0 ? (
+                {filteredProperties.length > 0 ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-                    {visibleProperties.map((property) => (
+                    {filteredProperties.map((property) => (
                     <PropertyCard key={property.id} property={property} />
                     ))}
                 </div>
