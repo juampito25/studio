@@ -8,6 +8,7 @@ import { playfairDisplay, ptSans } from './fonts';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://stayinuruguay.site'),
   title: 'Stay Uruguay - Lugares Secretos y Turismo Alternativo',
   description: 'Descubre los tesoros ocultos de Uruguay. Una guía para exploradores que buscan turismo alternativo y experiencias auténticas más allá de lo convencional.',
 };
