@@ -325,6 +325,22 @@ export const properties: Property[] = [
     website: 'https://es-l.airbnb.com/rooms/1068074250033945911',
     travelTips: 'Ideal para desconectar y disfrutar de la naturaleza. Aprovecha la piscina y las increíbles vistas a las sierras. No olvides visitar el Cerro Arequita, que se encuentra muy cerca.',
     createdAt: '2024-07-26T12:00:00Z',
+  },
+  {
+    id: '24',
+    name: 'Bondi House',
+    location: 'Sauce de Portezuelo, Maldonado',
+    rating: 4.9,
+    bedrooms: 2,
+    bathrooms: 1,
+    longDescription: 'Bondi House es una casa de diseño moderno y funcional ubicada a solo tres cuadras de la playa en Sauce de Portezuelo. Es el lugar perfecto para desconectar, con un amplio jardín verde y una piscina para disfrutar del verano. La casa cuenta con dos dormitorios, una cocina completa, y una estufa a leña para las noches más frescas. Es ideal para familias o amigos que buscan una escapada de playa con estilo y comodidad.',
+    amenities: ['Wifi', 'Kitchen', 'TV', 'AC', 'Parking', 'Pool'],
+    images: ['prop24-1', 'prop24-2', 'prop24-3', 'prop24-4', 'prop24-5', 'prop24-6', 'prop24-7', 'prop24-8'],
+    type: 'Experiencia / Alojamiento',
+    website: 'https://www.airbnb.com/rooms/1302342957952388382',
+    instagram: 'https://www.instagram.com/bondihouse.uy/?hl=es',
+    travelTips: 'Aprovecha la cercanía a la playa para caminatas matutinas o atardeceres. La piscina es ideal para los días de mucho calor. El jardín es un espacio perfecto para relajarse, leer o simplemente disfrutar del aire libre.',
+    createdAt: '2024-07-28T12:00:00Z',
   }
 ];
 

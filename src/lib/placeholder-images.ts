@@ -1026,6 +1026,54 @@ export const PlaceHolderImages: ImagePlaceholder[] = [
     "description": "Bathroom at Altos de Salamanca.",
     "imageUrl": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/523508777.jpg?k=51dbc18f3759c6c6b08a6f3b48e43dcb6bded70f9c938649f32920fe43903bd7&o=",
     "imageHint": "country house bathroom"
+  },
+  {
+    "id": "prop24-1",
+    "description": "Living area of Bondi House.",
+    "imageUrl": "https://i.imgur.com/PWHe3oQ.jpeg",
+    "imageHint": "modern living room"
+  },
+  {
+    "id": "prop24-2",
+    "description": "Exterior and pool of Bondi House.",
+    "imageUrl": "https://i.imgur.com/QcBf49E.jpeg",
+    "imageHint": "house pool"
+  },
+  {
+    "id": "prop24-3",
+    "description": "Kitchen of Bondi House.",
+    "imageUrl": "https://i.imgur.com/RId7Db5.jpeg",
+    "imageHint": "modern kitchen"
+  },
+  {
+    "id": "prop24-4",
+    "description": "Bedroom of Bondi House.",
+    "imageUrl": "https://i.imgur.com/9GMO13D.jpeg",
+    "imageHint": "modern bedroom"
+  },
+  {
+    "id": "prop24-5",
+    "description": "Second bedroom of Bondi House.",
+    "imageUrl": "https://i.imgur.com/I2gUFgS.jpeg",
+    "imageHint": "bunk beds"
+  },
+  {
+    "id": "prop24-6",
+    "description": "Exterior view of Bondi House.",
+    "imageUrl": "https://i.imgur.com/BLqqUY2.jpeg",
+    "imageHint": "house exterior"
+  },
+  {
+    "id": "prop24-7",
+    "description": "Bathroom of Bondi House.",
+    "imageUrl": "https://i.imgur.com/MGVGg2C.jpeg",
+    "imageHint": "modern bathroom"
+  },
+  {
+    "id": "prop24-8",
+    "description": "Outdoor grill area of Bondi House.",
+    "imageUrl": "https://i.imgur.com/qPhoUyP.jpeg",
+    "imageHint": "outdoor grill"
   }
 ];
 
